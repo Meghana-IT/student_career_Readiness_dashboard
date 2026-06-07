@@ -1,0 +1,9001 @@
+Student_ID,Interview_Type,Score
+10822,Technical,85
+10937,HR,67
+10325,HR,36
+14685,Technical,74
+11705,Technical,85
+10959,HR,50
+11313,Technical,95
+11448,Technical,30
+11783,Case Study,100
+10521,HR,30
+14746,Technical,71
+14066,Case Study,99
+11704,Technical,55
+11108,Case Study,86
+12333,Technical,71
+13483,HR,37
+12971,Technical,88
+12570,Technical,57
+11433,HR,96
+12784,Technical,38
+11310,Case Study,55
+10497,Case Study,37
+13650,Case Study,66
+10746,Technical,97
+10462,Technical,79
+14280,Technical,87
+13729,HR,70
+14705,HR,61
+10764,Technical,62
+12964,Technical,86
+10815,Case Study,74
+13079,HR,82
+13795,HR,91
+11381,Case Study,66
+13986,Technical,47
+11629,Case Study,77
+11095,Technical,90
+10304,Case Study,40
+11301,Technical,86
+14239,Case Study,71
+10943,HR,74
+10852,Technical,90
+12575,Technical,93
+11693,Technical,77
+14660,HR,44
+11417,Case Study,73
+10094,HR,68
+14273,Technical,35
+11498,Case Study,75
+12161,HR,64
+13731,HR,62
+14409,Technical,78
+13153,Case Study,79
+10393,HR,37
+14026,Case Study,94
+14304,Technical,53
+13227,Technical,60
+10591,HR,31
+12443,Technical,89
+12615,HR,96
+10130,Case Study,70
+12000,HR,75
+12989,Technical,79
+13412,Case Study,63
+10248,Case Study,69
+11219,Case Study,80
+11678,HR,63
+11821,HR,92
+12194,Technical,58
+11054,Case Study,46
+13431,Case Study,77
+12069,Case Study,70
+11948,Case Study,45
+12431,HR,88
+10098,HR,78
+11035,Technical,86
+14466,Technical,88
+14268,Technical,61
+11080,Case Study,60
+11430,Case Study,82
+11433,HR,56
+11064,HR,72
+12604,Case Study,79
+11171,Technical,82
+12378,HR,49
+14431,HR,39
+13314,Case Study,85
+14853,HR,89
+14570,Technical,77
+12246,Technical,67
+10620,Case Study,91
+14055,Technical,89
+13272,HR,100
+14674,Technical,86
+14762,Case Study,81
+11998,HR,67
+12801,Case Study,64
+14134,Case Study,63
+11356,HR,96
+11695,Case Study,100
+11135,Case Study,84
+11403,Case Study,92
+11584,Case Study,45
+14252,Case Study,80
+10572,HR,32
+14404,Case Study,48
+11779,Case Study,59
+14777,Technical,84
+14384,Technical,85
+13051,HR,86
+11338,Case Study,61
+11866,HR,45
+10949,Technical,76
+14198,Technical,96
+13083,Case Study,53
+14351,Technical,46
+13868,HR,36
+13440,HR,53
+14174,Technical,51
+12553,Technical,66
+10618,HR,94
+11891,HR,53
+12064,Technical,48
+13307,Technical,98
+10603,Case Study,50
+13995,Case Study,84
+12534,Technical,35
+12689,Case Study,37
+14895,Case Study,47
+11619,Case Study,40
+13609,Technical,63
+12099,HR,69
+13573,HR,66
+12597,HR,37
+12436,Case Study,97
+11865,Case Study,87
+10914,Technical,72
+10513,HR,84
+10696,Case Study,30
+10362,HR,75
+12674,Technical,86
+13116,Technical,30
+12972,HR,48
+10020,Technical,55
+12462,Technical,58
+10190,HR,74
+14191,Case Study,35
+13220,Technical,40
+13623,Case Study,41
+12125,Technical,70
+12346,HR,67
+14289,Case Study,74
+12716,Technical,88
+13239,Technical,58
+14621,HR,98
+12320,HR,72
+11190,HR,99
+14762,Technical,88
+10102,Case Study,79
+12396,Case Study,55
+12556,Case Study,30
+12255,HR,91
+11119,Technical,45
+14606,Technical,97
+13851,Case Study,88
+11589,HR,33
+12605,HR,42
+13723,Case Study,51
+12544,HR,86
+12509,Case Study,49
+10740,HR,35
+11069,HR,96
+10548,Technical,79
+11510,Technical,32
+13446,Case Study,92
+13023,Technical,44
+12316,Case Study,70
+10917,Technical,48
+13392,HR,95
+11828,HR,70
+12377,Case Study,66
+10858,Technical,70
+14973,Case Study,36
+12211,Case Study,71
+10445,HR,42
+12651,HR,75
+10627,HR,67
+11066,Case Study,52
+14530,HR,90
+13699,Case Study,62
+10985,HR,78
+12851,Technical,72
+14015,Technical,99
+11115,Case Study,31
+12650,HR,72
+10325,Technical,81
+11669,HR,60
+10794,HR,98
+14249,Case Study,37
+12248,Technical,58
+12041,Case Study,83
+10249,Case Study,72
+11156,HR,69
+10653,Technical,72
+13218,HR,30
+14284,HR,94
+11564,Case Study,95
+12922,Technical,80
+13369,Technical,52
+10692,Technical,75
+11708,Technical,59
+10365,Case Study,53
+10193,Case Study,44
+11015,Technical,31
+12906,HR,41
+12680,Technical,95
+14502,HR,50
+10890,Case Study,75
+10915,HR,48
+12695,Technical,37
+13496,HR,76
+12468,Case Study,51
+13510,Technical,39
+13502,Technical,89
+11576,Case Study,65
+12206,Technical,73
+14579,Technical,46
+11941,Case Study,94
+13940,HR,54
+10971,Technical,55
+12237,Technical,55
+10660,Technical,83
+10405,Case Study,75
+10383,Case Study,42
+12818,Case Study,77
+12165,Case Study,90
+10328,Technical,95
+14766,HR,74
+13999,Case Study,51
+12597,Case Study,60
+14359,Technical,82
+11822,Case Study,41
+11904,Technical,33
+10537,Technical,73
+14221,HR,67
+13376,HR,52
+12620,Case Study,49
+13451,Case Study,86
+14929,HR,51
+12906,Technical,42
+13474,Technical,39
+10885,HR,49
+10426,Case Study,45
+11011,HR,71
+11948,HR,83
+10951,Case Study,82
+11231,HR,53
+12103,Technical,93
+13800,Case Study,97
+11561,Technical,89
+14848,HR,85
+13735,Case Study,51
+10157,Technical,91
+10283,Case Study,32
+11670,Case Study,59
+10654,Technical,97
+14637,HR,72
+13249,Case Study,55
+13653,HR,83
+10027,HR,82
+10044,HR,97
+12813,HR,30
+12446,Technical,55
+10671,Technical,39
+12027,HR,53
+13633,Case Study,50
+10238,Case Study,66
+10444,Technical,60
+10417,Technical,67
+10174,Technical,94
+12958,Case Study,42
+10631,HR,35
+11257,Technical,70
+10928,HR,90
+13107,Technical,49
+11001,Technical,44
+10172,Technical,92
+13199,Technical,81
+11442,HR,62
+14153,HR,78
+13591,HR,31
+11341,Case Study,50
+12948,Case Study,76
+11667,HR,37
+11883,HR,56
+13539,Case Study,47
+11881,Technical,46
+12040,HR,65
+13224,Technical,31
+10068,HR,82
+11533,Technical,93
+12479,Technical,65
+12091,HR,69
+10158,HR,76
+12208,HR,37
+12939,Case Study,88
+14981,Technical,78
+10980,Case Study,58
+14866,Case Study,95
+11340,Technical,92
+11406,Case Study,94
+11564,Technical,41
+13758,HR,37
+13349,Technical,71
+10376,Technical,92
+12766,Technical,35
+12815,HR,47
+14995,Technical,89
+10855,HR,30
+13133,HR,76
+12040,HR,81
+12401,Technical,30
+10145,Technical,95
+10890,Case Study,44
+10257,HR,91
+14767,Technical,99
+10826,Technical,73
+14568,Technical,83
+11070,Technical,99
+14584,Case Study,53
+11990,HR,81
+14154,Technical,48
+14528,HR,42
+14496,Technical,38
+12118,HR,69
+14230,HR,49
+13480,Technical,79
+12495,Technical,47
+11288,HR,85
+14767,Technical,52
+10092,Technical,33
+12744,Technical,31
+13424,Technical,44
+14428,HR,66
+11094,Technical,51
+14046,Technical,54
+14674,HR,95
+10649,Technical,98
+13263,HR,71
+11024,HR,62
+13148,Technical,72
+12982,HR,100
+10271,HR,52
+11451,HR,49
+11149,HR,87
+14883,Case Study,32
+11937,HR,31
+10767,Case Study,34
+13904,Case Study,78
+12574,Technical,34
+10604,HR,98
+10663,Case Study,53
+12862,Case Study,47
+11195,HR,58
+11680,Technical,65
+10584,Case Study,94
+12063,HR,44
+14166,HR,58
+14297,Technical,88
+14751,HR,56
+12346,Case Study,79
+11977,HR,67
+11297,Case Study,93
+10971,Case Study,93
+12844,HR,42
+10970,Technical,84
+12716,Technical,66
+11337,HR,100
+14637,Case Study,36
+14112,Technical,99
+13706,Case Study,52
+13110,Case Study,60
+10828,HR,96
+12279,Case Study,48
+11940,HR,70
+12351,HR,41
+13611,Technical,60
+11770,Case Study,76
+10566,Technical,44
+14944,Case Study,100
+13768,HR,81
+13549,HR,67
+13476,Technical,35
+10286,HR,95
+11510,Technical,77
+12630,HR,94
+13238,HR,65
+14133,Case Study,39
+12864,Technical,76
+10427,Case Study,72
+10309,HR,77
+10473,Case Study,68
+12815,Technical,92
+10533,HR,95
+12506,HR,85
+12130,Case Study,46
+10511,Case Study,98
+14675,Technical,32
+11065,HR,63
+14210,Case Study,75
+10030,Case Study,37
+13560,Case Study,32
+10111,Case Study,49
+12104,Technical,91
+14243,HR,30
+11603,Technical,97
+11862,Case Study,59
+13339,Technical,72
+10878,HR,39
+12308,Case Study,48
+10350,Case Study,78
+12800,Case Study,46
+13521,HR,38
+13222,Technical,72
+13933,Case Study,67
+12149,Case Study,89
+13344,HR,71
+11446,Case Study,77
+11029,HR,82
+11486,Technical,52
+12351,Technical,97
+14994,HR,99
+13131,Technical,96
+12949,Case Study,64
+14682,HR,69
+12838,Case Study,80
+10039,Case Study,93
+11938,Case Study,81
+13685,HR,80
+11579,HR,100
+11144,HR,47
+10241,Technical,30
+11164,HR,48
+12595,Technical,40
+13703,Technical,65
+10298,Technical,41
+14732,Case Study,64
+11833,HR,49
+10290,Technical,39
+12084,Case Study,84
+12553,Case Study,75
+14936,Technical,41
+13762,Case Study,43
+10307,Case Study,62
+12929,Case Study,88
+11082,Case Study,47
+10388,Case Study,86
+12055,Case Study,36
+12542,Case Study,33
+14169,Case Study,81
+11830,Case Study,65
+10199,Case Study,54
+14906,Technical,94
+10576,HR,41
+11719,Technical,47
+13574,HR,86
+11955,Technical,98
+13647,Technical,53
+14470,Case Study,85
+11623,Case Study,70
+10897,Case Study,78
+14358,Technical,59
+14250,Technical,42
+12775,HR,81
+11870,Technical,35
+11729,Technical,69
+11753,Case Study,42
+12287,Technical,91
+10885,HR,66
+11697,HR,97
+10044,Case Study,60
+14050,Case Study,45
+10925,HR,71
+14323,Case Study,92
+12127,HR,100
+12635,HR,36
+14824,HR,57
+13544,Technical,42
+14548,Technical,83
+10370,Case Study,60
+12449,Case Study,36
+13683,HR,30
+10145,HR,72
+13756,HR,53
+13095,HR,93
+13863,Technical,93
+13278,Technical,30
+14218,HR,84
+12251,Case Study,64
+10377,Technical,95
+13465,HR,60
+13099,Case Study,99
+13388,Technical,32
+11568,Case Study,57
+12160,Technical,74
+13376,Technical,54
+13276,Case Study,85
+11350,Case Study,94
+11548,Case Study,96
+11629,HR,96
+11045,Technical,88
+14965,HR,65
+13147,HR,33
+11096,Case Study,38
+11691,Case Study,99
+13801,Technical,54
+14488,Technical,39
+10891,Case Study,73
+14756,HR,82
+14883,Technical,76
+13363,Technical,44
+12831,Case Study,99
+10217,Technical,84
+14419,Technical,83
+11045,HR,30
+13106,Case Study,69
+14592,Technical,94
+10102,Case Study,83
+14432,Technical,61
+10400,Case Study,70
+12393,Case Study,74
+11996,Case Study,31
+10181,HR,97
+12846,HR,55
+10387,Technical,86
+10446,Case Study,98
+11762,Technical,47
+14036,HR,71
+14145,Technical,82
+13651,HR,100
+12359,Case Study,64
+11460,Technical,68
+12342,Technical,54
+11551,Technical,46
+12473,Technical,76
+10727,HR,43
+11384,Case Study,51
+13420,HR,64
+14107,Technical,31
+10791,HR,61
+11450,Case Study,51
+13082,Technical,52
+13214,Technical,53
+11083,Case Study,32
+14978,Case Study,45
+10174,HR,70
+11438,HR,61
+14827,Case Study,100
+11066,Case Study,41
+13823,Case Study,98
+10610,Case Study,80
+14420,HR,91
+10497,Case Study,45
+11184,Technical,50
+11795,HR,74
+14111,Case Study,63
+14940,Technical,83
+14888,Technical,69
+12390,Technical,70
+14837,HR,81
+10190,Technical,36
+10776,Case Study,97
+11181,Case Study,62
+11326,HR,63
+10447,HR,51
+14371,Case Study,30
+14632,Case Study,89
+11639,Technical,88
+10582,HR,52
+13693,HR,32
+13429,Case Study,73
+12163,Technical,32
+14572,Technical,58
+10220,HR,75
+13932,Technical,91
+11189,HR,84
+11035,Technical,75
+13012,Technical,66
+14787,HR,84
+12036,Technical,83
+11837,HR,83
+11720,Technical,87
+13510,HR,44
+12154,Case Study,83
+14545,HR,56
+12348,Case Study,31
+11512,HR,81
+12802,HR,85
+14820,Case Study,66
+10400,Case Study,92
+10516,Case Study,70
+11495,Case Study,33
+11917,HR,37
+13518,Technical,98
+12173,Case Study,67
+11629,Technical,47
+13528,HR,63
+14643,Technical,86
+11386,HR,85
+12271,HR,69
+14028,Case Study,79
+10016,Case Study,77
+12156,HR,45
+14147,HR,93
+11524,Case Study,87
+10548,Case Study,68
+11784,Case Study,100
+11257,Case Study,46
+10072,HR,47
+14389,Case Study,88
+12234,Case Study,90
+10616,HR,34
+10235,Case Study,69
+13400,HR,83
+12837,Technical,68
+12094,Technical,80
+11507,HR,45
+14498,Technical,80
+11580,Case Study,85
+12347,Technical,50
+11251,Technical,40
+13121,Case Study,95
+13588,Technical,37
+14750,Technical,94
+12203,HR,64
+11906,Case Study,60
+13993,HR,61
+12467,HR,61
+13153,Technical,90
+14402,Case Study,40
+12306,HR,43
+11555,Technical,53
+11405,HR,61
+10689,Technical,91
+12737,Case Study,71
+13810,HR,41
+13872,HR,55
+11283,HR,35
+14866,Case Study,38
+12372,Case Study,54
+12469,HR,90
+12429,Technical,75
+12354,Technical,66
+12368,Case Study,41
+11865,Technical,47
+12506,Technical,85
+10223,HR,51
+13677,HR,81
+14044,Case Study,94
+11795,HR,84
+10892,Case Study,89
+10490,Technical,37
+10994,Case Study,82
+11847,Case Study,47
+12491,Technical,54
+12387,HR,53
+10613,Technical,43
+11299,Case Study,77
+13211,HR,61
+11915,HR,85
+10041,HR,48
+10146,HR,54
+10974,Technical,100
+12068,Technical,95
+12057,Technical,67
+11549,HR,48
+10722,Technical,79
+14392,Technical,84
+13956,HR,77
+13788,Case Study,88
+13685,Technical,35
+13615,Case Study,73
+14377,Case Study,62
+11553,Technical,91
+12168,Case Study,93
+10353,HR,41
+12492,Technical,71
+12973,HR,54
+12677,Technical,39
+14521,Technical,79
+14986,Case Study,59
+12150,Case Study,72
+12745,HR,52
+11963,Case Study,97
+13840,Technical,36
+10856,Technical,99
+10878,HR,74
+14822,HR,36
+14975,HR,94
+10864,Case Study,82
+13278,Technical,59
+10407,Case Study,56
+12894,HR,57
+14913,Case Study,56
+11538,Case Study,91
+11920,Technical,54
+12428,Case Study,53
+10639,Case Study,56
+11098,HR,57
+14265,Case Study,41
+11001,HR,87
+12424,Technical,81
+11737,HR,67
+11383,HR,69
+12656,Technical,82
+14805,HR,99
+10711,Technical,77
+12466,Technical,67
+11971,Technical,78
+12162,Case Study,100
+10461,HR,52
+10470,Technical,72
+10965,Technical,61
+14243,Case Study,33
+10992,Technical,94
+12474,Technical,86
+13255,Case Study,84
+10534,Case Study,82
+10519,Case Study,49
+12546,Technical,38
+13552,HR,31
+10420,Technical,78
+11754,Technical,33
+11925,Technical,46
+12241,Technical,97
+12644,Case Study,39
+11813,Case Study,44
+14002,Case Study,45
+13931,Technical,83
+12135,Technical,51
+13066,Case Study,43
+11618,Technical,59
+12317,Case Study,64
+10921,HR,82
+11928,Case Study,30
+14225,Technical,70
+14508,HR,76
+14754,HR,81
+13963,Technical,79
+14713,Case Study,36
+13844,HR,100
+13538,Case Study,33
+12231,Technical,76
+12366,Technical,61
+10783,Case Study,75
+12791,Technical,73
+10624,Technical,86
+14249,Technical,68
+11294,Case Study,68
+12026,HR,52
+14123,Case Study,97
+12066,HR,95
+11467,HR,51
+11171,HR,71
+14968,Case Study,97
+11889,HR,44
+14442,Technical,73
+12133,HR,47
+14880,Case Study,34
+13465,HR,98
+13813,Technical,94
+12851,HR,96
+11683,Technical,35
+12496,Case Study,76
+12174,HR,47
+11795,HR,70
+13569,Case Study,75
+10542,Case Study,64
+10904,HR,83
+14244,Case Study,74
+13270,HR,68
+13088,Case Study,83
+11128,Technical,70
+14950,Technical,30
+11729,Case Study,51
+10724,Technical,61
+10155,Case Study,42
+14842,Technical,54
+13040,Technical,42
+13286,Technical,60
+13985,HR,63
+13515,HR,84
+10574,Technical,70
+14002,HR,72
+10427,HR,83
+13437,Case Study,45
+11933,HR,43
+13547,Technical,37
+14998,Technical,52
+13356,HR,41
+12874,Case Study,50
+11580,Case Study,59
+13312,HR,47
+12353,Case Study,34
+12923,HR,96
+10535,Technical,49
+13114,Technical,70
+12871,Technical,69
+13767,Technical,90
+14052,Case Study,72
+10692,Technical,68
+11578,HR,85
+11641,Case Study,78
+14690,Technical,75
+12815,Technical,85
+12617,Case Study,79
+13704,HR,90
+13334,Case Study,55
+12517,HR,81
+13399,HR,82
+14284,Case Study,65
+13624,Case Study,68
+13395,HR,34
+13738,Case Study,67
+10768,Case Study,73
+10568,Technical,78
+10226,HR,69
+13847,Case Study,74
+11537,Case Study,61
+12154,Case Study,44
+14160,HR,33
+14240,HR,69
+10323,Case Study,43
+13489,HR,67
+11503,HR,97
+14234,Case Study,59
+11355,Case Study,62
+11404,Technical,94
+12334,Case Study,48
+12722,HR,83
+10582,Case Study,90
+11301,Case Study,93
+14185,HR,66
+10265,Case Study,95
+10684,Case Study,79
+11638,Technical,93
+13128,HR,52
+10279,Case Study,32
+12192,HR,93
+11302,Case Study,43
+11392,HR,62
+13357,HR,77
+13651,Technical,66
+14976,Case Study,35
+10488,HR,38
+12183,Technical,98
+11043,HR,57
+12593,Technical,60
+12491,HR,45
+11821,Case Study,48
+12991,Technical,44
+13666,HR,35
+11255,Case Study,41
+14038,Case Study,93
+10467,Technical,78
+13296,Technical,75
+10673,HR,45
+11064,Case Study,50
+13837,Case Study,97
+13060,Technical,46
+13466,HR,90
+12524,Technical,93
+13435,Case Study,57
+11112,Technical,73
+12270,Case Study,93
+11569,Case Study,64
+11855,Technical,91
+10638,HR,66
+13641,HR,42
+14096,Case Study,93
+10660,Case Study,63
+13783,HR,99
+11472,HR,72
+11621,HR,95
+13619,Case Study,34
+11893,Case Study,67
+14717,Technical,97
+11551,Case Study,83
+14184,HR,71
+13620,HR,90
+11851,Case Study,70
+11239,Case Study,87
+12551,Case Study,52
+11033,HR,47
+12801,HR,80
+11547,Case Study,36
+10976,Case Study,47
+12284,Case Study,66
+11513,Technical,80
+10587,HR,96
+12837,HR,61
+14475,HR,54
+14683,HR,65
+13190,Case Study,75
+14054,HR,69
+14504,HR,62
+13451,Technical,75
+11474,Case Study,97
+14907,Technical,81
+12745,Technical,74
+13450,HR,47
+14455,HR,37
+11601,Case Study,83
+10038,HR,68
+11622,Case Study,89
+11267,Technical,38
+13501,Case Study,67
+12944,Case Study,78
+13585,Case Study,78
+10490,Case Study,37
+11420,Case Study,69
+11218,HR,42
+12733,Technical,40
+10943,Technical,54
+10758,Case Study,64
+12375,Technical,63
+11690,Case Study,90
+13227,Technical,70
+11705,Case Study,91
+12580,HR,48
+12523,Technical,54
+14474,Technical,68
+14826,HR,75
+11106,Technical,83
+13208,HR,67
+10268,HR,54
+14172,Technical,93
+11252,Technical,70
+11352,Case Study,48
+13348,Technical,59
+14284,Technical,100
+10796,Technical,48
+11980,Case Study,82
+10773,HR,48
+14142,HR,55
+11135,Case Study,85
+13689,Case Study,68
+13290,Case Study,83
+11195,Case Study,95
+11380,HR,89
+10414,HR,67
+12216,Case Study,99
+13466,HR,37
+10254,HR,68
+12467,Technical,50
+14209,Case Study,77
+11876,Case Study,82
+13374,Case Study,31
+12617,Case Study,100
+12258,Technical,88
+13144,HR,97
+10230,HR,57
+13038,Technical,78
+12308,HR,73
+11585,Case Study,85
+11621,Case Study,41
+10348,Technical,91
+12423,Case Study,97
+12543,Case Study,36
+13566,Case Study,74
+11732,HR,87
+10679,Case Study,33
+11326,HR,81
+12376,HR,79
+12013,Case Study,43
+10891,Technical,55
+12680,HR,97
+11576,HR,53
+14529,Technical,47
+10036,HR,36
+14311,Technical,89
+14570,Technical,41
+12872,Case Study,57
+11827,Case Study,93
+10184,Technical,51
+10866,Technical,82
+12010,Case Study,49
+12127,HR,87
+10476,Technical,73
+14606,HR,75
+12119,Case Study,90
+12915,Case Study,49
+11341,HR,77
+14785,Case Study,42
+13651,Case Study,100
+10816,Case Study,45
+11375,HR,82
+13470,HR,100
+11206,Technical,96
+12498,Technical,97
+10122,HR,36
+13020,HR,39
+11781,HR,38
+12814,Technical,79
+13056,Case Study,32
+14193,HR,90
+10602,HR,89
+13659,HR,73
+10279,Case Study,65
+11508,HR,54
+14351,Technical,78
+13669,Technical,33
+11088,Case Study,35
+14193,Technical,65
+11253,Technical,98
+13590,Case Study,31
+12496,HR,89
+11849,Case Study,43
+12951,Technical,67
+13462,Case Study,92
+12550,Technical,74
+10092,Technical,88
+11580,HR,59
+14698,Case Study,74
+12445,Technical,32
+10077,Case Study,70
+14517,Case Study,35
+10473,Technical,78
+10137,HR,77
+13633,Case Study,37
+10214,Case Study,58
+10595,Technical,57
+11428,Technical,77
+10220,Case Study,66
+14991,Technical,75
+14890,Technical,98
+13060,Technical,63
+12992,HR,69
+14362,Case Study,75
+14498,HR,71
+14488,HR,46
+14774,Technical,63
+13998,Case Study,43
+12578,HR,52
+13932,Case Study,72
+12150,HR,42
+13296,HR,56
+10343,Case Study,51
+13752,Technical,38
+13747,Case Study,94
+13553,Technical,87
+13820,HR,60
+12264,Technical,87
+13887,Case Study,62
+11890,HR,59
+10549,HR,80
+12508,Technical,50
+11434,Case Study,96
+12064,Technical,34
+11203,Case Study,62
+13561,Technical,75
+11470,Technical,88
+11540,Case Study,54
+12140,Case Study,95
+14361,HR,49
+14586,HR,41
+11335,Technical,93
+12175,Technical,88
+10510,Technical,71
+10028,Technical,70
+11935,HR,54
+13310,Case Study,55
+11090,Case Study,93
+13080,Technical,42
+10816,Technical,54
+14401,Technical,64
+12032,Case Study,90
+13686,HR,66
+11796,HR,80
+13427,Technical,47
+12266,Technical,67
+12802,Case Study,96
+11740,HR,79
+14089,Technical,62
+12944,Case Study,63
+14030,HR,73
+13568,HR,48
+12559,Case Study,92
+13022,Technical,47
+12736,Technical,71
+11408,Technical,61
+10351,HR,57
+12428,Technical,47
+10014,Technical,44
+13549,HR,55
+13137,HR,76
+10775,HR,81
+12669,Case Study,46
+11882,Case Study,55
+13942,HR,46
+10852,HR,43
+12871,Case Study,51
+10046,HR,53
+11714,Case Study,44
+14412,Technical,71
+13171,Case Study,68
+12637,Case Study,53
+14876,HR,98
+11308,Case Study,94
+14093,Case Study,82
+12670,Case Study,41
+14048,Case Study,40
+12862,Case Study,64
+12627,HR,50
+14534,Technical,94
+11196,HR,37
+10298,Case Study,93
+11766,Technical,61
+14291,Technical,76
+11309,Case Study,74
+14939,Technical,47
+12729,Technical,85
+11464,HR,64
+13676,HR,49
+12681,Case Study,84
+13930,Technical,30
+10538,HR,79
+12881,Technical,48
+14878,Case Study,32
+10317,Case Study,94
+13661,Case Study,100
+14138,HR,52
+10491,Technical,83
+11494,Case Study,37
+14283,Case Study,56
+14607,HR,32
+11801,Case Study,54
+10640,Case Study,91
+11384,Technical,80
+12617,Technical,74
+10129,Technical,52
+11188,Technical,54
+10880,HR,90
+13155,HR,63
+10604,Technical,59
+14756,HR,38
+11219,Case Study,100
+11742,Technical,35
+14095,Case Study,77
+14510,HR,40
+12607,HR,38
+12193,HR,70
+10857,HR,44
+13534,Technical,92
+13953,HR,66
+14639,Technical,31
+11132,Case Study,63
+13495,Case Study,66
+11229,HR,67
+14275,HR,70
+13549,Case Study,87
+12260,HR,52
+12608,Technical,42
+12541,Case Study,97
+10728,Technical,78
+11528,Technical,42
+10799,HR,62
+13725,HR,83
+14229,Case Study,88
+14580,Technical,37
+11523,Case Study,98
+13543,Technical,37
+13642,Case Study,53
+11058,Case Study,87
+10110,Technical,66
+13974,HR,84
+14675,HR,50
+10065,HR,97
+12527,HR,72
+11689,HR,97
+14271,HR,80
+11825,HR,95
+12289,HR,31
+11530,HR,56
+13535,Case Study,34
+12117,HR,97
+13805,Technical,52
+14115,Case Study,59
+12814,HR,38
+14135,HR,56
+14876,HR,54
+10669,Case Study,94
+13933,Technical,45
+13787,HR,75
+12324,Technical,31
+11675,HR,77
+14848,Case Study,54
+14727,Technical,66
+10976,Case Study,58
+10425,Case Study,30
+14773,HR,100
+12602,Case Study,39
+11629,HR,37
+10942,Technical,81
+10808,HR,65
+12772,Case Study,92
+12714,Case Study,70
+12761,Case Study,54
+13178,HR,77
+14666,HR,52
+14332,HR,78
+11351,HR,44
+10045,Case Study,39
+11485,HR,69
+11184,Technical,65
+12375,Case Study,87
+11773,HR,90
+12286,HR,46
+12904,HR,81
+13077,Case Study,65
+13793,Case Study,68
+13186,Case Study,40
+12823,HR,33
+14785,Technical,30
+10368,Technical,56
+11963,Technical,45
+10354,HR,50
+14451,Technical,93
+10103,Technical,40
+13660,Case Study,65
+10682,Case Study,92
+12836,Technical,60
+10725,Technical,72
+10279,HR,76
+10341,Case Study,83
+10473,Technical,38
+10781,Technical,54
+12483,Case Study,99
+10430,Case Study,76
+14647,Technical,34
+13717,Technical,44
+10083,HR,53
+12537,HR,61
+13053,Case Study,79
+14512,Case Study,43
+14339,Case Study,94
+10704,HR,89
+14510,HR,95
+14566,HR,53
+11694,HR,83
+12420,HR,51
+14891,Technical,93
+13127,Technical,74
+12282,Technical,59
+12138,Case Study,52
+12077,HR,99
+13271,HR,83
+10950,Case Study,76
+12665,Technical,74
+14474,Case Study,80
+10578,Technical,77
+13230,HR,65
+13984,HR,88
+10040,HR,45
+12858,Case Study,71
+14007,HR,58
+12319,Technical,71
+10749,Technical,38
+12739,Case Study,67
+10663,Technical,48
+14556,Technical,37
+12893,Technical,72
+10020,Case Study,42
+10680,Technical,66
+14197,Technical,55
+10176,Technical,51
+14419,HR,71
+13404,Technical,45
+13443,Case Study,73
+13854,HR,93
+13984,HR,34
+12680,Technical,81
+11649,Case Study,86
+14515,Technical,37
+14884,Technical,53
+12713,HR,73
+14037,Technical,74
+14530,Technical,45
+11810,Case Study,68
+14703,Technical,69
+11558,Technical,69
+14355,HR,40
+13068,Case Study,57
+13364,HR,90
+14313,HR,96
+14303,Technical,46
+10431,Case Study,97
+12254,Technical,30
+11972,Case Study,41
+12584,Case Study,96
+12524,Technical,74
+10637,Technical,58
+10245,HR,87
+10188,Case Study,79
+14763,Case Study,49
+13830,Technical,57
+14060,HR,56
+14758,HR,97
+12133,Technical,76
+13772,HR,34
+14668,Case Study,93
+10495,Case Study,49
+13948,Technical,67
+11354,Technical,65
+14538,HR,37
+11512,Case Study,31
+10746,HR,83
+14841,Case Study,81
+14368,Case Study,57
+13168,HR,54
+11601,Case Study,69
+14030,Case Study,66
+13600,HR,71
+11801,HR,93
+12829,Case Study,98
+14349,Case Study,63
+13901,Case Study,94
+12546,Technical,44
+13950,HR,61
+12183,Technical,41
+11737,Technical,46
+10799,HR,63
+14001,Technical,81
+11207,Case Study,46
+10989,Technical,49
+10308,Case Study,65
+14588,Technical,78
+13624,Technical,76
+14962,HR,55
+13332,Case Study,94
+11774,HR,50
+12662,Case Study,69
+11084,Case Study,74
+12751,Case Study,68
+14083,HR,53
+13924,Case Study,51
+13503,Technical,31
+12108,Case Study,38
+14810,HR,97
+11543,HR,43
+11148,HR,96
+11653,HR,82
+13877,Technical,51
+13291,HR,91
+13077,Technical,40
+14725,Case Study,73
+13773,HR,84
+11035,HR,86
+13371,HR,53
+10987,Case Study,64
+14814,HR,98
+13952,HR,31
+10227,Technical,59
+11981,Case Study,54
+13188,Case Study,37
+11449,Technical,62
+11794,Technical,50
+12225,Case Study,74
+12105,Technical,93
+13831,Technical,51
+13865,Case Study,100
+10480,Technical,72
+13261,Technical,76
+14281,Case Study,88
+11291,Technical,46
+10046,HR,47
+11999,Case Study,99
+13346,Case Study,73
+11625,Technical,100
+12283,HR,52
+11378,HR,81
+13839,HR,42
+13369,HR,74
+11302,Technical,71
+12872,Case Study,96
+10946,HR,59
+12683,Technical,87
+10988,Case Study,41
+14296,Case Study,40
+11012,Technical,87
+10260,Technical,54
+10505,Case Study,43
+12073,Case Study,87
+14800,Technical,37
+12909,Case Study,85
+12794,Technical,94
+14759,Technical,54
+10915,Case Study,94
+10544,HR,42
+13941,Technical,81
+14534,Technical,34
+13616,HR,76
+14162,Case Study,65
+10283,HR,75
+11968,HR,33
+11920,HR,63
+13331,Case Study,96
+12136,Technical,66
+14577,HR,85
+13432,Case Study,94
+13868,HR,44
+12746,Technical,49
+11235,Case Study,64
+10213,Case Study,87
+10741,HR,32
+14369,Technical,98
+14680,HR,67
+11901,Case Study,65
+14061,Case Study,96
+12955,HR,30
+12646,HR,62
+14160,Case Study,69
+12869,Technical,50
+11698,HR,92
+14180,Technical,31
+11551,Technical,35
+10321,Case Study,48
+12838,Case Study,33
+10554,Technical,42
+13752,Case Study,80
+10093,HR,83
+14406,HR,87
+12193,Case Study,80
+12806,Case Study,98
+12288,Case Study,66
+10907,HR,90
+13232,HR,89
+12878,Technical,99
+10738,Technical,95
+10618,HR,57
+14317,HR,89
+12351,Case Study,60
+10023,HR,50
+13881,Case Study,95
+12811,Technical,51
+14290,HR,49
+14148,Case Study,44
+12440,Technical,77
+14236,Case Study,45
+11468,Case Study,52
+12011,Technical,79
+14613,HR,68
+14833,Case Study,83
+14446,HR,39
+11908,Technical,81
+14652,Technical,87
+10798,HR,72
+11141,Case Study,86
+11479,Case Study,61
+14705,HR,78
+14484,Case Study,49
+12362,Case Study,74
+14970,HR,48
+10358,HR,42
+12307,Case Study,64
+10133,Case Study,89
+12553,HR,49
+12406,Technical,57
+14371,Technical,72
+14802,HR,73
+11504,Technical,79
+13986,HR,100
+11749,Case Study,67
+12085,HR,76
+11433,HR,31
+12362,Technical,100
+14740,Technical,95
+13149,HR,88
+10178,Technical,45
+12246,Case Study,100
+10345,Technical,83
+11963,Case Study,73
+14485,Case Study,42
+13462,Technical,42
+14206,Case Study,44
+11332,Case Study,35
+10609,HR,61
+11317,Technical,34
+10042,Case Study,54
+13666,HR,89
+11932,HR,36
+10747,Technical,68
+12289,HR,74
+13564,Technical,79
+13117,Technical,75
+10151,Technical,92
+10348,HR,46
+13799,Technical,44
+13134,Technical,83
+10352,Technical,76
+12099,Case Study,30
+13840,Case Study,99
+10271,HR,61
+12831,HR,96
+12221,Case Study,32
+14001,Technical,86
+10152,Technical,97
+11562,Technical,98
+10783,Case Study,44
+12807,HR,75
+14286,HR,96
+12364,Case Study,73
+10406,HR,80
+13583,HR,95
+10825,Case Study,64
+11641,Case Study,72
+11118,Case Study,53
+12479,Technical,54
+13246,HR,30
+12911,Case Study,67
+12434,Case Study,72
+14377,Case Study,86
+11293,HR,100
+12210,Technical,47
+11865,Technical,40
+12028,Case Study,49
+10743,Technical,34
+11615,HR,86
+14385,Case Study,95
+11807,Technical,73
+14847,Technical,34
+11846,Technical,100
+12211,HR,77
+12739,Technical,40
+10340,Case Study,71
+12834,HR,40
+12498,HR,88
+12377,Case Study,93
+14828,Technical,30
+11812,Technical,54
+13468,Technical,69
+10440,Technical,73
+12854,Technical,41
+14094,Case Study,68
+11441,Case Study,73
+14212,Technical,43
+13178,HR,61
+14528,HR,78
+10645,Case Study,87
+10218,HR,65
+10033,Case Study,72
+11372,Technical,38
+13469,HR,74
+11780,HR,31
+10335,Technical,72
+12007,Technical,41
+11507,Case Study,69
+12004,Case Study,92
+12220,Technical,70
+12432,Case Study,95
+11361,Case Study,69
+14825,HR,47
+14457,Technical,58
+13438,Technical,65
+13818,HR,45
+13581,Case Study,68
+13598,Technical,35
+13647,Technical,50
+11062,HR,77
+12172,Case Study,42
+12187,HR,79
+13338,Case Study,83
+14264,Technical,91
+13949,Technical,38
+14508,HR,80
+13111,Technical,38
+12785,Technical,100
+11632,Case Study,79
+10036,Case Study,71
+14125,Case Study,69
+12667,Technical,31
+12206,Case Study,72
+11163,Case Study,32
+12336,Case Study,90
+13876,Case Study,52
+14377,HR,78
+11208,HR,95
+14790,Case Study,71
+11610,Technical,33
+11259,Technical,79
+12791,Technical,50
+14258,Technical,36
+12303,Technical,60
+14847,HR,88
+11546,Case Study,48
+13376,HR,97
+10122,Case Study,97
+10370,Case Study,36
+11068,Technical,47
+10054,Technical,34
+14978,Case Study,72
+11300,HR,81
+13445,Case Study,82
+12980,Case Study,95
+11125,Case Study,35
+14360,Case Study,91
+12904,Case Study,86
+10034,HR,88
+12795,HR,32
+10676,Case Study,98
+14108,Technical,50
+10087,Case Study,54
+10510,Case Study,69
+14093,Case Study,96
+13107,HR,89
+11465,Case Study,36
+11314,Technical,37
+12712,HR,63
+14774,Case Study,32
+13165,HR,97
+13195,Case Study,88
+11256,HR,74
+14872,HR,75
+12030,HR,92
+12082,Case Study,71
+13353,Technical,30
+10767,HR,72
+10173,Case Study,98
+13122,HR,79
+11270,Technical,37
+10537,Technical,42
+10789,HR,55
+13470,HR,48
+11730,Technical,69
+11615,Technical,62
+13498,Case Study,63
+13678,HR,30
+11116,HR,98
+14621,Case Study,57
+13916,HR,37
+11485,Technical,68
+12925,HR,69
+10149,Case Study,47
+12814,Case Study,45
+11411,Technical,62
+13127,Case Study,42
+11135,Technical,87
+11917,Technical,71
+14995,Case Study,32
+11206,Case Study,71
+11616,HR,87
+11206,Technical,91
+12493,Technical,71
+11090,HR,94
+11251,Technical,71
+10477,HR,52
+11585,Technical,63
+12247,Case Study,35
+13142,HR,50
+13029,Case Study,33
+12513,Technical,81
+14522,HR,94
+10769,Case Study,41
+13731,Technical,53
+10922,Technical,55
+12585,Case Study,37
+10858,Technical,77
+11908,Technical,75
+12665,Technical,77
+11121,Case Study,69
+14565,Technical,77
+10331,Case Study,74
+11452,Case Study,67
+13026,Case Study,31
+10183,Case Study,52
+11567,Technical,76
+11649,Case Study,89
+10152,Technical,94
+11235,HR,95
+12676,HR,95
+14385,Technical,86
+13700,HR,62
+13373,HR,50
+11482,Technical,59
+13127,HR,59
+14293,Case Study,87
+12092,Technical,61
+14694,HR,62
+12454,Technical,79
+14445,Case Study,68
+10037,Technical,53
+13373,Case Study,52
+10225,Case Study,95
+10537,Case Study,99
+10424,Technical,64
+11500,Technical,100
+11164,Case Study,61
+13305,Technical,57
+12112,Technical,32
+13196,Technical,79
+13707,HR,90
+10603,Technical,92
+12019,Technical,76
+12973,Case Study,87
+11066,Technical,31
+10559,Case Study,91
+12850,Case Study,30
+10570,Technical,39
+12638,Case Study,78
+12429,Technical,43
+13214,HR,57
+12990,HR,37
+13694,HR,48
+10996,HR,73
+13232,Technical,33
+12492,HR,73
+14242,HR,49
+11641,Technical,30
+13846,Case Study,93
+10309,Technical,33
+10952,Case Study,91
+13146,HR,83
+12608,HR,43
+10999,Case Study,30
+10151,HR,77
+10580,Technical,66
+14319,Case Study,62
+14875,HR,42
+14833,Technical,68
+13331,Technical,55
+13542,Technical,54
+12977,Case Study,84
+14651,Technical,56
+10540,Technical,52
+10916,Technical,33
+10120,Technical,52
+14544,Technical,96
+11562,Technical,49
+13863,HR,93
+10330,Technical,75
+12687,HR,56
+11185,HR,69
+12425,Technical,90
+11078,HR,94
+10889,HR,71
+11624,HR,75
+12473,Technical,69
+13377,Technical,71
+10091,Case Study,74
+11638,Case Study,87
+13733,Technical,33
+14395,HR,87
+12815,Case Study,56
+14294,HR,93
+14268,Technical,58
+12195,HR,77
+11158,Case Study,49
+11115,Case Study,52
+10820,Technical,58
+13874,HR,71
+12629,HR,43
+11374,HR,48
+11417,HR,97
+12492,Case Study,97
+12970,HR,31
+13207,Technical,34
+12313,Case Study,78
+14497,HR,54
+10767,HR,46
+12270,Technical,55
+14770,Case Study,67
+13749,Case Study,44
+11424,HR,93
+11890,HR,80
+13698,Technical,35
+13913,HR,44
+11957,Case Study,61
+14186,Case Study,34
+11570,HR,38
+12897,Technical,79
+11686,HR,96
+11371,Technical,86
+13689,HR,66
+14736,Technical,96
+11380,Technical,82
+13449,Case Study,74
+13632,Case Study,52
+11964,HR,46
+12814,Case Study,48
+14975,HR,73
+14317,HR,41
+14551,Technical,41
+14133,HR,68
+11839,HR,36
+13699,Case Study,60
+11603,HR,52
+10473,HR,94
+14365,Technical,33
+13640,HR,77
+10174,Case Study,32
+11749,Technical,59
+10642,Technical,63
+14615,Case Study,82
+12045,Case Study,86
+13096,Case Study,95
+13746,HR,36
+10154,Technical,78
+14627,Technical,39
+10598,HR,51
+12894,Technical,40
+10709,Case Study,86
+13429,Technical,49
+13462,Case Study,36
+11942,HR,60
+11824,HR,93
+14934,HR,32
+12772,Case Study,73
+11857,Technical,53
+10736,Case Study,85
+14597,Case Study,87
+10570,HR,40
+12982,Case Study,93
+13732,Case Study,60
+11067,HR,62
+14470,HR,64
+11953,HR,33
+10271,Case Study,80
+13812,HR,45
+11294,Case Study,96
+10755,Case Study,37
+13334,Technical,96
+12970,Technical,46
+11582,Technical,82
+10456,Case Study,49
+13044,Technical,93
+13368,Case Study,55
+14412,Case Study,92
+10803,Case Study,30
+12297,Case Study,98
+10270,Case Study,71
+11244,Case Study,46
+13048,HR,62
+12123,Technical,56
+13669,Case Study,88
+12984,HR,34
+10869,HR,56
+13139,HR,32
+12992,HR,68
+14386,HR,97
+12278,HR,84
+11546,Case Study,38
+13068,Case Study,78
+13484,Technical,60
+13023,Case Study,40
+13352,HR,98
+10332,HR,54
+13859,HR,59
+12433,Case Study,38
+10105,Case Study,66
+11529,Case Study,81
+11617,Case Study,89
+13875,HR,88
+11033,Case Study,64
+11402,Technical,41
+14040,Technical,66
+12676,HR,38
+10231,Case Study,52
+10212,HR,87
+12538,Case Study,55
+12083,HR,87
+14492,HR,61
+10636,Case Study,63
+13644,Technical,83
+11784,Technical,46
+13578,Technical,70
+12031,Case Study,82
+14241,Case Study,83
+11273,Technical,97
+11703,Case Study,89
+12665,Technical,98
+12463,HR,51
+12442,Technical,50
+10637,HR,50
+14306,Case Study,38
+11991,Case Study,71
+13914,Technical,97
+12695,HR,49
+10822,Case Study,92
+14391,Technical,76
+14913,HR,75
+14649,Case Study,86
+10296,Case Study,36
+10331,HR,32
+11974,Case Study,74
+13664,Case Study,37
+12594,HR,90
+14072,Case Study,59
+10092,Case Study,32
+10159,Case Study,57
+13229,Technical,76
+12176,Case Study,56
+10981,Technical,35
+12797,HR,87
+14321,Case Study,49
+11506,HR,69
+10392,Case Study,36
+13313,Case Study,68
+12360,Case Study,41
+13283,HR,80
+11312,Case Study,60
+11826,HR,47
+11277,Case Study,84
+13429,Case Study,75
+10744,Case Study,69
+10235,HR,72
+10693,Case Study,42
+12906,HR,67
+14406,Case Study,81
+11376,HR,68
+11723,HR,80
+10590,HR,54
+14711,HR,50
+14460,HR,71
+12117,Technical,89
+12890,Case Study,81
+13633,Case Study,97
+14271,Technical,31
+10526,Technical,56
+10650,Case Study,98
+10697,Case Study,85
+10371,Case Study,39
+12058,HR,43
+11755,HR,85
+13947,Case Study,54
+12479,Case Study,83
+13135,HR,98
+11255,Case Study,49
+13144,Technical,94
+13983,Technical,69
+14958,HR,97
+12191,HR,42
+12310,Case Study,37
+11968,HR,92
+10705,Case Study,43
+11213,HR,37
+10443,Case Study,59
+11154,Technical,56
+14268,Technical,62
+10928,Technical,51
+11670,HR,65
+14053,HR,75
+14157,HR,65
+12213,Technical,74
+12240,Case Study,69
+14113,HR,56
+12550,Technical,95
+10343,HR,30
+14017,Case Study,87
+10456,Case Study,62
+13063,Case Study,52
+11128,Case Study,58
+10912,Case Study,59
+11726,HR,35
+14553,HR,90
+13594,HR,78
+11011,HR,86
+14981,HR,58
+13774,Case Study,81
+10403,Case Study,47
+10631,HR,56
+13703,Case Study,63
+11361,Technical,91
+12804,HR,74
+12312,Case Study,67
+13851,HR,62
+10021,HR,30
+11099,Technical,92
+12635,Case Study,66
+12697,Technical,91
+12444,Case Study,44
+11259,Technical,75
+14386,HR,46
+14108,HR,98
+14738,HR,52
+14948,Technical,36
+13524,Technical,77
+11773,HR,64
+13156,Case Study,56
+11356,HR,43
+12271,Case Study,37
+13052,Technical,80
+12375,Case Study,60
+11386,HR,53
+12286,Case Study,74
+11314,Case Study,43
+11557,Technical,49
+14151,Technical,59
+10473,Technical,88
+12775,Case Study,98
+10513,Case Study,62
+12764,HR,51
+10671,Technical,54
+12280,Technical,34
+13250,Case Study,75
+12783,Case Study,83
+13764,Technical,89
+14541,HR,86
+10210,Technical,74
+11213,Case Study,99
+12983,Case Study,100
+10514,HR,48
+14756,Technical,86
+10930,Case Study,40
+13042,Technical,54
+11012,Case Study,65
+14622,Case Study,92
+11646,Case Study,45
+14056,Technical,42
+10201,Technical,38
+12717,Case Study,45
+13125,Case Study,31
+10507,HR,47
+10037,Case Study,62
+12196,HR,45
+13587,Technical,73
+13585,Technical,84
+14899,Technical,87
+13831,Case Study,78
+14993,HR,38
+11718,Technical,31
+12882,Case Study,62
+14191,HR,80
+14033,Case Study,36
+10585,Case Study,95
+10397,Technical,79
+13838,Technical,68
+12999,HR,72
+11174,HR,91
+14449,Case Study,40
+12050,HR,72
+13696,HR,60
+11097,Case Study,33
+14951,Case Study,34
+10560,HR,73
+12965,Case Study,51
+14731,HR,34
+13931,HR,97
+13309,Technical,47
+10889,HR,64
+10192,Case Study,94
+11123,Technical,50
+12225,Case Study,66
+13288,Case Study,68
+10412,Technical,31
+14572,HR,55
+13989,Case Study,42
+10657,HR,35
+12113,Case Study,79
+14963,HR,33
+12603,HR,73
+14946,Case Study,67
+13799,Technical,76
+14971,HR,61
+14861,HR,30
+12121,HR,70
+11685,Case Study,54
+12792,Case Study,92
+12879,HR,58
+14777,HR,44
+14648,Case Study,65
+10421,Technical,42
+12209,HR,98
+11757,Technical,33
+14171,Case Study,74
+12117,Case Study,81
+13456,HR,65
+14364,Case Study,50
+12938,Case Study,67
+12491,HR,74
+10466,HR,53
+12344,Case Study,92
+14316,Technical,81
+12004,Technical,52
+10248,Technical,84
+12839,Technical,45
+13164,HR,98
+13919,Case Study,67
+10021,Technical,65
+11824,HR,94
+12970,Case Study,88
+14833,Technical,69
+14675,HR,34
+12966,Case Study,95
+12613,Case Study,90
+14888,HR,46
+12469,Technical,36
+10972,Case Study,84
+10850,Case Study,53
+13863,HR,60
+13724,HR,74
+15000,Case Study,58
+10847,Technical,80
+13515,HR,92
+13811,HR,52
+10629,HR,90
+10138,HR,39
+10487,Case Study,81
+10501,Case Study,70
+14926,Technical,84
+14022,HR,93
+11991,Technical,79
+11922,Case Study,48
+11826,Technical,48
+14481,Case Study,77
+12303,Case Study,52
+10313,Technical,40
+10588,Technical,70
+12249,HR,35
+13876,Technical,84
+11418,Technical,47
+10275,Technical,87
+10295,HR,53
+12612,Case Study,36
+13572,Case Study,44
+11687,Technical,60
+12135,HR,48
+14334,HR,39
+10343,Technical,98
+14381,HR,41
+14380,Technical,65
+12468,HR,64
+11464,Case Study,38
+14785,HR,42
+12884,Case Study,92
+14247,Technical,69
+13222,Case Study,68
+12552,HR,30
+12777,Technical,44
+13333,HR,85
+11448,Case Study,43
+11518,Case Study,56
+12330,Case Study,68
+12522,HR,73
+11185,Case Study,31
+12598,Technical,70
+11923,HR,68
+14109,Technical,93
+12824,HR,59
+12390,HR,54
+10807,Case Study,82
+14332,Case Study,43
+14983,Technical,46
+14228,Case Study,68
+11324,Case Study,90
+11526,Technical,86
+14562,HR,77
+11564,Technical,99
+14516,HR,61
+14689,HR,36
+10519,Technical,77
+12467,Case Study,37
+12599,Case Study,53
+14698,Technical,33
+11942,Technical,43
+12677,HR,45
+10286,Technical,54
+11642,Case Study,100
+11636,Case Study,97
+13130,Case Study,78
+14256,HR,59
+13749,HR,74
+14853,HR,40
+13860,HR,53
+14242,HR,81
+12729,HR,48
+12217,Technical,40
+10229,Case Study,67
+11239,Case Study,98
+13969,HR,83
+13844,Technical,90
+12542,HR,94
+11793,Case Study,81
+11488,HR,83
+10468,Case Study,49
+13271,Case Study,89
+12642,HR,35
+14630,HR,80
+11830,Technical,35
+14127,Case Study,88
+13767,Technical,91
+12479,Technical,88
+13951,Case Study,37
+12172,Technical,70
+14962,Technical,61
+12810,Technical,95
+10498,Case Study,80
+14567,Case Study,100
+14022,Case Study,80
+11247,Case Study,45
+12503,Technical,32
+10068,Case Study,35
+11448,HR,41
+11008,Case Study,99
+11226,HR,48
+11333,HR,82
+12938,Case Study,58
+10832,Case Study,30
+11672,Technical,33
+14354,HR,66
+11962,Case Study,40
+14524,Case Study,36
+10067,Case Study,31
+14206,Technical,71
+13304,Case Study,34
+12417,Case Study,97
+12914,Technical,81
+11051,Case Study,99
+14405,Case Study,65
+12991,Case Study,80
+13490,Technical,71
+12328,HR,44
+13969,Case Study,82
+14077,HR,43
+14655,Case Study,74
+10663,Technical,35
+10007,Technical,48
+13860,Case Study,36
+14755,Case Study,54
+10231,Technical,66
+10085,Technical,69
+12184,HR,98
+14396,Technical,54
+13032,HR,56
+13754,HR,47
+10193,HR,99
+10643,HR,80
+13391,Case Study,89
+10990,Case Study,73
+14072,Technical,44
+14725,Case Study,30
+10171,Case Study,60
+10201,HR,80
+12014,HR,51
+13042,Case Study,33
+11926,Case Study,87
+11163,Case Study,55
+10394,Case Study,59
+12911,Technical,68
+12592,Technical,98
+12245,HR,33
+13039,HR,80
+10437,Technical,73
+14582,HR,32
+12810,HR,94
+10408,HR,75
+10946,HR,93
+10408,Case Study,97
+14721,HR,78
+11486,Technical,67
+13748,Technical,37
+11220,HR,73
+12727,Case Study,50
+12327,Technical,57
+11395,Case Study,98
+14195,HR,62
+14256,Case Study,40
+14252,Technical,37
+14697,HR,97
+14655,Case Study,66
+13276,Case Study,36
+13979,Technical,69
+14015,Case Study,58
+11017,HR,62
+13584,Technical,60
+13947,Technical,95
+14042,HR,55
+13672,Case Study,47
+11155,Technical,69
+11840,Case Study,45
+10305,Case Study,40
+14497,Technical,36
+13384,HR,54
+12071,HR,59
+10457,Case Study,98
+14041,Technical,67
+13571,Case Study,89
+13883,Case Study,77
+10950,Technical,41
+12065,HR,98
+12744,HR,33
+13278,Technical,79
+10524,Case Study,52
+14343,Case Study,82
+10458,HR,32
+13527,Case Study,84
+11460,Case Study,70
+12762,HR,41
+11741,HR,84
+14715,HR,47
+14381,Case Study,89
+14413,HR,42
+11063,HR,62
+11696,Technical,86
+10164,Technical,89
+12104,Technical,88
+14045,HR,81
+14170,HR,83
+13447,Case Study,46
+13741,Technical,40
+11170,Case Study,65
+12515,Technical,92
+11105,Technical,67
+12527,HR,78
+13217,HR,70
+14052,Technical,38
+11458,Case Study,88
+12696,Technical,89
+14973,Technical,69
+14429,HR,51
+11908,HR,98
+10784,HR,60
+11358,Technical,44
+13531,Case Study,42
+11345,HR,88
+14325,HR,65
+10379,HR,55
+13606,Technical,39
+10607,Technical,46
+14505,HR,47
+13467,Case Study,38
+12671,Case Study,39
+12149,HR,79
+13035,Case Study,32
+10696,HR,83
+10099,Technical,69
+14076,Technical,91
+12212,Technical,81
+13980,Case Study,41
+11015,Case Study,36
+13296,Technical,78
+14693,Technical,70
+14535,Technical,84
+12209,Technical,97
+10266,Technical,36
+10368,HR,32
+13923,Case Study,45
+13658,Technical,72
+11115,HR,64
+10021,Case Study,32
+12623,Case Study,48
+13226,Case Study,100
+11448,HR,75
+12430,Technical,40
+10861,HR,100
+12668,HR,82
+10504,Technical,54
+13311,Case Study,35
+12720,HR,66
+13525,HR,82
+13900,HR,55
+13139,Case Study,60
+13725,Case Study,97
+12897,Case Study,75
+13679,Case Study,73
+11207,Case Study,54
+12744,Case Study,48
+13739,Technical,65
+12213,Technical,30
+11056,Case Study,97
+10734,Technical,93
+14983,Case Study,77
+14222,HR,54
+11662,Case Study,58
+10006,Case Study,66
+13505,Case Study,60
+11382,Technical,49
+13214,Case Study,47
+13247,Technical,68
+10527,Technical,54
+11401,Technical,32
+14765,HR,98
+14812,Technical,88
+10667,HR,95
+12675,Case Study,90
+12307,Technical,47
+10978,Case Study,44
+12588,Technical,87
+10390,Technical,57
+10554,HR,88
+11865,HR,69
+12905,Case Study,30
+14696,Case Study,91
+13516,Case Study,56
+11884,Technical,68
+11031,HR,50
+13540,Technical,43
+14837,Technical,50
+10411,Case Study,84
+11613,HR,48
+11645,Technical,52
+14241,HR,31
+14579,Case Study,56
+11801,Technical,86
+13156,HR,36
+10430,Technical,35
+14900,Case Study,100
+14437,HR,88
+11269,Case Study,65
+11306,HR,71
+13881,Case Study,73
+11763,Case Study,45
+13429,Case Study,46
+12562,Technical,45
+12271,HR,58
+13514,Technical,77
+10320,Case Study,69
+13929,Case Study,83
+10129,Technical,82
+10827,Case Study,76
+12714,Case Study,87
+12592,Case Study,56
+14593,Case Study,40
+11344,Case Study,69
+13123,HR,51
+10082,Technical,61
+10265,HR,99
+10184,HR,35
+12861,Technical,42
+10374,Case Study,92
+12562,HR,66
+11838,HR,59
+14488,Case Study,84
+10040,Technical,71
+14327,HR,60
+14167,Technical,44
+10387,Technical,34
+10438,Technical,36
+13355,Case Study,83
+14165,HR,42
+12895,Case Study,62
+13691,Technical,50
+12278,Technical,77
+11415,Technical,66
+13627,HR,78
+11295,Technical,89
+10491,HR,64
+11635,Case Study,42
+14340,Case Study,79
+12237,Case Study,36
+14218,Case Study,74
+13812,Case Study,100
+13751,Case Study,53
+14811,Case Study,40
+11532,Technical,97
+10278,HR,37
+14949,HR,67
+10279,HR,96
+12599,Case Study,93
+11977,Case Study,60
+11766,HR,49
+11509,Case Study,73
+13685,Case Study,48
+10037,Case Study,90
+10514,Case Study,65
+11050,HR,77
+11840,Case Study,69
+13991,Case Study,74
+10421,HR,94
+10175,HR,96
+12211,Technical,84
+10436,Case Study,87
+14158,Case Study,89
+10864,Technical,34
+14450,HR,66
+12453,HR,82
+14157,Case Study,50
+14241,Case Study,47
+12287,Case Study,84
+10086,Case Study,65
+14270,HR,55
+11750,HR,49
+14534,Case Study,60
+10970,Technical,51
+14712,HR,33
+12093,HR,45
+14888,Technical,79
+14659,Technical,60
+13325,HR,48
+11031,Technical,59
+11276,Case Study,70
+11896,HR,42
+10566,Technical,70
+12074,Case Study,94
+11773,Case Study,68
+10282,Technical,76
+14186,Technical,66
+14646,Case Study,49
+12065,HR,50
+12643,Technical,50
+13003,Technical,33
+11734,Case Study,88
+13130,Technical,43
+11634,Technical,50
+14756,Case Study,34
+12380,Technical,98
+10350,Case Study,79
+10658,HR,35
+11377,Case Study,96
+13033,Case Study,82
+11121,Technical,41
+14529,Case Study,100
+13234,Technical,92
+11802,HR,96
+13356,Case Study,96
+10290,Technical,93
+12984,HR,48
+13391,Technical,74
+11090,Case Study,89
+13391,HR,38
+13343,Technical,72
+11117,HR,58
+12613,Technical,60
+12110,HR,51
+14190,Technical,51
+11992,HR,33
+12934,HR,79
+12121,HR,35
+14176,HR,77
+14006,HR,58
+11943,HR,86
+11399,HR,76
+14775,HR,73
+11207,Technical,49
+14538,Technical,46
+11333,Technical,91
+13176,HR,50
+10601,Case Study,42
+14169,Case Study,63
+10529,Case Study,78
+11627,Case Study,67
+14395,Case Study,79
+14306,Technical,71
+14643,HR,39
+13226,Technical,36
+14981,HR,89
+11894,Case Study,33
+10408,Technical,88
+14066,Case Study,59
+13494,Technical,37
+10798,Case Study,81
+12177,Case Study,44
+12284,HR,53
+11887,HR,76
+10825,Technical,74
+13079,Technical,74
+11140,Case Study,72
+11600,HR,75
+14460,Technical,86
+14507,Case Study,65
+10314,Technical,35
+13449,HR,90
+11668,Case Study,98
+10290,HR,43
+10341,Technical,49
+14356,Case Study,84
+11126,Case Study,51
+11737,HR,32
+12473,HR,51
+10910,Technical,99
+10516,HR,56
+14317,HR,87
+10552,Technical,60
+10699,HR,44
+10245,HR,80
+11881,Case Study,77
+13018,Technical,57
+12481,Technical,30
+12453,HR,58
+10932,HR,68
+10386,Technical,64
+13247,Case Study,49
+12251,Case Study,87
+12098,Technical,88
+14998,Technical,77
+12454,HR,70
+14920,Case Study,66
+10703,Technical,86
+10273,HR,81
+10279,HR,47
+10518,Case Study,38
+14695,HR,53
+11222,Case Study,75
+10907,Technical,74
+11949,HR,73
+10814,Case Study,42
+13018,Case Study,49
+13936,Technical,34
+12815,Technical,46
+12421,HR,53
+11162,Case Study,42
+12020,Technical,85
+14085,HR,31
+11502,Technical,50
+10384,HR,92
+10846,Technical,90
+10480,HR,91
+12410,Technical,41
+11353,HR,32
+11942,Technical,87
+13850,HR,30
+13927,Case Study,64
+12810,HR,82
+14026,HR,40
+10358,Case Study,50
+14396,HR,86
+14437,Case Study,91
+14340,Case Study,50
+13664,HR,34
+13426,HR,56
+13189,HR,52
+14772,Case Study,56
+11462,Case Study,64
+13087,HR,73
+11433,Technical,86
+13332,Case Study,81
+10890,HR,82
+14453,Technical,51
+10668,Case Study,84
+13733,Technical,39
+11814,Technical,74
+10890,Technical,31
+10881,HR,38
+13220,Technical,97
+11031,HR,85
+10093,Case Study,62
+13455,Case Study,93
+10303,Case Study,100
+11077,HR,81
+11251,HR,42
+12148,Case Study,50
+11460,Technical,49
+14665,HR,82
+12223,Technical,54
+10325,Technical,86
+11686,Case Study,51
+12034,HR,81
+12408,Case Study,89
+10445,HR,36
+11108,Case Study,56
+13811,Technical,35
+10066,Case Study,41
+12288,Technical,92
+12609,Case Study,71
+12224,Case Study,79
+12318,HR,68
+11166,Technical,47
+14701,Case Study,72
+11423,Case Study,58
+13852,Case Study,93
+14359,HR,78
+10048,HR,84
+12301,HR,54
+13967,HR,71
+12059,Technical,72
+14321,Case Study,69
+11116,Technical,94
+10076,Case Study,41
+13517,Case Study,73
+14955,Technical,39
+13768,HR,33
+10401,Technical,36
+12013,Case Study,65
+14444,HR,56
+10827,Case Study,88
+11245,HR,49
+10962,Technical,69
+11819,Case Study,90
+14284,HR,60
+14187,HR,39
+11885,HR,66
+13209,Technical,67
+11484,Technical,81
+11288,HR,78
+13543,HR,63
+11314,Case Study,65
+11542,Case Study,34
+12402,Case Study,57
+14611,Technical,37
+13707,Technical,39
+14911,Case Study,71
+10429,HR,47
+12107,Case Study,64
+11366,Technical,52
+13129,HR,86
+12315,HR,60
+10522,Technical,83
+14818,HR,69
+13395,HR,99
+14124,Technical,89
+13894,Case Study,95
+13540,HR,93
+10255,Technical,56
+13069,HR,55
+14276,Case Study,100
+10176,HR,59
+12812,Technical,45
+12872,Case Study,78
+13909,Case Study,37
+13742,Case Study,95
+13988,Technical,70
+11409,HR,37
+13262,Case Study,76
+12101,Case Study,51
+10370,HR,52
+10340,HR,52
+10731,HR,51
+12645,Case Study,78
+13487,Technical,94
+13822,Case Study,33
+11876,HR,32
+12470,HR,83
+10054,Case Study,75
+13200,Technical,48
+12441,Case Study,99
+10673,HR,69
+13926,Technical,60
+11165,HR,36
+12275,HR,73
+14053,Case Study,54
+11297,Technical,77
+10524,Technical,64
+13911,Case Study,30
+10479,HR,84
+10479,Technical,94
+14874,HR,31
+13557,HR,38
+14405,Case Study,78
+14579,Case Study,64
+12460,Technical,30
+11543,HR,59
+14355,Case Study,81
+14470,Case Study,54
+12051,Technical,72
+13113,Technical,71
+10421,Case Study,65
+11803,Technical,99
+10675,Technical,77
+13180,Case Study,74
+11463,Technical,57
+14956,Technical,64
+12064,HR,45
+13576,Technical,78
+14961,Technical,47
+10868,Case Study,89
+10923,Technical,97
+11936,Case Study,42
+12082,Technical,90
+14618,Case Study,57
+12079,Case Study,50
+11623,HR,50
+12100,Technical,69
+14222,Case Study,90
+10835,Technical,62
+13156,Technical,39
+12742,Technical,88
+11460,HR,83
+11464,HR,33
+11100,Case Study,85
+14339,HR,39
+11716,HR,51
+12315,Technical,80
+13656,Technical,53
+14140,Technical,32
+13162,HR,69
+13231,HR,57
+14038,Technical,31
+10085,Case Study,86
+12099,Case Study,56
+14613,HR,88
+12062,HR,95
+11766,Technical,72
+14192,HR,60
+10171,Case Study,33
+10731,Case Study,95
+12653,Case Study,75
+13774,Case Study,78
+14372,HR,53
+12350,Technical,88
+11908,HR,65
+13960,Technical,68
+14189,Technical,54
+11669,Case Study,76
+12630,HR,58
+13596,Technical,96
+13641,Case Study,97
+14563,Technical,86
+14667,Case Study,34
+12292,Case Study,99
+13588,Technical,55
+10538,Technical,65
+11479,Case Study,86
+12732,HR,39
+10917,Case Study,36
+11738,HR,55
+14119,Case Study,67
+14406,Technical,83
+12551,Technical,83
+10186,Case Study,71
+10112,Case Study,95
+13446,HR,92
+10198,HR,74
+10281,HR,60
+10586,HR,57
+13686,Technical,68
+13643,Technical,32
+14902,Technical,76
+14963,Technical,42
+10009,Technical,75
+10857,Case Study,57
+12512,Technical,83
+13704,Technical,98
+14241,Technical,62
+13298,HR,69
+11578,Case Study,37
+13073,Technical,67
+10925,Case Study,82
+12405,Case Study,87
+12653,Case Study,59
+11537,Technical,54
+11559,Case Study,49
+12432,Technical,58
+13774,Case Study,64
+13817,Technical,80
+12305,Technical,33
+13051,Technical,97
+13035,HR,49
+12949,Case Study,65
+13304,Technical,35
+13464,Case Study,75
+13813,Case Study,43
+11913,Case Study,58
+10710,Technical,52
+11755,Technical,80
+14166,Technical,75
+13167,Technical,97
+11513,Technical,66
+10678,HR,94
+10559,HR,61
+14651,Case Study,40
+14058,Technical,67
+10579,HR,79
+11417,Technical,75
+12603,Case Study,79
+12769,Case Study,85
+11373,Technical,45
+10030,Technical,67
+12504,Case Study,32
+11514,HR,39
+10901,Technical,51
+14195,Technical,96
+11541,HR,100
+12852,Technical,71
+10914,Technical,99
+10858,Technical,84
+13468,HR,44
+13488,HR,86
+10854,Case Study,48
+13724,Technical,34
+12591,Case Study,36
+10433,HR,40
+10122,HR,31
+12862,Technical,62
+12397,Case Study,84
+13481,HR,63
+12683,Case Study,35
+10146,Case Study,88
+14186,Technical,88
+13004,Technical,97
+13321,Case Study,62
+11014,Case Study,91
+13789,Case Study,44
+13596,Technical,76
+14281,Case Study,42
+11590,Technical,89
+14697,Technical,44
+14020,HR,73
+11741,HR,92
+12700,Case Study,40
+13286,Technical,46
+10412,HR,80
+12331,Technical,43
+14647,Case Study,100
+11725,Technical,98
+10767,HR,88
+10709,HR,49
+13949,Technical,95
+11217,Technical,79
+11502,HR,88
+12815,Technical,84
+11192,HR,99
+10874,HR,70
+12184,HR,58
+12526,Technical,76
+11735,Technical,41
+14558,Case Study,74
+14778,Technical,47
+10487,HR,75
+11992,Technical,65
+14810,Case Study,39
+10369,HR,67
+14728,Technical,60
+11245,Technical,69
+13804,Technical,56
+14535,Case Study,65
+10075,HR,100
+12943,Technical,32
+12206,Technical,94
+14333,Technical,38
+14617,Technical,97
+10955,Case Study,65
+11432,HR,93
+14876,Case Study,78
+13489,Technical,99
+10487,Case Study,46
+11280,Technical,50
+11054,HR,70
+14537,Case Study,83
+10845,HR,58
+13225,Technical,45
+12381,Technical,82
+10425,Technical,41
+11523,HR,35
+11242,Case Study,44
+10901,Case Study,44
+12542,Technical,54
+10217,HR,65
+11262,Technical,84
+13084,Case Study,50
+10958,HR,81
+10888,Technical,60
+13222,HR,54
+11954,HR,96
+13654,Case Study,66
+14958,Case Study,44
+11743,Case Study,87
+14599,Case Study,59
+13270,Case Study,73
+14491,Technical,81
+11857,HR,60
+12859,HR,48
+12010,HR,42
+12982,Technical,89
+13040,Technical,99
+14940,HR,77
+12944,HR,63
+13174,Case Study,36
+10901,Technical,91
+14410,HR,60
+14675,Case Study,82
+14847,Technical,68
+11858,Technical,81
+10921,HR,66
+13461,Case Study,48
+14624,Technical,44
+13700,Case Study,38
+12432,Technical,74
+14817,Technical,40
+11046,HR,54
+11872,Technical,70
+10056,HR,58
+14545,Technical,98
+14496,Case Study,33
+11567,Case Study,97
+11423,Technical,67
+14667,Technical,87
+11765,Technical,84
+10876,HR,33
+11440,Technical,100
+13348,Case Study,78
+10645,HR,94
+10850,HR,68
+10746,HR,95
+11408,HR,99
+11556,Technical,56
+14798,Case Study,72
+10306,HR,82
+13223,HR,68
+13144,Case Study,74
+11206,Case Study,82
+14605,Technical,64
+10813,Case Study,44
+11640,HR,69
+14417,Technical,80
+10419,Case Study,86
+12775,Technical,91
+14204,HR,71
+14508,Case Study,82
+14062,Case Study,46
+13882,Technical,35
+10285,Technical,81
+11719,Technical,46
+12151,Case Study,94
+14609,Technical,90
+10197,HR,64
+10526,Case Study,41
+13259,Technical,84
+13988,HR,41
+12246,Technical,65
+11009,Case Study,44
+10240,HR,93
+13765,Technical,65
+12621,Case Study,86
+11761,HR,62
+12053,Case Study,99
+13890,Case Study,88
+14397,Technical,62
+10346,Technical,94
+12569,Technical,65
+10863,HR,35
+12639,Case Study,37
+14287,Technical,77
+12236,Case Study,39
+12957,Case Study,69
+11089,Technical,80
+10579,Case Study,79
+12775,HR,34
+14368,HR,36
+13944,Case Study,47
+14512,HR,54
+11612,Technical,35
+10242,Technical,38
+13143,HR,85
+13374,HR,71
+10924,Case Study,56
+14420,HR,84
+11224,Technical,74
+12768,Technical,88
+13221,Case Study,96
+13675,Technical,30
+13141,HR,51
+12972,Technical,72
+13394,Technical,97
+14610,HR,97
+13757,Case Study,39
+11135,Case Study,33
+10935,Case Study,87
+12961,Technical,37
+14312,Technical,73
+11123,HR,90
+10625,Case Study,53
+11899,Case Study,57
+11069,Case Study,31
+10038,Technical,93
+13700,Case Study,33
+10878,Technical,32
+12947,Case Study,74
+14567,Case Study,60
+10039,Case Study,86
+10709,Technical,95
+11891,HR,55
+13167,HR,42
+13686,Technical,99
+14655,Technical,63
+11340,HR,46
+11463,HR,52
+10437,Case Study,39
+11912,Technical,80
+13216,Technical,63
+13375,Technical,59
+10597,HR,86
+14740,HR,30
+10156,Case Study,83
+13170,HR,35
+13514,HR,79
+14637,Case Study,44
+11430,HR,77
+11608,Case Study,39
+12436,Technical,96
+14231,HR,42
+12877,Case Study,66
+11196,Technical,75
+14240,Technical,32
+11816,Case Study,94
+14879,Case Study,75
+11341,Technical,53
+12722,Case Study,89
+11373,HR,43
+12606,Technical,93
+11723,HR,53
+14305,Case Study,98
+13976,Technical,95
+12637,Technical,50
+11201,HR,60
+11058,HR,65
+10236,HR,80
+14278,Technical,71
+10094,HR,49
+14341,Case Study,38
+14740,HR,50
+12874,Technical,56
+12262,HR,53
+11113,Case Study,42
+13545,Technical,68
+12370,Technical,79
+11611,Case Study,61
+10140,Case Study,55
+14558,Technical,37
+11745,Technical,80
+13751,Technical,41
+14589,HR,53
+11526,Technical,91
+13289,HR,33
+14591,Technical,75
+14928,Case Study,96
+11264,HR,32
+10880,Technical,81
+12719,HR,38
+11723,Technical,84
+14978,Technical,33
+11522,HR,94
+12292,HR,37
+14659,Case Study,65
+13493,HR,87
+13010,Case Study,31
+11612,Technical,93
+13964,Case Study,48
+11710,HR,64
+13536,Technical,86
+11606,Case Study,73
+14752,Technical,96
+13192,Technical,30
+13939,Case Study,85
+12293,Technical,41
+14925,HR,53
+12236,Case Study,63
+13039,Case Study,96
+14949,Technical,37
+14051,Case Study,89
+14262,Case Study,54
+10812,Technical,35
+12282,HR,97
+11893,Case Study,70
+11594,Technical,94
+12903,Technical,79
+14854,Technical,69
+14101,Technical,43
+11044,HR,52
+14771,Case Study,91
+10491,Technical,48
+13332,Technical,90
+13852,Case Study,71
+11404,Technical,39
+13545,Case Study,43
+13992,HR,40
+14440,HR,79
+14893,Technical,75
+14530,Technical,71
+13046,HR,51
+12237,Technical,73
+11110,Case Study,36
+13990,HR,85
+14051,HR,83
+14636,Case Study,65
+14862,HR,67
+12369,Technical,84
+14289,Technical,40
+13390,HR,85
+14592,Case Study,91
+14547,Case Study,90
+12869,HR,51
+11887,Case Study,64
+12742,Technical,53
+11788,HR,57
+10906,HR,41
+12375,Technical,65
+13884,Technical,36
+14140,Case Study,75
+10309,Technical,84
+10349,Technical,89
+13516,Case Study,83
+14032,Technical,82
+13915,Technical,79
+12310,Case Study,51
+13927,HR,43
+12004,Technical,50
+10888,HR,65
+12926,HR,65
+10312,Case Study,95
+12688,Case Study,98
+14592,HR,86
+13768,Case Study,50
+13465,Technical,63
+12131,Technical,55
+13367,HR,52
+11898,HR,87
+10571,Case Study,65
+13439,HR,98
+11952,Technical,58
+12740,HR,34
+11842,HR,47
+11855,Case Study,39
+14339,Technical,68
+11140,HR,38
+11406,Case Study,86
+13083,Technical,98
+12011,Technical,69
+12554,Technical,54
+10134,Technical,36
+12779,Technical,45
+14187,Technical,56
+13527,Case Study,65
+10997,Case Study,38
+12763,Case Study,59
+10005,Technical,39
+14566,HR,76
+13081,HR,63
+12392,Technical,87
+14585,Case Study,31
+14327,HR,43
+13907,Technical,61
+10464,Technical,41
+10749,Case Study,93
+13933,Technical,42
+14729,HR,59
+14910,Technical,61
+10977,Case Study,80
+11836,Case Study,61
+13816,Technical,60
+12035,HR,83
+10095,Case Study,46
+13519,Case Study,46
+13606,Technical,81
+14788,Technical,91
+12273,HR,37
+12174,HR,50
+13861,Technical,78
+11631,Technical,82
+11520,Case Study,43
+14978,HR,62
+12362,Technical,66
+14633,Case Study,89
+14052,Technical,96
+10235,HR,82
+10263,Technical,87
+10095,HR,47
+12052,HR,68
+10206,Case Study,36
+12718,Case Study,62
+12835,Technical,52
+12147,Technical,85
+13310,HR,61
+14486,HR,47
+12205,Technical,70
+13117,HR,69
+12771,Technical,69
+10681,Case Study,79
+14256,Case Study,87
+10737,HR,36
+11247,Case Study,91
+11409,Case Study,31
+11495,Technical,87
+11571,HR,64
+11725,Case Study,38
+11471,HR,62
+10205,Technical,49
+12638,Case Study,61
+14819,Technical,33
+11251,Technical,99
+10387,HR,58
+12990,Technical,66
+11167,Technical,32
+14203,Technical,66
+14527,Case Study,70
+13259,HR,55
+14063,HR,33
+14772,Case Study,43
+12591,Case Study,89
+10636,Technical,70
+10142,HR,63
+10594,Technical,66
+10342,Technical,61
+10069,HR,95
+13890,HR,78
+14143,Case Study,44
+14615,Case Study,97
+11589,Technical,100
+14308,Case Study,63
+13934,Case Study,61
+13033,Case Study,38
+14528,Technical,50
+14908,Technical,97
+11933,Case Study,34
+14980,Case Study,99
+13596,HR,80
+11417,Case Study,52
+13226,Case Study,68
+11877,HR,92
+14733,HR,35
+13139,Case Study,47
+13323,Case Study,79
+10956,Case Study,57
+14570,Case Study,52
+12063,Technical,60
+14348,HR,69
+14116,HR,52
+10248,HR,70
+10881,Technical,49
+11748,Technical,69
+13986,Technical,66
+10961,HR,78
+14248,Case Study,68
+13520,Technical,67
+13870,Case Study,63
+10080,Technical,69
+12066,Case Study,48
+11405,Technical,51
+12871,Technical,43
+12764,HR,71
+13597,Case Study,78
+11535,Technical,53
+14878,HR,58
+10186,Technical,86
+11287,Technical,72
+11280,Technical,57
+11550,Case Study,33
+13091,Case Study,67
+10926,Technical,59
+10777,HR,82
+13770,Technical,86
+10331,HR,82
+11596,Technical,67
+13749,Technical,84
+13709,Case Study,56
+14072,HR,70
+12192,HR,46
+10640,Case Study,59
+13345,Case Study,73
+13490,Technical,73
+12827,HR,41
+12093,Case Study,36
+12241,Case Study,32
+11569,HR,98
+11489,Case Study,77
+13754,Technical,79
+14521,Technical,89
+13199,HR,62
+13622,HR,84
+12052,Case Study,72
+14364,Case Study,54
+12171,HR,47
+11298,HR,43
+10092,HR,76
+12983,Case Study,42
+10721,HR,71
+13220,Technical,39
+14079,Case Study,56
+14487,Technical,93
+12442,HR,44
+13391,Technical,59
+13787,HR,69
+14198,Case Study,100
+14274,Case Study,69
+14507,Case Study,61
+14127,Case Study,85
+12965,HR,37
+14931,Case Study,70
+12140,Technical,35
+14581,Case Study,48
+10599,Case Study,100
+10316,Technical,67
+12734,Technical,100
+12159,HR,52
+13300,Technical,60
+14966,Case Study,87
+13056,Technical,82
+11357,Technical,33
+10521,HR,38
+12825,Case Study,94
+11425,HR,69
+14692,Technical,86
+14259,Technical,79
+11769,Case Study,99
+11066,Case Study,92
+12440,HR,56
+12931,Technical,70
+10923,HR,53
+13172,Case Study,97
+11176,Technical,56
+10769,Technical,40
+11542,Case Study,96
+10379,Technical,93
+13982,Case Study,45
+11166,Technical,53
+12520,Case Study,43
+14612,Technical,34
+12807,Technical,36
+14248,Case Study,85
+14071,Case Study,97
+10287,Case Study,37
+12112,HR,60
+13812,Technical,39
+14086,Case Study,65
+10626,HR,100
+10271,Technical,43
+13011,Technical,71
+13445,Technical,65
+13760,HR,42
+13197,HR,90
+11824,Technical,84
+13313,Case Study,82
+10179,Technical,51
+14357,HR,31
+12037,Case Study,35
+12794,HR,66
+13341,Technical,91
+11522,Case Study,50
+13922,Case Study,51
+14325,HR,81
+11687,Technical,99
+12018,HR,80
+13001,HR,60
+14258,Case Study,44
+11733,Technical,69
+11933,Technical,46
+10868,Technical,61
+11091,Case Study,91
+10820,Case Study,49
+12149,Case Study,52
+13212,Case Study,63
+14249,Case Study,75
+12026,Case Study,52
+13410,Case Study,30
+11939,Technical,86
+14466,Case Study,33
+14705,HR,39
+14307,HR,68
+11115,Case Study,56
+13211,Technical,79
+11798,HR,77
+14702,Case Study,39
+14663,Case Study,35
+14137,HR,90
+11783,Case Study,89
+12843,Technical,58
+10481,Technical,56
+13543,Technical,82
+14766,Case Study,84
+11291,Technical,78
+12751,HR,72
+13414,Case Study,63
+13355,HR,39
+10807,Technical,43
+10506,HR,84
+14030,Technical,35
+14125,Technical,100
+14331,Case Study,48
+12423,HR,62
+14614,HR,81
+12450,Case Study,61
+10757,Case Study,51
+14722,Technical,77
+14609,Technical,31
+12256,Technical,35
+13635,Case Study,34
+13310,Technical,59
+11467,Case Study,75
+10762,Case Study,40
+12400,Case Study,52
+13551,Technical,54
+13282,HR,68
+10014,Technical,67
+13517,Technical,43
+14649,HR,46
+10691,Technical,77
+10298,Case Study,75
+10711,Technical,46
+10484,HR,64
+10889,HR,87
+13578,Technical,70
+12879,Technical,74
+13912,HR,56
+12210,Technical,67
+10840,Technical,100
+12765,HR,42
+12052,HR,100
+10154,Case Study,70
+10532,Case Study,94
+12518,HR,89
+10570,Case Study,92
+10943,Technical,59
+10565,HR,77
+11650,Case Study,59
+14822,Case Study,60
+11745,HR,52
+11521,Technical,32
+10442,Case Study,57
+13299,Case Study,64
+10786,HR,34
+11313,Technical,37
+12993,HR,47
+10851,Technical,77
+11513,HR,59
+13249,Case Study,38
+10044,HR,67
+11816,HR,70
+12599,Case Study,55
+12636,Technical,82
+10985,Case Study,89
+10996,HR,88
+14821,HR,60
+14725,Case Study,41
+11032,Case Study,74
+12691,Case Study,98
+10443,Case Study,49
+14615,Technical,70
+11984,Case Study,43
+14058,Technical,50
+10467,Technical,81
+12474,Case Study,86
+13068,HR,95
+14524,Case Study,34
+10931,Case Study,41
+10409,Technical,58
+11545,Technical,31
+10421,HR,97
+13380,HR,79
+10463,Technical,98
+11779,Technical,70
+12963,HR,42
+12331,Case Study,72
+12633,Case Study,79
+11138,Technical,85
+14436,Technical,54
+11279,Case Study,64
+13401,Case Study,31
+14073,Technical,46
+11518,Technical,34
+12502,HR,57
+12448,Case Study,50
+14117,HR,59
+12383,Technical,33
+10744,HR,97
+14407,Technical,97
+10664,HR,62
+13494,Technical,70
+13967,Technical,43
+11995,HR,76
+12384,Technical,81
+10248,HR,85
+10734,HR,52
+11556,Case Study,75
+12542,Technical,38
+14890,Case Study,80
+11378,Case Study,33
+11092,Case Study,58
+14468,Case Study,90
+10749,Case Study,61
+12294,Case Study,60
+13647,HR,94
+12167,Technical,33
+14416,Technical,63
+14334,Case Study,84
+12338,Technical,96
+11009,HR,57
+12799,Case Study,80
+13899,HR,41
+13217,Case Study,74
+10333,Case Study,58
+13914,HR,66
+14428,Case Study,74
+12176,Case Study,72
+13242,Technical,64
+10177,Case Study,94
+14680,Case Study,88
+13365,Technical,62
+11589,Case Study,81
+11250,Case Study,40
+12321,HR,58
+10989,Case Study,48
+11661,Case Study,61
+10461,Case Study,80
+12408,HR,37
+14053,Technical,62
+11250,Technical,51
+12128,Case Study,84
+11250,HR,56
+11602,Case Study,66
+14273,HR,38
+13332,HR,46
+13319,Case Study,49
+12713,HR,34
+13069,Technical,47
+13883,HR,39
+10849,HR,45
+11816,Case Study,50
+11858,HR,80
+12057,Technical,89
+13020,Case Study,63
+12620,Case Study,61
+14187,HR,39
+11488,Technical,94
+13681,HR,70
+13021,Case Study,80
+14298,Technical,35
+13310,Case Study,81
+10235,Technical,44
+12823,Technical,53
+14378,Case Study,37
+11878,HR,47
+13201,HR,35
+10973,HR,66
+12530,Technical,79
+12774,Case Study,90
+12595,HR,82
+14904,HR,35
+13258,HR,68
+14116,HR,68
+12363,Case Study,35
+13183,HR,50
+12918,Case Study,69
+12456,HR,54
+13822,Case Study,54
+11903,Case Study,82
+14644,HR,93
+13287,HR,78
+14012,HR,83
+12997,HR,36
+12981,HR,61
+14563,Case Study,70
+14822,Technical,62
+12241,Technical,51
+10201,Technical,56
+11564,Case Study,70
+11290,Technical,48
+13938,Case Study,93
+14291,Technical,37
+11960,HR,40
+11381,Technical,42
+14558,HR,54
+13594,Case Study,64
+13533,HR,40
+13284,HR,60
+13444,Case Study,67
+10850,Case Study,47
+13443,Technical,62
+10183,Case Study,99
+13324,HR,34
+13756,Technical,56
+12416,HR,70
+11412,Technical,55
+10250,Case Study,58
+11121,Case Study,54
+10381,Technical,34
+11306,HR,63
+11455,Case Study,63
+10064,Case Study,81
+10936,Technical,70
+11558,Case Study,87
+14853,Case Study,65
+14311,Technical,97
+10045,HR,98
+11159,Case Study,81
+11275,Technical,100
+14083,HR,89
+11770,HR,35
+13019,HR,65
+14196,Case Study,51
+14393,Technical,50
+14524,HR,98
+13162,Technical,98
+12237,Technical,51
+13906,Technical,58
+13089,HR,46
+12505,Case Study,91
+12661,HR,94
+12671,HR,77
+11404,Case Study,38
+12182,HR,67
+13881,Technical,65
+12813,Case Study,89
+12159,HR,97
+13820,Technical,85
+12052,Case Study,45
+14097,HR,51
+12830,Technical,78
+10017,HR,69
+14350,HR,70
+13059,HR,65
+10876,Technical,54
+13475,HR,65
+14165,Case Study,81
+14403,HR,44
+11947,Case Study,47
+14265,Case Study,32
+10310,Case Study,34
+11717,Case Study,62
+10803,Case Study,77
+12204,HR,36
+12525,Case Study,57
+11893,Case Study,84
+14552,Case Study,45
+12391,Case Study,67
+13627,HR,48
+13502,Case Study,65
+10483,HR,93
+14324,Technical,87
+14477,HR,60
+14194,Case Study,66
+11353,HR,89
+11427,Technical,38
+14950,HR,97
+14551,Case Study,56
+13606,Case Study,67
+13149,Case Study,86
+14281,HR,61
+14522,HR,60
+11693,Case Study,71
+10677,HR,79
+12553,Technical,89
+13016,HR,66
+14871,HR,53
+10514,Technical,92
+10791,HR,57
+14445,Case Study,78
+10495,Case Study,46
+12312,Technical,89
+10898,Technical,47
+13243,Technical,30
+14783,Technical,67
+14059,Case Study,39
+14989,Case Study,80
+10230,HR,82
+10017,Technical,55
+11095,Case Study,96
+12522,Technical,51
+14266,Case Study,94
+10488,Technical,63
+14455,Technical,95
+10773,HR,89
+10420,Case Study,96
+12796,Technical,44
+14407,Case Study,61
+10062,Technical,61
+11329,HR,56
+13334,HR,36
+12128,Case Study,59
+13731,Technical,78
+10337,Case Study,56
+10941,HR,90
+14295,Case Study,71
+12296,Case Study,99
+13413,Case Study,37
+14713,HR,63
+11735,Technical,64
+14320,HR,98
+10821,Case Study,32
+11091,Technical,60
+11875,HR,31
+14241,Technical,94
+12989,Case Study,65
+13380,Case Study,87
+11349,Case Study,97
+10928,HR,50
+11616,Technical,80
+12761,Technical,83
+12276,Case Study,70
+11865,HR,50
+12372,Case Study,55
+12067,HR,90
+10319,Case Study,72
+10479,HR,75
+10825,Technical,61
+10916,Case Study,59
+10604,Case Study,97
+12573,HR,36
+11245,Technical,82
+11419,Technical,37
+13734,Technical,93
+13601,HR,62
+12125,HR,55
+11736,Technical,91
+13226,Technical,60
+11456,Technical,41
+12134,Technical,31
+10240,Case Study,31
+12121,HR,69
+10412,HR,64
+13758,Case Study,86
+10355,HR,81
+13626,Technical,63
+10922,Technical,77
+11703,Technical,41
+14347,Technical,77
+14114,Case Study,52
+10349,Case Study,66
+14716,HR,88
+14502,Case Study,46
+11608,Technical,88
+14626,Case Study,92
+10249,HR,55
+14040,HR,49
+11727,HR,59
+14729,Technical,100
+12982,Technical,93
+12884,HR,99
+14631,HR,55
+13683,HR,65
+11438,Case Study,37
+13633,Case Study,81
+10213,Technical,63
+12271,HR,93
+12814,HR,98
+10431,HR,78
+11022,HR,39
+12581,Case Study,52
+14550,Case Study,64
+13182,Technical,52
+13938,Technical,85
+13174,Case Study,41
+13662,Case Study,82
+13674,HR,62
+12120,Technical,98
+11005,HR,98
+14020,Case Study,36
+14022,HR,75
+13042,Case Study,44
+12279,Case Study,75
+11095,Technical,98
+14332,HR,78
+10153,HR,82
+14245,Case Study,50
+13937,Case Study,64
+11807,HR,48
+11960,Technical,37
+11248,Case Study,97
+10203,Technical,72
+12252,Case Study,72
+11542,Technical,89
+13994,Case Study,63
+13194,Case Study,37
+11073,HR,88
+11740,HR,54
+13378,Technical,78
+13611,Case Study,64
+12068,HR,52
+11730,Case Study,75
+13791,Case Study,93
+10058,HR,32
+11304,Technical,59
+10182,HR,44
+10289,Case Study,55
+13222,Case Study,91
+10061,Case Study,53
+11119,HR,71
+12229,Case Study,74
+10652,Technical,53
+14969,Technical,97
+12948,HR,84
+12649,HR,61
+11881,HR,71
+12107,HR,89
+13139,Technical,31
+10860,Technical,80
+10395,Technical,64
+10718,Case Study,44
+11629,Technical,30
+11856,Case Study,91
+10098,HR,67
+10980,Case Study,42
+14189,Technical,96
+12236,Technical,66
+10011,HR,63
+10934,HR,71
+13780,Technical,100
+10002,Technical,70
+12736,Case Study,97
+12781,Case Study,48
+11225,HR,85
+14225,HR,87
+13014,HR,72
+13675,HR,84
+10598,HR,74
+14963,Case Study,77
+10701,Case Study,39
+14813,Case Study,49
+11391,HR,86
+10718,Technical,69
+13312,Technical,50
+14387,Technical,35
+13336,Case Study,35
+14354,HR,30
+12759,Technical,55
+14640,Technical,93
+13468,HR,78
+14634,Case Study,31
+10461,Case Study,58
+14065,HR,45
+11665,HR,94
+12521,Technical,92
+10058,Case Study,41
+13621,HR,80
+11729,Technical,33
+12088,Case Study,92
+12537,Technical,94
+13668,HR,70
+12406,Technical,49
+12797,Case Study,82
+13818,Technical,87
+12563,Case Study,64
+11368,Technical,85
+11998,Case Study,30
+13747,HR,37
+12631,HR,86
+10882,Technical,70
+13641,HR,94
+14967,HR,56
+11751,Technical,30
+11726,Case Study,50
+14444,HR,94
+10003,HR,31
+10233,Technical,84
+12317,HR,66
+13544,Technical,41
+12139,Technical,72
+13613,HR,71
+13011,Case Study,42
+14229,Case Study,83
+13016,Case Study,43
+12331,Case Study,56
+13535,Technical,68
+13879,Case Study,35
+11543,Case Study,32
+12338,Case Study,64
+14467,Case Study,80
+13848,Technical,45
+10929,Technical,75
+13391,Case Study,55
+10036,Case Study,72
+13234,Technical,61
+12566,Technical,69
+12066,Technical,49
+13442,HR,35
+10381,Case Study,89
+13411,Technical,100
+10100,Technical,71
+13755,HR,78
+11754,Technical,73
+14637,Technical,45
+13674,Case Study,50
+11446,HR,49
+11999,HR,93
+11457,Technical,62
+13925,HR,32
+11298,HR,48
+10690,HR,76
+10347,Case Study,63
+12450,HR,31
+13744,Technical,59
+10307,Case Study,61
+13996,Technical,84
+13002,Technical,45
+13302,HR,89
+13814,Technical,86
+10532,Technical,96
+14850,Technical,77
+13939,Technical,78
+12153,Case Study,69
+13776,HR,37
+11606,Case Study,79
+11561,Case Study,79
+14311,HR,51
+12997,Technical,42
+11655,HR,39
+14808,Technical,40
+11714,Technical,41
+14827,Case Study,55
+12499,HR,46
+11945,Case Study,46
+10680,Technical,85
+11305,HR,65
+14839,Case Study,98
+13506,Case Study,32
+10005,HR,33
+13565,Case Study,36
+10643,HR,67
+12197,HR,30
+12281,Technical,71
+11700,Case Study,45
+10105,Technical,32
+11152,HR,35
+14151,Technical,76
+14545,HR,33
+11598,HR,70
+12984,Case Study,35
+13961,HR,71
+12678,Technical,55
+13154,Technical,59
+14913,Technical,100
+11171,Technical,43
+11941,Technical,86
+14407,HR,87
+10346,Case Study,73
+13910,Technical,52
+14097,Case Study,91
+10545,Technical,88
+10334,Technical,73
+13008,HR,92
+13382,Technical,90
+14348,Technical,83
+13849,HR,33
+13599,HR,30
+10461,Case Study,100
+10293,HR,60
+12078,Case Study,50
+11833,Technical,59
+11174,HR,76
+11233,Technical,48
+12552,Technical,92
+14093,Case Study,47
+11101,Technical,51
+14692,Case Study,52
+13580,Technical,77
+11345,HR,65
+12032,Case Study,99
+10739,HR,55
+12658,HR,57
+11553,Case Study,88
+10320,Technical,92
+12821,Technical,83
+11393,Technical,44
+10942,Technical,95
+12922,Case Study,44
+12110,HR,60
+11634,HR,39
+13626,Case Study,66
+12923,HR,60
+10460,HR,72
+14711,HR,86
+13634,Case Study,81
+11061,Case Study,90
+11141,Technical,93
+14084,HR,41
+11474,Case Study,41
+14111,HR,90
+14179,HR,91
+10600,HR,47
+14484,Technical,81
+10479,Technical,62
+12709,HR,72
+13279,Technical,87
+11046,Case Study,96
+11467,HR,49
+14091,Case Study,53
+13390,HR,93
+10768,HR,52
+10886,Technical,76
+11318,HR,56
+14484,HR,59
+12605,HR,62
+12296,Technical,87
+14578,Case Study,41
+11402,Case Study,90
+13836,HR,95
+14593,HR,97
+11272,HR,33
+12021,Technical,88
+10580,HR,75
+14412,Case Study,97
+11763,HR,61
+14464,HR,40
+14833,Technical,38
+12637,Case Study,82
+10717,Case Study,44
+10219,Technical,63
+11391,Case Study,71
+10445,Technical,54
+14302,Technical,99
+10789,HR,31
+10823,Technical,33
+13422,Case Study,89
+12194,Technical,52
+11204,Technical,99
+12950,HR,83
+13782,HR,98
+11205,Technical,72
+14024,Case Study,94
+13541,Technical,62
+10081,Case Study,65
+14548,Case Study,81
+12783,Technical,67
+10848,Case Study,41
+11463,HR,69
+11744,Technical,86
+12192,HR,86
+13520,Case Study,56
+12299,HR,98
+10763,HR,81
+12038,HR,42
+13305,Case Study,81
+11990,HR,48
+14233,HR,92
+11055,Case Study,65
+14313,HR,58
+14095,Case Study,85
+11327,Technical,75
+14480,Case Study,75
+12057,Case Study,88
+11399,Technical,81
+12571,Case Study,97
+12996,HR,80
+10805,Technical,86
+14953,Technical,46
+13752,HR,60
+14091,Technical,53
+12943,Technical,82
+12384,Technical,31
+10824,Case Study,79
+12570,Technical,41
+14912,Technical,76
+13604,HR,91
+13506,Technical,42
+14145,HR,86
+10451,Case Study,50
+11674,Technical,66
+11826,Case Study,73
+10746,HR,32
+12585,HR,98
+12874,Technical,99
+10860,Case Study,50
+13384,Case Study,57
+14324,HR,93
+14025,Technical,48
+11960,Case Study,72
+12301,Technical,54
+13108,HR,75
+13395,HR,70
+10331,Case Study,70
+11779,Technical,54
+11156,Technical,32
+10082,Case Study,49
+14339,Technical,84
+14965,Case Study,82
+11583,Technical,80
+13671,Technical,39
+12929,Case Study,90
+12549,HR,76
+13096,Case Study,55
+14201,Technical,30
+12178,HR,43
+13394,HR,45
+10393,HR,73
+10829,HR,58
+13685,HR,37
+12187,HR,39
+12030,Technical,47
+13489,Technical,85
+14876,HR,60
+11492,HR,41
+14493,Technical,80
+10094,Case Study,98
+12930,HR,95
+11867,Case Study,60
+11996,HR,55
+13750,Technical,33
+10124,HR,96
+14354,HR,39
+12318,Case Study,42
+14068,HR,30
+10855,Case Study,60
+10607,Technical,79
+10070,Case Study,81
+12803,Technical,35
+13640,HR,38
+10629,HR,39
+14036,HR,56
+10416,Technical,74
+14679,Case Study,39
+13735,HR,40
+10094,Case Study,33
+14148,Case Study,89
+11375,HR,57
+13986,Case Study,43
+10321,Case Study,93
+10637,Technical,74
+11116,HR,100
+11469,HR,94
+12074,HR,50
+14353,Technical,33
+10692,HR,74
+10099,Case Study,92
+13905,HR,86
+11122,HR,66
+11576,Case Study,30
+13437,HR,92
+12967,HR,77
+10401,HR,42
+11271,Case Study,35
+13389,Case Study,62
+10923,Technical,89
+12420,HR,60
+10578,HR,51
+12120,Case Study,31
+12807,Case Study,52
+12795,Case Study,37
+10862,HR,77
+11357,HR,78
+11749,HR,92
+14576,Technical,34
+10057,Case Study,50
+14803,Technical,50
+10312,HR,50
+12208,Technical,75
+10805,Technical,40
+13266,HR,96
+11649,HR,90
+13284,Technical,100
+10350,Case Study,91
+11379,HR,40
+14907,HR,33
+12671,HR,46
+11200,Technical,79
+14195,Technical,76
+11961,Case Study,31
+10302,Case Study,49
+10915,Technical,77
+12677,Case Study,62
+10442,HR,78
+12746,Case Study,100
+12357,Technical,62
+14972,HR,89
+10441,HR,76
+12104,Case Study,56
+14043,Case Study,45
+11856,Case Study,88
+10358,Case Study,91
+10692,Case Study,80
+14433,Case Study,68
+14608,HR,85
+10485,Case Study,34
+13959,Case Study,42
+14493,Technical,78
+13468,Case Study,59
+14144,Technical,58
+10410,Case Study,90
+13375,HR,51
+10943,HR,82
+14111,Technical,93
+10544,Technical,77
+14426,Technical,50
+10683,Technical,38
+12850,Case Study,65
+11427,HR,35
+12883,Case Study,82
+12325,Technical,36
+10417,HR,32
+10917,HR,43
+12688,Technical,75
+14552,Technical,95
+12936,HR,39
+12143,HR,50
+11141,HR,33
+12521,Case Study,67
+14985,Case Study,82
+13025,HR,70
+11776,Case Study,86
+14414,Case Study,66
+14069,Technical,34
+11331,Case Study,70
+10926,HR,77
+10149,Case Study,47
+13909,Case Study,30
+13346,Case Study,69
+12896,Technical,62
+11497,Case Study,85
+14242,HR,54
+14055,Technical,62
+14913,HR,81
+12221,Technical,78
+14456,Case Study,48
+14967,Case Study,81
+11212,Case Study,50
+10198,Case Study,86
+10720,Technical,38
+12968,HR,48
+11408,HR,72
+14171,Technical,46
+11581,Case Study,100
+11020,HR,35
+11877,Case Study,55
+14616,Case Study,77
+11508,Case Study,98
+14235,Case Study,82
+12799,Technical,55
+13584,HR,63
+12891,HR,56
+12447,HR,67
+12453,Technical,30
+11094,Case Study,91
+12381,Technical,98
+14964,Technical,69
+13260,Case Study,62
+11528,HR,50
+11984,HR,95
+10404,Technical,99
+13898,HR,73
+13346,Case Study,38
+12366,HR,62
+12020,HR,77
+11677,Case Study,49
+13731,Case Study,73
+14592,Technical,47
+12453,Technical,95
+14085,HR,63
+14018,Case Study,86
+14815,Technical,53
+14580,HR,99
+11589,Case Study,57
+14710,HR,46
+11562,HR,97
+10580,Case Study,75
+11809,HR,63
+10983,HR,55
+11311,Case Study,65
+10279,Technical,100
+12035,Technical,91
+12100,Technical,42
+10219,HR,72
+10407,Case Study,39
+12551,Case Study,41
+14392,Case Study,87
+10217,Technical,79
+14852,HR,31
+12676,Case Study,32
+14014,Case Study,69
+10075,Case Study,74
+12834,Case Study,57
+13093,Case Study,44
+12368,Case Study,32
+10146,HR,82
+14372,Technical,81
+10057,Case Study,98
+10077,HR,89
+11825,Technical,88
+13308,Technical,38
+13893,Case Study,86
+10825,HR,63
+13848,Case Study,99
+10998,Case Study,87
+11519,Case Study,31
+11865,Case Study,85
+10573,Case Study,54
+10940,Case Study,74
+11689,Technical,43
+14929,Case Study,99
+10084,Technical,52
+13114,Technical,31
+11327,Case Study,62
+10571,HR,48
+10868,Technical,90
+11391,Case Study,96
+10138,HR,54
+10512,Technical,35
+13191,Case Study,42
+11907,Case Study,87
+13538,Case Study,47
+11592,Technical,89
+13723,HR,38
+11754,Case Study,67
+10516,Case Study,84
+11494,HR,100
+14511,Technical,72
+10796,HR,34
+14027,HR,42
+14992,Technical,63
+12574,Case Study,89
+14936,Technical,100
+12062,Case Study,40
+10050,HR,98
+11707,Case Study,37
+14973,HR,59
+14842,HR,85
+12262,HR,31
+12194,Technical,95
+14317,Case Study,73
+13906,HR,45
+14495,Technical,75
+12457,Technical,92
+11111,Case Study,32
+10068,HR,81
+14841,Case Study,52
+14446,Case Study,78
+11810,HR,87
+13341,Case Study,75
+13592,Technical,36
+11097,HR,30
+11420,Technical,54
+13768,Technical,69
+11202,HR,65
+14382,Technical,67
+13655,HR,88
+11915,Technical,87
+12669,Technical,39
+10357,Case Study,92
+14901,Case Study,56
+11751,Case Study,61
+12552,HR,34
+13870,Technical,71
+12394,Case Study,83
+14631,Technical,55
+10939,Case Study,90
+13387,Technical,84
+10939,Technical,56
+12739,Technical,99
+10425,HR,88
+12485,Case Study,78
+13278,HR,58
+12523,Case Study,53
+14064,HR,53
+12862,Technical,49
+13711,Case Study,88
+14799,HR,77
+10162,Case Study,82
+12777,Case Study,46
+11040,Technical,98
+12732,Case Study,39
+13685,Technical,43
+13444,HR,91
+14002,HR,30
+14898,Case Study,92
+13144,Technical,98
+10870,Technical,74
+13627,HR,33
+10201,HR,81
+10216,HR,36
+11030,HR,80
+12137,HR,42
+13666,Technical,63
+11512,Case Study,51
+14953,Technical,58
+12904,HR,99
+10276,HR,100
+14967,HR,31
+12774,Technical,41
+10541,HR,56
+14486,HR,50
+13875,HR,96
+13511,Technical,96
+11235,Case Study,53
+13822,Technical,80
+10702,Case Study,76
+13232,Technical,71
+12163,Case Study,51
+11615,Case Study,97
+10771,Case Study,93
+13155,Case Study,85
+13912,Case Study,48
+14138,Case Study,42
+13074,Case Study,47
+13431,Case Study,49
+11637,Case Study,63
+10201,Case Study,48
+11007,HR,94
+10319,Technical,84
+10795,HR,61
+11288,Case Study,49
+13962,Technical,61
+11907,HR,45
+13322,HR,77
+10840,Technical,86
+14847,Case Study,87
+12855,Case Study,43
+11266,HR,90
+10140,Technical,90
+11487,Case Study,37
+14465,Case Study,87
+14722,HR,39
+13270,HR,46
+12128,Technical,94
+11386,Technical,68
+12633,HR,58
+11194,Technical,66
+14026,HR,64
+14462,Technical,74
+12839,Case Study,49
+11373,Case Study,89
+12358,Case Study,98
+13901,Technical,90
+14178,Technical,48
+12281,HR,41
+14995,Technical,83
+10842,Case Study,68
+14964,Technical,93
+12392,Technical,66
+13390,Case Study,30
+13300,HR,59
+12766,HR,65
+10116,Technical,81
+10936,Case Study,39
+12682,HR,31
+10918,Case Study,98
+11997,Case Study,96
+14548,Technical,85
+10460,Technical,84
+12153,Case Study,34
+12660,Technical,62
+10435,Technical,68
+10773,Technical,86
+10222,Case Study,50
+11761,Case Study,61
+13748,HR,58
+11809,Technical,34
+12384,HR,93
+14798,Technical,68
+10864,Case Study,53
+13688,Case Study,57
+12020,Technical,82
+12622,HR,64
+10611,HR,90
+13284,Technical,91
+12762,Technical,63
+10615,HR,82
+10120,Technical,53
+13668,HR,71
+13573,Technical,66
+12400,Case Study,100
+10317,Technical,83
+11698,HR,100
+12292,HR,71
+10512,Technical,56
+12389,Case Study,67
+10253,HR,100
+11847,Technical,73
+11585,Technical,71
+11510,Technical,62
+13499,HR,65
+13544,HR,81
+12008,Case Study,73
+13124,Technical,48
+13218,Technical,61
+13932,Technical,33
+13967,Technical,85
+12478,Case Study,48
+11736,Technical,36
+11100,HR,89
+12190,HR,81
+13885,Case Study,43
+14066,Case Study,54
+12591,Technical,92
+14523,Technical,71
+14512,HR,93
+12057,HR,49
+11364,Case Study,35
+10947,HR,91
+10123,HR,100
+11445,Technical,66
+12115,HR,100
+13884,HR,84
+13133,HR,32
+12626,Technical,85
+14819,Technical,33
+14256,Technical,97
+12327,Case Study,97
+12199,Case Study,77
+14627,Case Study,58
+13856,Case Study,41
+13879,HR,82
+10427,Case Study,76
+10049,HR,52
+11700,Case Study,77
+12642,Case Study,75
+11577,Case Study,37
+12731,Case Study,91
+12515,Case Study,76
+13846,Case Study,40
+11877,HR,39
+13476,HR,89
+13124,Technical,33
+13617,Case Study,87
+13342,HR,46
+13160,Case Study,99
+11206,Technical,92
+11859,HR,54
+11450,HR,72
+13372,Technical,91
+11630,Technical,73
+10648,Technical,39
+11767,Technical,37
+13121,Case Study,94
+14571,Case Study,83
+11980,Technical,86
+10128,HR,35
+10424,Technical,62
+12954,Technical,68
+14014,HR,100
+12762,HR,73
+12304,HR,69
+11521,HR,97
+12880,Case Study,33
+11359,Technical,40
+10134,HR,79
+13059,Case Study,70
+11996,Technical,72
+11195,HR,32
+11165,Technical,74
+13814,Technical,38
+12016,Technical,93
+14516,Case Study,60
+14084,Case Study,84
+14700,Technical,63
+10541,Technical,95
+12503,Technical,48
+14932,Case Study,54
+12380,Case Study,34
+14073,Case Study,56
+11353,Technical,78
+13990,Technical,88
+13937,HR,74
+10237,Case Study,43
+12191,Case Study,77
+14517,Technical,83
+10454,HR,63
+11234,Technical,83
+14003,Case Study,30
+13164,HR,97
+14398,Technical,100
+11859,HR,89
+12909,HR,99
+12067,Case Study,85
+10239,Case Study,52
+13465,Case Study,98
+14566,Technical,41
+11311,Technical,31
+12217,HR,86
+10134,HR,95
+10385,HR,35
+11028,Case Study,97
+13183,HR,44
+11643,HR,44
+14116,HR,38
+10367,HR,64
+11166,Technical,45
+10132,Case Study,96
+13866,Technical,59
+12149,Technical,66
+11282,Case Study,30
+13956,HR,59
+11828,Technical,35
+12177,Case Study,30
+10239,Technical,78
+14962,Case Study,98
+13310,Case Study,72
+13917,Technical,69
+13454,Case Study,75
+12392,Technical,45
+14315,HR,51
+14742,Case Study,58
+14716,HR,92
+13095,Case Study,53
+12221,Technical,97
+10341,HR,47
+13149,Technical,46
+12380,Technical,94
+12784,Case Study,72
+14594,Case Study,89
+14179,Technical,43
+12140,Technical,95
+12237,Technical,55
+14674,Technical,88
+14807,Case Study,99
+12286,Case Study,41
+14886,Technical,36
+12523,HR,50
+12937,Technical,60
+13431,HR,57
+10352,Technical,41
+13407,Case Study,38
+10822,Case Study,94
+13678,HR,60
+13242,Technical,90
+11999,HR,63
+11386,Technical,32
+10943,Technical,30
+14646,HR,57
+11222,Case Study,58
+13614,Case Study,66
+10332,Technical,39
+14491,Technical,68
+12720,Technical,44
+13520,HR,65
+13475,Case Study,46
+12643,Case Study,74
+11534,HR,39
+11535,Technical,39
+14734,HR,45
+13884,HR,38
+13905,HR,61
+11875,Case Study,95
+14220,Case Study,71
+13759,HR,54
+10984,HR,88
+12500,Case Study,47
+12200,Case Study,59
+11461,HR,66
+14712,Case Study,71
+11323,HR,70
+10256,HR,65
+12224,HR,45
+11932,HR,89
+13114,HR,37
+10761,Technical,49
+11350,HR,100
+14513,Technical,93
+14995,HR,86
+11831,Case Study,66
+13593,HR,34
+11883,HR,52
+11399,Technical,45
+10747,Technical,80
+13950,Case Study,48
+11011,Technical,42
+12997,Technical,92
+11624,Case Study,45
+10210,Case Study,68
+10908,Technical,41
+13793,Case Study,85
+10703,Technical,75
+14005,Technical,44
+10373,HR,64
+13203,Technical,60
+11085,Case Study,61
+12295,Case Study,61
+10596,HR,87
+14823,HR,54
+14354,Technical,53
+11328,Technical,46
+11818,HR,75
+12557,HR,67
+13080,HR,65
+12893,Case Study,81
+13538,Case Study,54
+13181,Technical,83
+14706,Technical,82
+12066,HR,62
+14123,Case Study,48
+12280,Case Study,46
+10785,Case Study,73
+12786,Technical,72
+12867,Case Study,89
+11681,Case Study,60
+14141,Technical,86
+10940,HR,40
+13197,Technical,98
+11425,Case Study,63
+10636,HR,81
+14349,Case Study,40
+14774,Case Study,40
+14610,Technical,96
+12872,Case Study,96
+11189,Technical,59
+10149,Case Study,41
+13346,Technical,41
+12324,Technical,58
+13662,HR,71
+11919,HR,91
+12437,Case Study,51
+12804,HR,79
+11713,HR,38
+13077,HR,56
+10502,HR,93
+11128,Technical,77
+12080,Technical,56
+10803,Case Study,55
+10425,Technical,77
+14583,HR,77
+10517,HR,43
+13241,Case Study,85
+11745,HR,32
+13713,Technical,73
+12060,Case Study,87
+12146,Technical,82
+10440,HR,96
+11304,HR,61
+13791,Case Study,92
+14257,HR,57
+13412,Case Study,30
+12968,Case Study,93
+13710,Case Study,66
+13968,HR,84
+14737,Technical,71
+12569,Case Study,48
+10725,Case Study,85
+10386,HR,47
+13211,Case Study,81
+10658,Technical,75
+10139,Case Study,39
+14518,HR,93
+14016,HR,35
+10696,Case Study,85
+13845,Technical,49
+12904,HR,70
+10646,Technical,61
+10931,Case Study,35
+12996,Technical,39
+10112,HR,67
+11589,Technical,59
+10697,HR,51
+14284,Technical,30
+11924,HR,43
+13995,Technical,75
+10850,Case Study,95
+11851,Technical,86
+11265,HR,87
+10360,HR,53
+13972,HR,73
+14952,Technical,79
+14833,HR,57
+13272,HR,73
+10528,HR,49
+11796,Technical,90
+13911,Technical,42
+13502,Case Study,83
+14539,Case Study,71
+10165,HR,59
+11369,Case Study,66
+13529,Case Study,83
+13827,HR,57
+14881,HR,88
+14894,Case Study,67
+13321,HR,61
+14900,HR,40
+11945,HR,66
+10454,Technical,66
+11744,Technical,79
+14388,Technical,68
+13387,Technical,95
+14660,HR,34
+11560,HR,40
+12811,Case Study,69
+13253,HR,52
+12575,Technical,31
+14410,Case Study,43
+11242,Case Study,37
+12362,Technical,54
+14790,Case Study,37
+11665,HR,78
+14130,Case Study,50
+13107,Technical,39
+12335,Case Study,63
+11343,Technical,68
+14253,HR,84
+11370,Technical,92
+11125,HR,64
+12170,HR,71
+11009,Technical,69
+12465,HR,94
+12114,Technical,51
+10213,Technical,99
+12324,Case Study,68
+12903,Case Study,68
+13224,HR,96
+11449,HR,60
+14700,Case Study,86
+13473,Technical,33
+13214,Technical,65
+14180,Case Study,63
+11015,Technical,68
+13046,Case Study,44
+13456,Technical,70
+12056,Technical,99
+14489,Case Study,56
+11124,HR,73
+14611,Technical,77
+10699,HR,87
+13082,HR,45
+12675,Technical,76
+12855,Technical,48
+10034,Technical,89
+14057,Case Study,62
+14049,Technical,34
+10910,Case Study,82
+13660,Technical,35
+13230,Technical,62
+12784,Case Study,76
+13972,HR,52
+12958,HR,33
+11437,Technical,98
+10217,HR,88
+14326,Case Study,93
+13613,Case Study,35
+14399,HR,56
+11897,HR,53
+10212,Technical,41
+10140,Technical,73
+12904,Case Study,30
+11098,HR,50
+12282,HR,42
+11418,Case Study,31
+10160,HR,36
+13936,Case Study,69
+11414,Technical,56
+14155,HR,46
+11141,Technical,58
+14538,HR,88
+14396,HR,97
+13434,Case Study,42
+10918,HR,51
+12948,Case Study,98
+10718,HR,71
+13158,Technical,75
+10775,Case Study,71
+11344,Technical,67
+12067,Technical,37
+12956,HR,30
+11393,Technical,100
+11615,Technical,93
+11406,HR,80
+12009,Technical,50
+13505,HR,42
+12726,Case Study,95
+14814,Technical,99
+12694,HR,89
+13275,HR,70
+13927,HR,51
+13170,Technical,60
+11215,Technical,66
+11683,Case Study,62
+10244,Case Study,72
+10664,Case Study,60
+11386,Case Study,89
+11432,Case Study,57
+11368,HR,32
+10307,Technical,72
+13492,HR,43
+13766,HR,53
+10251,HR,69
+12118,Case Study,90
+13871,Case Study,82
+14308,Case Study,80
+14204,Case Study,86
+10194,Case Study,40
+11652,Technical,73
+10394,HR,86
+12131,Case Study,82
+13085,HR,82
+12101,Case Study,69
+10974,HR,83
+13898,Technical,65
+12761,Technical,53
+10718,Technical,70
+11765,HR,59
+10042,HR,63
+13829,HR,51
+14612,Case Study,55
+10569,Technical,62
+11209,Technical,73
+11138,Technical,87
+10768,Case Study,50
+11891,Technical,33
+11431,Case Study,85
+14815,Technical,76
+10261,Case Study,68
+10582,HR,43
+11590,Technical,66
+12928,Technical,45
+11387,Technical,48
+13230,HR,93
+10091,Technical,91
+12356,Technical,30
+13501,Case Study,37
+14668,Technical,64
+10453,HR,77
+11684,Technical,77
+12143,Technical,52
+14457,Technical,68
+11127,Technical,41
+14310,Case Study,88
+12003,HR,50
+14332,Case Study,47
+13408,Technical,30
+14621,Case Study,100
+11604,HR,73
+11353,Technical,74
+13377,Case Study,75
+12785,Technical,68
+10671,HR,76
+13045,HR,71
+10495,HR,94
+12681,Case Study,94
+11245,Case Study,66
+14958,HR,60
+13443,HR,45
+13854,Case Study,46
+10949,HR,90
+11588,Case Study,31
+14504,Technical,53
+12112,Case Study,88
+13787,Case Study,76
+13466,Case Study,38
+12939,Case Study,40
+10581,Case Study,50
+13539,Case Study,52
+11939,Case Study,98
+12549,Case Study,93
+14239,Technical,73
+14668,HR,99
+12425,Case Study,98
+12794,Case Study,42
+11305,HR,38
+14026,Case Study,32
+11594,Technical,88
+10783,HR,83
+11648,Technical,70
+13421,Technical,100
+10303,HR,89
+13263,Technical,95
+11268,Case Study,78
+14869,HR,33
+13257,Case Study,80
+12420,Case Study,44
+12252,HR,66
+14432,HR,95
+11939,HR,88
+11228,Technical,91
+10236,HR,80
+14849,Technical,78
+11920,Technical,52
+12146,Technical,43
+10722,Case Study,81
+13943,Technical,72
+11853,Case Study,91
+11087,Case Study,76
+12757,Case Study,60
+12978,Technical,42
+13853,Case Study,95
+11097,HR,92
+12201,Case Study,72
+10600,Technical,68
+10656,HR,38
+13630,Technical,89
+12983,HR,35
+10788,Case Study,79
+14142,Case Study,41
+14550,Case Study,46
+10902,Technical,94
+10211,Case Study,70
+10559,Case Study,62
+11523,HR,94
+13060,Case Study,42
+13402,Case Study,38
+13117,Technical,99
+14092,Case Study,63
+10459,Case Study,62
+13276,Case Study,81
+11381,Technical,78
+12692,Technical,77
+14590,Technical,64
+11798,Case Study,83
+12421,Case Study,86
+10385,Case Study,71
+11634,HR,94
+11770,Technical,66
+11411,Technical,42
+11748,HR,80
+12617,Case Study,79
+13391,HR,35
+14316,Technical,89
+12732,Technical,46
+11376,HR,53
+12458,Technical,33
+11400,Technical,31
+13197,HR,81
+10139,Case Study,100
+11924,HR,63
+13726,Case Study,48
+11580,Case Study,40
+13994,Technical,35
+14644,Technical,88
+11094,Technical,48
+10205,Technical,80
+12715,Technical,50
+14349,Technical,69
+11654,Technical,87
+11964,Technical,76
+12121,Case Study,62
+13163,HR,37
+14441,Case Study,100
+13510,Technical,98
+12248,Case Study,60
+14240,Technical,95
+11001,Technical,75
+10516,HR,51
+12749,Case Study,89
+13203,Case Study,50
+11702,Case Study,87
+13968,HR,94
+14298,Technical,41
+10107,HR,59
+13681,Case Study,94
+12840,Technical,66
+12917,Technical,58
+11680,Technical,79
+14756,Technical,33
+12549,Technical,75
+14544,Technical,34
+10947,Technical,75
+14086,Case Study,91
+10912,HR,33
+13740,HR,87
+13200,Technical,48
+13288,Case Study,56
+10136,HR,57
+12871,Technical,39
+13392,Case Study,91
+11919,Technical,50
+12321,Case Study,70
+14402,HR,45
+13777,Case Study,88
+12803,HR,72
+12309,Technical,67
+11457,HR,38
+14825,HR,71
+11390,HR,37
+13851,HR,71
+12275,Case Study,52
+11765,Case Study,40
+14004,Case Study,80
+10621,Case Study,39
+12004,Technical,87
+11574,Technical,44
+13429,Technical,54
+14487,Case Study,75
+13642,Technical,57
+11153,HR,30
+12711,Case Study,98
+11212,Case Study,43
+12578,Case Study,30
+10932,Case Study,97
+11092,Case Study,43
+14790,Case Study,82
+14533,HR,88
+14246,HR,73
+13015,HR,60
+10628,Technical,41
+13041,Case Study,52
+10234,HR,90
+11522,Case Study,73
+12960,Technical,40
+13841,Technical,69
+13807,HR,80
+13320,Case Study,53
+11155,Technical,44
+13993,Case Study,67
+14739,HR,32
+14518,HR,87
+11673,Case Study,63
+13208,HR,72
+14062,Technical,47
+10655,HR,65
+10946,HR,91
+14001,HR,96
+14796,Case Study,71
+13491,Case Study,48
+14039,Technical,83
+11812,Case Study,48
+13452,Case Study,88
+11910,HR,84
+14370,Case Study,69
+11898,Case Study,77
+14818,Technical,100
+12375,Case Study,39
+10516,HR,81
+10027,HR,89
+14057,HR,78
+14915,Technical,59
+11922,Technical,49
+12309,HR,92
+12935,Technical,82
+14716,HR,63
+14318,HR,100
+10971,Technical,90
+12995,Case Study,49
+13679,Technical,75
+11223,Technical,38
+12277,Case Study,76
+10803,HR,59
+13994,HR,47
+14949,Technical,45
+10986,Case Study,80
+14538,Technical,61
+12055,HR,81
+13184,Case Study,58
+12112,Case Study,53
+14923,HR,73
+13313,HR,43
+13882,HR,35
+11043,Case Study,85
+11313,Technical,65
+12502,Technical,76
+14836,HR,66
+11457,Technical,57
+11076,Case Study,75
+11341,HR,69
+12832,Case Study,98
+10183,Case Study,59
+13240,Case Study,35
+14670,Case Study,96
+13087,Technical,86
+10454,Case Study,51
+11973,HR,60
+14335,HR,95
+11520,Technical,63
+13813,Case Study,47
+14303,HR,87
+10344,Technical,70
+10381,Case Study,93
+12450,Case Study,51
+11147,Case Study,83
+12677,Technical,89
+10700,Case Study,69
+13399,Case Study,90
+12971,Technical,38
+10347,Case Study,50
+12676,HR,79
+14840,HR,50
+11796,Technical,48
+13258,Technical,32
+13688,HR,72
+10867,Case Study,92
+14622,HR,71
+10847,Technical,95
+11360,Technical,30
+12483,Technical,51
+11844,Technical,58
+10822,HR,77
+14913,Technical,33
+10152,Case Study,51
+11948,Case Study,98
+10108,HR,84
+12219,Case Study,83
+10486,Case Study,50
+13662,Technical,59
+11670,Technical,100
+12133,Technical,54
+12944,Technical,67
+10095,Case Study,39
+12945,Technical,72
+10908,Technical,36
+14406,Technical,100
+11229,HR,57
+12167,HR,82
+12602,Case Study,70
+11010,HR,42
+14650,Technical,64
+13224,Case Study,33
+13015,HR,57
+13159,Technical,97
+10396,HR,50
+14089,Case Study,100
+12424,HR,64
+13633,HR,49
+12029,Case Study,37
+11237,Technical,99
+12642,HR,96
+12560,HR,31
+12649,Case Study,45
+14617,HR,48
+10600,HR,95
+14988,HR,53
+13665,HR,89
+10608,Case Study,95
+11171,Case Study,35
+13682,Technical,33
+13424,Case Study,35
+12259,Case Study,67
+12594,Technical,86
+14411,Technical,32
+10224,Case Study,75
+11661,Technical,59
+14851,Technical,49
+13868,Technical,56
+13074,HR,79
+10894,Case Study,71
+13914,HR,98
+12661,Case Study,57
+12752,HR,86
+11187,HR,89
+10499,Case Study,92
+10051,HR,86
+13362,Case Study,55
+10959,Technical,84
+13587,Technical,54
+13056,Technical,46
+13670,HR,53
+13457,HR,92
+11659,Technical,40
+10428,HR,76
+14634,Technical,99
+14055,Technical,75
+11678,HR,36
+11803,Case Study,44
+10536,Technical,89
+14638,Technical,60
+11996,HR,56
+13935,Technical,41
+10404,HR,64
+10746,Technical,70
+12708,HR,56
+14685,Technical,94
+11090,HR,72
+14993,HR,70
+14421,HR,30
+10767,Case Study,60
+13840,HR,95
+11178,Case Study,69
+12830,Technical,60
+10827,Technical,51
+10180,HR,40
+11597,HR,91
+11541,Technical,74
+13937,Case Study,58
+14589,Technical,91
+14837,Case Study,41
+12156,Case Study,59
+12928,Case Study,68
+14662,HR,72
+10167,Case Study,83
+14099,Case Study,30
+11051,Case Study,70
+12595,Case Study,78
+13285,HR,44
+14066,Technical,81
+14761,Case Study,89
+14906,HR,84
+12258,Technical,31
+11919,Technical,72
+10969,Technical,53
+14969,Case Study,40
+10371,Technical,99
+12897,Case Study,61
+11477,Technical,65
+13230,Technical,44
+10119,HR,57
+13054,HR,62
+14151,Case Study,91
+12096,Case Study,80
+12602,Case Study,59
+11315,HR,93
+13866,Technical,77
+11430,Technical,64
+10231,HR,65
+12284,HR,80
+11907,Technical,69
+15000,HR,58
+10520,HR,58
+10982,Technical,95
+13074,Case Study,30
+13475,Case Study,92
+11814,Case Study,74
+12623,HR,65
+13235,HR,94
+14758,Technical,51
+11847,Case Study,77
+10175,Case Study,62
+10981,HR,53
+14157,Case Study,38
+12354,Technical,54
+12690,Technical,55
+11115,Technical,39
+14231,HR,70
+14109,Technical,56
+14139,HR,43
+14571,Case Study,71
+12263,Case Study,76
+12813,Technical,57
+10258,HR,68
+14064,HR,47
+11410,Case Study,42
+13160,HR,75
+11036,Case Study,45
+10085,Technical,51
+14111,Technical,61
+12401,Case Study,84
+12830,HR,37
+13497,Technical,53
+13751,Case Study,70
+11900,Case Study,56
+11180,Case Study,85
+12946,Technical,78
+11618,HR,66
+14822,Case Study,87
+13941,Technical,57
+10891,HR,95
+11993,Technical,95
+14333,Case Study,100
+10707,HR,56
+11196,Case Study,62
+11749,HR,30
+11594,Case Study,90
+14889,Technical,57
+10471,Technical,96
+14668,Case Study,67
+11434,Technical,92
+11001,HR,30
+10857,Technical,78
+11073,Technical,34
+14500,Technical,91
+14770,Case Study,96
+13880,HR,95
+12435,Case Study,96
+10409,HR,64
+13317,HR,86
+13882,Technical,98
+13395,Technical,65
+12208,HR,84
+12897,Technical,63
+13430,Case Study,88
+11377,Case Study,43
+10568,Technical,37
+11854,HR,39
+10154,Case Study,78
+13447,Case Study,40
+12919,HR,93
+13854,Technical,77
+14400,HR,79
+13677,Technical,81
+12648,Case Study,86
+14555,HR,66
+10786,HR,64
+11012,HR,63
+12036,Technical,55
+14941,HR,43
+11555,Case Study,44
+11996,HR,66
+12460,HR,69
+10757,Technical,37
+13006,HR,96
+11723,HR,84
+10934,HR,100
+12491,Technical,52
+13005,Case Study,89
+12153,Case Study,51
+10150,Case Study,74
+11762,Case Study,44
+11255,Technical,70
+10052,Case Study,33
+10198,HR,61
+12997,HR,89
+14642,HR,100
+13916,Case Study,74
+11809,HR,72
+12709,HR,81
+12821,HR,53
+11288,HR,31
+13590,Case Study,33
+11539,HR,33
+12964,Case Study,57
+11913,Technical,30
+11538,Technical,89
+12007,HR,99
+14980,HR,67
+14330,Technical,53
+13919,Case Study,69
+12585,HR,61
+11600,Technical,44
+10771,HR,78
+13874,Technical,54
+14003,Technical,49
+13082,HR,90
+13659,HR,84
+13374,Case Study,86
+13262,Case Study,76
+11210,HR,41
+12811,Case Study,71
+10108,HR,34
+10256,HR,78
+14273,Case Study,34
+10651,HR,31
+13350,Technical,68
+10418,HR,43
+10198,HR,73
+14598,Technical,75
+11313,Case Study,31
+12999,HR,47
+14347,Technical,71
+14682,Case Study,52
+13025,Case Study,96
+11734,Technical,77
+14977,Case Study,33
+13182,HR,34
+13942,HR,98
+11380,Case Study,30
+12535,Technical,33
+10504,Technical,63
+14011,HR,37
+11645,HR,94
+13124,Technical,45
+13026,Case Study,57
+12485,Technical,49
+12654,Case Study,45
+13920,Technical,43
+13518,Case Study,99
+14011,Technical,53
+12188,Case Study,68
+12201,Technical,43
+14459,HR,35
+14007,HR,68
+11007,Technical,69
+14587,Technical,70
+12415,HR,83
+13749,Case Study,67
+14675,HR,61
+13115,Case Study,86
+14622,HR,40
+12787,Case Study,58
+13057,Case Study,83
+14658,Case Study,47
+12376,Case Study,62
+14877,Case Study,32
+13756,Case Study,85
+14781,HR,80
+14323,Case Study,97
+12758,Case Study,98
+14190,Technical,97
+13989,HR,53
+11183,HR,72
+10033,HR,51
+12758,Case Study,33
+13103,HR,64
+14494,Case Study,67
+11514,HR,72
+14182,HR,90
+10535,Case Study,37
+14502,HR,32
+10403,Case Study,88
+14156,HR,98
+10126,Technical,85
+10168,Case Study,80
+13355,Case Study,42
+13401,Technical,69
+13418,Technical,67
+10542,HR,34
+14095,Case Study,62
+13678,HR,73
+13930,Technical,99
+13800,Case Study,61
+10967,Case Study,56
+13422,Case Study,93
+14726,Case Study,44
+13152,Case Study,72
+12976,Technical,96
+12293,HR,71
+11315,HR,31
+12461,Technical,73
+14140,Case Study,94
+10133,Technical,39
+14904,Technical,49
+12121,Technical,43
+12622,Technical,93
+11047,HR,93
+13291,HR,78
+11262,Case Study,100
+14903,Case Study,31
+12977,Technical,39
+10306,Case Study,56
+13342,Case Study,49
+12050,Technical,40
+13130,HR,43
+10066,Case Study,59
+13212,Technical,84
+10786,HR,41
+13222,Case Study,50
+12439,Case Study,67
+13950,HR,92
+13529,Technical,46
+12932,HR,94
+12849,Technical,65
+14196,HR,70
+10731,Case Study,47
+10630,HR,76
+14702,Case Study,77
+14743,HR,68
+11869,Case Study,58
+10211,Technical,52
+10358,Case Study,70
+10162,Technical,86
+10091,HR,54
+12962,Technical,33
+10453,HR,43
+13135,HR,50
+12225,HR,56
+13084,Case Study,99
+14460,Case Study,51
+13621,Technical,32
+10423,Case Study,67
+11608,Case Study,74
+12858,Case Study,45
+11138,Technical,98
+11031,HR,40
+13367,HR,33
+10563,Technical,60
+11138,HR,54
+12682,Technical,70
+10244,Technical,78
+10611,Case Study,98
+12616,Technical,85
+13587,HR,60
+10183,HR,51
+13166,Technical,47
+11350,HR,76
+12014,HR,68
+14257,Case Study,57
+14593,HR,88
+14979,HR,83
+13755,Case Study,91
+11985,HR,30
+13866,HR,98
+11383,Technical,74
+14812,HR,69
+11717,Technical,100
+11280,Case Study,46
+11694,HR,71
+12700,Case Study,92
+10367,Case Study,41
+13864,Case Study,46
+14443,Technical,95
+12531,Technical,96
+10600,Technical,90
+14645,Technical,71
+10144,Case Study,55
+14176,Case Study,44
+11021,Case Study,93
+14730,Case Study,59
+12025,Technical,36
+10763,Case Study,94
+12865,HR,78
+14186,HR,65
+10291,HR,56
+10063,HR,97
+10286,Case Study,50
+13498,Technical,53
+14179,Technical,36
+12608,Case Study,32
+14053,Case Study,58
+11477,Technical,67
+14135,Case Study,66
+10426,Technical,89
+11196,Technical,78
+11082,Case Study,79
+14211,HR,96
+14042,Case Study,79
+12112,HR,37
+14465,Case Study,100
+13057,Case Study,49
+13849,HR,44
+12236,Case Study,52
+14974,Technical,95
+13292,HR,49
+12975,Case Study,62
+12197,Technical,57
+13265,Technical,81
+13268,Case Study,86
+13044,Case Study,56
+11856,Case Study,38
+14323,HR,42
+14402,HR,61
+12634,Technical,82
+11867,Technical,82
+10199,Technical,37
+10894,Case Study,49
+10166,Case Study,48
+13728,Case Study,42
+11534,Case Study,42
+14759,Case Study,83
+10237,Technical,46
+10468,HR,77
+10966,Case Study,34
+11879,Case Study,85
+11140,Technical,31
+13967,Technical,96
+13567,HR,61
+12956,Case Study,64
+11631,Technical,93
+12706,HR,68
+14714,Case Study,46
+10155,Case Study,98
+14202,Case Study,89
+11756,Case Study,46
+11496,Technical,78
+13938,Technical,51
+14115,HR,35
+10207,Technical,80
+14055,Case Study,97
+14982,Case Study,99
+14201,HR,39
+11414,Technical,59
+11340,Case Study,88
+12919,Technical,39
+14387,Case Study,48
+10011,Technical,93
+14437,Technical,87
+11896,HR,82
+14640,HR,60
+13222,Case Study,57
+10776,HR,61
+13744,HR,97
+13299,Case Study,100
+12711,Case Study,35
+12144,Case Study,40
+11290,Technical,100
+11574,HR,34
+13760,Technical,75
+13801,Case Study,50
+12424,HR,76
+10841,Case Study,85
+11325,Technical,95
+11004,Technical,82
+11085,Technical,54
+13242,HR,82
+12959,HR,62
+13487,Technical,91
+12424,HR,44
+14312,Technical,56
+11571,Technical,77
+13901,HR,80
+13535,Technical,86
+10140,Case Study,36
+13582,Case Study,49
+11489,HR,53
+14149,Technical,80
+10418,HR,57
+12352,HR,99
+12773,HR,35
+14921,Case Study,75
+14744,Technical,57
+10721,Case Study,47
+12649,Case Study,88
+12327,Technical,50
+13899,Technical,62
+12179,HR,94
+12497,HR,65
+11247,HR,77
+14607,HR,64
+13128,Technical,39
+12678,HR,89
+14902,HR,52
+11170,Technical,67
+14703,HR,47
+11155,Case Study,70
+10946,HR,83
+13759,Technical,54
+14497,Technical,77
+10766,Case Study,56
+14151,Technical,79
+10977,Case Study,58
+10422,Technical,81
+12256,Case Study,63
+14420,Technical,62
+10797,Technical,86
+10881,Technical,76
+12945,HR,70
+13937,HR,77
+14542,Case Study,65
+10472,HR,55
+10558,HR,53
+11810,HR,53
+11831,Case Study,85
+13829,HR,84
+10108,Case Study,71
+14233,HR,61
+10683,HR,76
+10179,HR,58
+13519,HR,69
+12167,Technical,93
+12184,HR,57
+12646,Technical,93
+12682,HR,35
+13778,Technical,54
+11779,HR,82
+12983,Case Study,40
+13771,HR,35
+11297,HR,76
+14621,HR,53
+10056,Case Study,58
+14739,Case Study,47
+13373,HR,49
+10227,HR,49
+10896,HR,85
+13175,Technical,58
+12552,Technical,95
+11665,Technical,34
+13285,Technical,54
+14375,HR,91
+11437,Case Study,94
+11887,HR,41
+13905,Case Study,80
+11111,Case Study,100
+13073,Case Study,49
+11038,HR,87
+13737,Case Study,95
+13856,Technical,88
+13215,Case Study,89
+14332,HR,89
+10587,HR,85
+14184,Technical,93
+10240,Case Study,67
+10286,Technical,48
+13469,Case Study,51
+13766,Case Study,37
+13533,HR,90
+12000,HR,70
+10432,HR,53
+14383,HR,43
+11451,Case Study,67
+10882,HR,56
+14234,Case Study,35
+14484,HR,54
+13215,Case Study,30
+10894,Technical,42
+14146,Case Study,74
+10588,Case Study,38
+14783,Technical,78
+14886,Case Study,81
+10581,Technical,44
+12332,HR,84
+14833,HR,59
+14418,Case Study,71
+11558,Technical,51
+10302,Technical,45
+13533,Case Study,55
+10696,Case Study,49
+10377,Case Study,63
+11318,HR,72
+11175,Case Study,95
+11358,HR,37
+10566,HR,90
+12589,HR,57
+14865,Technical,70
+11615,Case Study,97
+14449,Case Study,77
+13497,Case Study,43
+10030,HR,72
+12313,Technical,36
+13077,Case Study,61
+10915,Technical,55
+13356,HR,44
+13669,Technical,42
+14545,Case Study,90
+14683,Case Study,59
+13625,Technical,55
+11299,HR,88
+14928,Case Study,46
+11835,Case Study,89
+12006,Case Study,35
+12439,Case Study,36
+13534,HR,37
+10667,HR,39
+12793,Technical,66
+11942,HR,75
+13893,Technical,36
+10311,HR,80
+11715,HR,81
+12563,Technical,89
+14708,HR,35
+14973,Case Study,89
+11089,HR,45
+14158,HR,97
+12951,Case Study,62
+14641,Technical,75
+11354,HR,41
+14505,Technical,32
+10553,HR,36
+12299,Technical,70
+11719,Case Study,93
+12094,Technical,48
+12319,Technical,60
+11003,Technical,55
+12947,Case Study,74
+14246,HR,47
+11779,HR,68
+10978,HR,69
+11233,Case Study,58
+14412,HR,63
+10258,Case Study,82
+12082,Technical,64
+14683,Technical,41
+12036,Technical,50
+12585,Technical,83
+12523,HR,55
+12300,Technical,32
+10695,HR,41
+12042,Technical,99
+14880,Technical,100
+11929,Case Study,50
+12473,Case Study,63
+13169,HR,49
+14045,Technical,44
+10455,Case Study,78
+12837,Case Study,37
+12872,HR,65
+13131,Technical,88
+14326,Case Study,54
+10455,Technical,75
+10501,Case Study,77
+14836,HR,49
+14410,HR,96
+12738,HR,57
+11743,Technical,42
+14818,Technical,72
+14782,HR,39
+13350,HR,71
+10901,Case Study,71
+13349,Case Study,36
+12948,HR,54
+13741,Case Study,82
+13650,Technical,49
+10309,Technical,41
+14458,Technical,84
+12392,Case Study,58
+11391,Technical,74
+13592,Case Study,47
+14646,HR,71
+14286,Case Study,58
+10356,Technical,87
+11182,Case Study,67
+13823,Technical,85
+11082,Case Study,53
+10996,HR,58
+11648,Technical,54
+12439,Technical,36
+13384,Technical,52
+12619,HR,78
+12532,Technical,86
+13799,Case Study,58
+12577,Case Study,67
+11331,Case Study,45
+14556,Technical,77
+12816,Technical,72
+14409,Technical,72
+13540,HR,73
+12490,HR,37
+11354,Technical,77
+10464,Technical,88
+14665,Technical,99
+10702,Case Study,47
+14771,HR,46
+11383,HR,35
+11679,Case Study,97
+10291,Technical,35
+12618,Technical,68
+14257,Case Study,81
+13629,Case Study,35
+10257,Case Study,70
+14469,HR,50
+14334,Case Study,72
+10395,Case Study,91
+11547,Technical,33
+12756,HR,55
+11019,Case Study,79
+14415,Case Study,40
+14055,HR,75
+12080,Technical,51
+12605,Technical,69
+10375,HR,91
+12800,HR,95
+14056,Case Study,65
+14700,HR,96
+11133,Case Study,49
+14766,HR,63
+13471,Case Study,96
+14267,Technical,86
+14227,HR,32
+10215,HR,60
+11643,Technical,69
+14881,Technical,48
+10710,HR,36
+11295,Technical,86
+12976,Case Study,81
+13689,HR,58
+14596,Case Study,73
+11145,Technical,81
+13814,HR,38
+13721,Technical,99
+12499,HR,32
+14691,Case Study,30
+10765,HR,84
+11554,Technical,39
+11739,HR,82
+12373,Case Study,60
+14964,Case Study,64
+10025,HR,30
+11520,HR,43
+14136,Technical,74
+10515,Technical,66
+14756,HR,94
+12805,HR,44
+11091,Case Study,46
+14910,Case Study,72
+11586,Case Study,95
+14245,HR,30
+12029,Technical,87
+13482,Case Study,63
+10958,HR,38
+10073,HR,41
+14566,HR,56
+12261,Case Study,41
+12142,Case Study,90
+13969,Technical,63
+10679,Technical,79
+12659,Technical,65
+11159,Technical,99
+10474,HR,73
+11492,Case Study,56
+12174,Technical,62
+14568,HR,35
+12557,Technical,86
+11671,HR,47
+12201,Case Study,31
+10309,Technical,88
+14799,Technical,43
+11819,HR,70
+10777,HR,80
+11171,Case Study,73
+11687,Technical,74
+12538,Technical,83
+14589,Technical,40
+10729,Technical,47
+12195,HR,86
+14161,Technical,84
+12952,Case Study,44
+14586,HR,59
+10494,HR,58
+13328,HR,94
+12659,HR,47
+11991,Case Study,49
+12562,HR,59
+13875,Case Study,57
+11664,HR,75
+13636,Case Study,40
+12302,Technical,61
+10931,Case Study,53
+12010,HR,68
+10887,HR,56
+10994,Technical,92
+14983,Case Study,70
+11864,Technical,77
+14152,HR,69
+12179,Case Study,83
+10102,Case Study,38
+14590,HR,61
+11873,HR,58
+10509,HR,50
+13643,Case Study,52
+12333,Case Study,82
+14179,Technical,47
+11111,Technical,90
+13051,Technical,70
+14192,HR,79
+13680,Technical,100
+13921,Technical,37
+14097,Technical,96
+11003,Case Study,50
+14065,Technical,88
+14981,Case Study,47
+14237,Case Study,83
+10076,Case Study,89
+10413,HR,46
+14552,HR,52
+13281,Case Study,32
+13894,Case Study,38
+10218,Technical,36
+12379,Technical,72
+13118,Technical,41
+11909,HR,58
+14807,Technical,90
+13576,HR,90
+14094,Technical,82
+13936,Technical,80
+11688,Case Study,72
+14201,Case Study,58
+11088,Case Study,94
+10173,HR,45
+14705,HR,63
+12291,Case Study,85
+14032,Technical,67
+14263,Technical,64
+10407,Case Study,41
+13660,Technical,77
+12956,HR,58
+13983,Case Study,37
+12056,Case Study,98
+11720,Case Study,80
+10688,Case Study,54
+11291,Case Study,83
+10218,Technical,99
+10728,Technical,89
+10627,Case Study,42
+11871,Case Study,40
+10756,Technical,53
+12725,HR,64
+11820,Technical,49
+12407,Case Study,53
+14396,HR,86
+10743,HR,42
+11077,Case Study,62
+12443,Case Study,49
+11950,Technical,53
+13418,Technical,89
+13552,HR,98
+14886,HR,83
+11272,Technical,48
+11360,Case Study,47
+13047,Case Study,49
+14118,Technical,77
+11031,HR,58
+11233,Technical,70
+14560,Technical,82
+11169,Technical,34
+12402,HR,83
+11115,HR,74
+13827,Case Study,55
+12422,Case Study,63
+10039,Technical,58
+14283,Technical,56
+14649,Case Study,81
+13769,Case Study,51
+11411,Case Study,60
+11616,Technical,81
+13967,Case Study,61
+11193,Technical,32
+12666,Case Study,43
+11158,Technical,85
+10605,Technical,43
+10144,HR,91
+12687,Technical,86
+14112,Technical,73
+10346,Case Study,71
+12640,HR,71
+10374,HR,98
+12878,Technical,67
+10605,Case Study,55
+11578,Case Study,86
+14047,Technical,86
+13623,Technical,92
+13958,Technical,46
+10953,Case Study,100
+14595,Technical,59
+12393,Case Study,92
+10938,HR,31
+12581,Case Study,69
+14919,Case Study,60
+12695,Case Study,81
+14971,Case Study,32
+14723,Case Study,90
+13573,HR,84
+12002,HR,99
+12869,Case Study,83
+13286,HR,64
+14615,HR,97
+10846,Technical,97
+13759,Technical,63
+11171,Technical,60
+10593,Case Study,76
+14819,Case Study,79
+12601,Technical,54
+13071,HR,96
+12638,Case Study,75
+11992,Technical,81
+11858,HR,97
+13544,Technical,89
+12879,Case Study,42
+14411,HR,94
+14711,Technical,78
+13610,Case Study,62
+14880,HR,54
+10170,Technical,93
+10789,Case Study,68
+13320,Technical,71
+12213,Case Study,46
+14466,HR,73
+10052,Technical,53
+13363,Technical,30
+11686,HR,39
+11444,Technical,81
+14812,HR,64
+14645,Case Study,86
+10588,HR,86
+11257,HR,71
+11781,HR,94
+13303,Technical,100
+11624,Case Study,90
+10989,Technical,74
+11070,Technical,78
+14466,Technical,80
+13569,Case Study,68
+14545,Technical,89
+14275,HR,65
+13742,HR,73
+13262,Case Study,45
+11698,Case Study,74
+13828,Technical,58
+10736,HR,75
+11312,Technical,69
+12022,HR,37
+14378,Case Study,98
+11863,Technical,100
+14061,HR,83
+12050,Case Study,38
+11265,Case Study,31
+12386,HR,53
+11857,Technical,37
+14128,Case Study,37
+12694,Technical,30
+12579,HR,51
+13081,Technical,66
+13625,Case Study,71
+10887,HR,75
+12019,Technical,69
+13959,HR,82
+14054,Technical,45
+13741,Technical,45
+11273,Technical,57
+11898,HR,67
+14705,Technical,77
+12694,HR,75
+12970,Technical,32
+11277,Case Study,54
+12998,Case Study,35
+13487,HR,78
+10261,Technical,32
+11735,Case Study,77
+12781,Case Study,45
+12012,HR,41
+13252,Case Study,78
+14694,Technical,63
+12025,HR,59
+11121,Case Study,77
+10329,Technical,66
+10483,Technical,80
+13592,HR,67
+11584,HR,49
+12850,Technical,64
+10400,HR,34
+11388,Case Study,83
+14672,Case Study,42
+12207,Technical,97
+10329,Case Study,90
+13370,Technical,47
+11385,Case Study,64
+12550,Technical,76
+13665,Case Study,43
+11164,HR,46
+13851,Technical,89
+14095,Technical,32
+14062,Case Study,93
+11838,Technical,99
+14306,HR,96
+14944,Case Study,92
+11617,Technical,73
+14655,Technical,96
+13255,Technical,98
+13319,Case Study,51
+12500,HR,89
+12978,Case Study,48
+14989,Technical,99
+10360,HR,34
+14394,Technical,59
+12081,Case Study,69
+13588,Technical,61
+14504,HR,72
+11150,Technical,39
+10290,HR,42
+10475,Technical,58
+11654,HR,83
+14997,Technical,72
+14444,Technical,84
+10788,Technical,99
+10650,HR,58
+11443,HR,81
+14310,HR,49
+13223,HR,99
+11813,HR,49
+14743,HR,55
+13519,HR,55
+10186,HR,38
+14092,Case Study,59
+12238,Case Study,55
+12546,Technical,70
+13814,HR,71
+12934,Case Study,88
+13558,HR,95
+12450,Technical,40
+11094,HR,46
+10914,Case Study,88
+10700,Case Study,77
+13320,Case Study,79
+14916,Technical,84
+11017,HR,65
+12289,HR,77
+14916,Case Study,37
+10570,Case Study,96
+13541,HR,81
+14790,HR,99
+13066,Case Study,75
+13792,Case Study,34
+13523,Case Study,59
+13471,Case Study,59
+11736,Technical,77
+12221,Case Study,88
+14864,Technical,54
+10985,Technical,71
+10127,Technical,56
+12219,HR,91
+13279,Technical,62
+11346,Case Study,42
+13217,Technical,34
+11350,Case Study,43
+11016,Case Study,61
+13879,Technical,73
+13628,HR,61
+12282,HR,33
+14859,Case Study,57
+12105,Case Study,42
+11829,HR,67
+13089,Case Study,73
+10514,Case Study,47
+12989,Technical,86
+10033,Technical,40
+14024,Technical,56
+11262,HR,78
+13571,Technical,41
+12552,Technical,71
+13268,Case Study,72
+13654,HR,76
+12029,Case Study,67
+13677,Technical,84
+13078,Case Study,49
+10788,HR,79
+14545,Technical,73
+10525,HR,87
+11200,HR,77
+13459,Case Study,63
+13931,Technical,89
+13093,HR,84
+11356,HR,64
+12893,HR,43
+11600,Technical,71
+11782,Technical,43
+13046,Technical,51
+13685,HR,58
+11540,Technical,55
+13099,Technical,54
+13343,Case Study,56
+14396,Technical,98
+13259,Technical,53
+12038,Technical,100
+12373,HR,70
+14934,HR,32
+13613,Technical,91
+10623,Case Study,64
+10217,HR,70
+12971,Case Study,49
+14878,Case Study,72
+13977,Case Study,40
+11136,Technical,86
+10095,HR,37
+13172,HR,37
+13935,Case Study,62
+13975,Technical,61
+10188,Case Study,66
+10492,Technical,54
+10679,HR,31
+14225,Case Study,38
+14869,HR,73
+10061,Case Study,35
+13252,Technical,76
+14534,Case Study,98
+12943,HR,60
+12566,Case Study,78
+13280,HR,61
+13553,HR,92
+10935,HR,60
+11740,Case Study,71
+13608,Case Study,45
+10336,Case Study,96
+10119,HR,89
+10328,Technical,64
+11590,HR,56
+13849,Technical,54
+14487,Case Study,72
+14088,Technical,71
+14402,Technical,57
+13469,Case Study,77
+12875,Technical,60
+13032,Case Study,52
+10554,Technical,43
+14415,Case Study,66
+14936,Technical,93
+10148,Technical,64
+11635,HR,42
+10970,Case Study,72
+13361,HR,39
+11450,Technical,67
+12699,Technical,90
+11560,HR,44
+11606,HR,96
+13454,Case Study,79
+13837,HR,94
+14151,Technical,54
+13384,Case Study,87
+12895,HR,34
+11420,Technical,100
+12573,HR,38
+14231,Case Study,69
+14568,Case Study,69
+10922,Case Study,62
+10664,Case Study,76
+14779,Case Study,68
+10601,Case Study,58
+14028,Technical,55
+14368,Case Study,72
+11463,Technical,31
+12148,Case Study,97
+13355,HR,85
+13701,Case Study,65
+12129,Case Study,35
+12662,Case Study,41
+14621,HR,64
+14970,Technical,45
+14494,Case Study,92
+10644,HR,54
+12849,HR,76
+10516,HR,35
+10524,HR,66
+11566,HR,96
+11358,Case Study,50
+10978,Case Study,75
+10395,Case Study,64
+14800,Case Study,46
+12752,Case Study,71
+10451,Technical,91
+12536,Technical,47
+11355,HR,33
+12171,Technical,33
+14752,Technical,87
+10575,HR,88
+10143,Technical,79
+12180,Technical,81
+11044,HR,86
+10119,Technical,52
+12186,HR,64
+13142,Case Study,66
+10082,HR,89
+11821,HR,56
+13839,Case Study,55
+10596,HR,69
+10587,Case Study,54
+10231,HR,30
+11193,HR,76
+11638,HR,73
+11351,HR,50
+13533,HR,81
+10373,Case Study,59
+14809,Case Study,80
+14442,Technical,62
+13850,Technical,39
+10913,Case Study,48
+11702,HR,54
+12757,Technical,43
+14530,HR,84
+14830,Technical,39
+12138,HR,79
+12092,HR,62
+10300,Technical,80
+13540,HR,70
+13490,Case Study,37
+12217,HR,91
+14998,Technical,32
+14515,Technical,61
+10497,Case Study,99
+14496,Technical,99
+14638,HR,97
+10204,HR,65
+12557,HR,77
+12842,Case Study,39
+13511,Technical,32
+10513,Case Study,32
+13520,HR,94
+12111,HR,35
+14162,Technical,71
+11226,Technical,93
+14330,HR,95
+10027,Technical,79
+14066,Technical,56
+12955,Technical,65
+12037,HR,49
+14585,HR,92
+10766,HR,68
+14657,HR,69
+11523,HR,88
+11251,HR,31
+12424,HR,34
+14745,Case Study,81
+14917,HR,72
+12419,Technical,37
+14274,HR,54
+10866,Case Study,38
+14002,HR,36
+10252,Case Study,95
+11931,Technical,46
+13665,HR,78
+11869,Case Study,50
+12441,Case Study,33
+12691,Technical,92
+11375,Case Study,54
+10063,Case Study,50
+10547,Case Study,38
+12889,Technical,86
+14411,HR,62
+14551,Technical,44
+10009,Case Study,93
+13897,HR,36
+10875,HR,90
+10235,Case Study,43
+10655,Technical,81
+14005,Case Study,35
+14732,HR,74
+14313,Case Study,100
+11753,HR,43
+14851,Technical,93
+14498,Case Study,75
+10872,Case Study,82
+11806,Case Study,94
+10883,Technical,50
+10161,Technical,61
+14976,HR,64
+14159,Technical,61
+11799,Technical,49
+12802,Case Study,88
+11045,HR,44
+12594,HR,36
+14768,Case Study,48
+12444,Case Study,98
+11611,Technical,67
+11025,Case Study,85
+12625,HR,36
+13053,HR,44
+13631,Case Study,87
+13930,HR,49
+13843,HR,56
+13334,HR,87
+14243,Technical,55
+12421,Case Study,86
+12234,HR,88
+10855,Case Study,57
+10222,Case Study,72
+11674,Case Study,34
+12416,Technical,48
+14202,Case Study,92
+13622,Technical,44
+11121,HR,66
+10698,HR,31
+11387,Technical,49
+10443,Case Study,38
+11214,HR,81
+12913,Case Study,70
+11280,HR,72
+12644,HR,51
+13947,Case Study,95
+10966,Technical,84
+12913,HR,88
+12979,Technical,69
+13414,Case Study,59
+13029,HR,37
+12948,Technical,85
+11579,HR,65
+12366,HR,80
+12118,Technical,100
+12171,Case Study,71
+14388,Case Study,100
+13978,Case Study,57
+12027,HR,80
+12343,HR,60
+11279,Technical,94
+11910,Technical,54
+11883,HR,75
+12491,Technical,77
+11973,HR,62
+12550,HR,91
+12247,Case Study,72
+13106,Case Study,55
+11901,Case Study,93
+12669,HR,67
+10910,Technical,49
+10180,HR,45
+14217,Case Study,32
+11713,Case Study,57
+13535,Technical,73
+12006,HR,77
+10442,Technical,96
+14771,Case Study,39
+10774,Technical,66
+14892,Case Study,69
+10064,Technical,54
+14121,Case Study,57
+10161,Technical,65
+10916,Technical,90
+13353,HR,70
+12834,Case Study,67
+11173,Technical,79
+13816,Case Study,93
+10004,Technical,94
+10934,Case Study,88
+14277,HR,46
+14931,HR,69
+12101,Case Study,35
+12890,Technical,85
+13813,Case Study,94
+12004,Case Study,37
+13628,HR,64
+13871,HR,60
+10973,Case Study,35
+12071,HR,62
+10277,HR,99
+11564,Technical,91
+14480,Case Study,35
+12015,Case Study,94
+13498,Case Study,47
+14780,HR,95
+10732,HR,49
+13087,Case Study,75
+14002,HR,40
+13130,Technical,44
+12271,HR,73
+13532,Technical,55
+11620,HR,40
+12005,Technical,81
+12219,Technical,78
+12310,Case Study,48
+14298,Technical,89
+12762,HR,97
+11517,HR,65
+10670,Case Study,86
+12611,Case Study,82
+10038,HR,98
+13246,Technical,52
+14207,Technical,55
+13642,HR,82
+10054,Technical,65
+11286,HR,32
+12716,Case Study,97
+12611,Technical,67
+14921,Case Study,44
+14395,HR,45
+14284,Technical,45
+11684,Technical,96
+14234,HR,38
+14157,Case Study,90
+12747,HR,97
+14021,HR,71
+14494,Technical,80
+10755,Case Study,68
+13512,HR,100
+11315,Case Study,97
+11377,Case Study,58
+11487,Case Study,49
+13100,Technical,96
+13688,HR,76
+13757,HR,64
+10132,Technical,88
+12703,Case Study,36
+11880,HR,68
+11702,Technical,37
+14668,Case Study,51
+13584,Technical,52
+14963,Technical,41
+11084,HR,84
+10182,Case Study,55
+13196,HR,42
+13624,Technical,81
+12342,HR,68
+14714,HR,94
+11989,Technical,50
+14501,Case Study,70
+11791,Technical,73
+11477,Technical,43
+14401,Technical,43
+14466,HR,82
+11599,Case Study,37
+10704,Case Study,40
+10193,Case Study,51
+11347,Case Study,47
+13110,Case Study,50
+10534,Case Study,64
+10463,Technical,60
+10542,Technical,38
+14551,Technical,89
+10544,Case Study,60
+11116,Case Study,76
+14936,Technical,59
+12605,Case Study,49
+12820,HR,55
+11243,HR,73
+12722,Case Study,74
+12845,Technical,51
+13578,Case Study,95
+11819,Case Study,80
+11276,Technical,97
+14050,Case Study,59
+10929,Technical,94
+12088,Case Study,35
+13041,Technical,55
+10343,Case Study,85
+13276,Case Study,35
+10194,Technical,69
+10956,Technical,37
+11102,Case Study,77
+14937,Case Study,74
+12731,Technical,88
+10043,HR,83
+14166,Case Study,82
+10416,HR,72
+11583,HR,34
+13340,Case Study,98
+13360,Technical,86
+12100,Technical,62
+12730,Technical,52
+10618,HR,67
+13910,HR,55
+12419,HR,54
+13484,Technical,34
+12867,HR,69
+12971,Case Study,80
+10990,Case Study,69
+14150,HR,63
+10256,Case Study,92
+13105,HR,75
+14895,HR,44
+10606,HR,62
+11170,Case Study,43
+11678,Case Study,69
+14824,HR,65
+12710,Case Study,59
+13512,Technical,97
+13318,HR,99
+14885,HR,40
+11773,Case Study,62
+14975,HR,77
+13511,Technical,74
+13972,HR,84
+10469,Case Study,78
+10446,Case Study,78
+13403,HR,99
+14438,HR,43
+13910,HR,75
+10381,Technical,57
+10397,HR,98
+11933,Case Study,93
+12368,HR,72
+13992,HR,89
+11327,Case Study,99
+14775,Technical,39
+14438,Technical,62
+13269,Case Study,62
+11865,Case Study,98
+10318,HR,90
+14414,Technical,81
+14562,Case Study,67
+10765,Case Study,62
+10390,Technical,43
+10593,Case Study,82
+13478,HR,65
+13828,HR,64
+11281,Technical,73
+13487,HR,44
+10532,HR,90
+10364,HR,91
+11290,Case Study,72
+10558,Case Study,49
+12100,HR,90
+13384,Case Study,45
+12397,HR,39
+10630,Technical,87
+12175,HR,33
+12086,Technical,43
+13230,HR,45
+12569,Case Study,72
+14346,HR,70
+11418,Case Study,68
+12332,Case Study,43
+10196,Technical,69
+10006,HR,53
+14060,HR,32
+11964,HR,65
+11805,Technical,93
+13626,Case Study,56
+14361,Technical,80
+12285,HR,73
+11482,Technical,66
+12485,Technical,90
+12465,Case Study,96
+12668,HR,39
+11631,Case Study,100
+12633,Technical,53
+10702,Technical,70
+10942,Case Study,89
+11632,HR,86
+14983,HR,56
+14540,HR,95
+14642,Case Study,63
+10953,Case Study,48
+13826,HR,54
+14931,HR,79
+10093,Case Study,41
+12088,Case Study,34
+14575,Technical,95
+11974,HR,42
+14686,Technical,44
+14073,Technical,36
+12732,Technical,54
+10756,HR,88
+11345,HR,69
+13497,Technical,75
+13490,HR,62
+14743,Technical,96
+13687,Case Study,36
+14645,Technical,45
+13087,Case Study,75
+10716,HR,63
+14840,Case Study,40
+14069,Technical,73
+13055,Technical,78
+14577,Technical,74
+12841,HR,87
+10599,Technical,64
+11283,Case Study,59
+13164,Technical,72
+12033,HR,87
+10908,HR,74
+10777,Technical,96
+14466,HR,32
+10820,HR,57
+13140,HR,97
+11623,HR,86
+11639,Case Study,96
+13074,Case Study,39
+12592,Case Study,31
+13189,Case Study,52
+12783,Case Study,73
+14745,HR,42
+14192,Technical,64
+14572,HR,59
+12179,HR,31
+10440,Technical,73
+13884,Case Study,53
+14426,Case Study,85
+14469,Case Study,74
+13360,Case Study,30
+10640,HR,90
+13279,Technical,75
+11844,HR,97
+11594,HR,68
+11483,HR,63
+13006,HR,89
+13653,Case Study,67
+11039,HR,45
+12203,HR,47
+11673,Technical,56
+13262,Case Study,85
+13756,Case Study,65
+14842,Case Study,95
+13306,HR,53
+14713,Case Study,63
+10759,Technical,30
+14313,HR,47
+14225,Case Study,43
+13722,HR,80
+13579,Case Study,40
+14992,Technical,59
+14844,HR,85
+10248,HR,42
+14876,Technical,91
+13048,Technical,79
+11982,HR,88
+12932,HR,41
+10126,Technical,89
+12688,HR,87
+13193,Case Study,62
+10678,HR,45
+14543,Technical,54
+11028,HR,74
+10435,HR,83
+12033,Technical,34
+12727,Technical,62
+14746,Case Study,70
+12044,Case Study,71
+12631,HR,69
+12607,HR,37
+10902,Technical,83
+11414,HR,82
+12881,HR,37
+14703,HR,36
+12261,Technical,95
+12872,Technical,36
+14063,Case Study,90
+10371,Technical,55
+10364,HR,48
+13520,HR,87
+10369,Case Study,57
+10919,HR,90
+10945,HR,58
+11348,Technical,86
+13887,HR,38
+14731,Technical,66
+10438,Technical,86
+13244,Technical,93
+10654,Case Study,100
+10180,Technical,40
+12512,Technical,65
+13579,Technical,54
+12505,Case Study,82
+13224,Case Study,47
+10383,HR,92
+13346,HR,55
+10500,Case Study,53
+10721,HR,43
+10685,Case Study,96
+13193,Technical,78
+14271,Technical,31
+11412,Case Study,78
+12791,HR,72
+13942,Technical,66
+10468,HR,36
+13573,Case Study,100
+10920,Technical,32
+10924,HR,64
+10962,HR,96
+13263,Technical,34
+10416,HR,74
+10807,Technical,52
+12996,HR,85
+13116,Case Study,51
+10220,Case Study,67
+11125,HR,32
+14227,Technical,92
+14054,HR,33
+12828,Case Study,64
+11369,HR,99
+12605,HR,38
+13810,HR,93
+10566,Technical,96
+13846,Case Study,49
+14656,Case Study,100
+13651,HR,54
+14488,Case Study,50
+14639,HR,75
+14563,Case Study,91
+14379,Case Study,49
+10460,Technical,78
+11005,HR,80
+13188,HR,82
+13409,Case Study,81
+12285,HR,47
+10888,Technical,63
+10289,Case Study,78
+11409,HR,93
+13050,Case Study,79
+10054,Case Study,33
+11306,HR,52
+13895,Case Study,39
+10272,Technical,68
+13177,Case Study,86
+13174,Technical,38
+11037,Technical,100
+10366,HR,34
+13186,Technical,52
+13477,HR,90
+13346,Technical,31
+14144,HR,66
+13639,Technical,59
+12781,Technical,63
+13342,HR,63
+10620,Case Study,69
+11480,Technical,53
+13459,Technical,78
+12690,Technical,41
+11854,HR,56
+13603,HR,96
+13757,HR,61
+11350,HR,87
+10614,HR,50
+13216,Technical,65
+13806,Technical,43
+12207,HR,95
+11519,Technical,40
+11254,Technical,55
+12615,Case Study,84
+11298,HR,90
+14813,Technical,80
+10547,HR,59
+11740,HR,73
+10248,Technical,53
+12969,Technical,83
+11897,Technical,84
+13428,Case Study,65
+13121,Case Study,58
+13333,Technical,63
+12050,Technical,62
+14456,Case Study,66
+14513,HR,68
+13584,Technical,46
+14785,HR,49
+10509,HR,42
+10131,HR,98
+14748,HR,42
+11658,HR,34
+12636,Technical,88
+12404,HR,51
+14866,Case Study,79
+10712,HR,95
+14195,HR,31
+12720,Case Study,97
+10186,HR,96
+14275,Technical,71
+14042,Technical,90
+14429,Technical,50
+13712,HR,99
+12398,HR,54
+13472,Case Study,96
+11807,Case Study,63
+12020,Case Study,46
+12891,HR,93
+14775,Technical,75
+13439,Case Study,94
+11823,HR,33
+12758,Case Study,32
+10579,HR,35
+10811,Technical,82
+11414,Case Study,55
+14053,HR,79
+12686,Technical,59
+13909,Case Study,52
+14440,Technical,95
+12083,Case Study,62
+14536,HR,67
+14426,HR,37
+13964,Technical,52
+14592,HR,42
+11008,HR,68
+13557,Case Study,66
+11239,Case Study,41
+14785,Case Study,96
+11047,Technical,38
+12719,Technical,97
+11435,Technical,62
+13728,Technical,93
+12932,Case Study,30
+12922,Case Study,48
+14470,Technical,82
+10025,HR,42
+11653,Technical,81
+14073,Case Study,62
+10813,Case Study,37
+12622,Case Study,99
+13158,HR,82
+12176,Technical,56
+11126,Case Study,56
+10928,HR,96
+13176,Case Study,90
+13735,HR,55
+10826,HR,81
+13974,HR,34
+10616,Technical,78
+12845,HR,93
+11908,HR,53
+11173,HR,40
+14715,Technical,69
+10416,Technical,77
+12280,Case Study,71
+12995,Case Study,81
+10471,Technical,83
+12019,Technical,82
+14606,Case Study,95
+10728,Technical,32
+14097,Technical,72
+11562,Case Study,95
+11901,HR,88
+12286,HR,55
+10091,HR,77
+13757,HR,95
+12161,Case Study,36
+10811,HR,99
+11724,Technical,74
+14807,Technical,41
+12957,Case Study,39
+10542,Technical,41
+12193,Technical,40
+10565,HR,37
+10484,Case Study,44
+12077,Technical,52
+10970,Technical,39
+12205,Technical,31
+10459,HR,42
+12245,HR,69
+14797,Case Study,30
+14566,Technical,79
+10468,Case Study,38
+11669,HR,72
+12215,Technical,76
+11880,HR,54
+11851,HR,65
+13222,Case Study,46
+13834,HR,69
+12731,Technical,81
+10952,Technical,98
+14181,Technical,54
+14087,Technical,39
+13572,HR,59
+10352,HR,38
+12720,Technical,54
+11939,Case Study,60
+11103,HR,88
+12823,HR,59
+13334,Technical,44
+10895,Technical,30
+10008,Case Study,93
+13943,Technical,100
+10211,Case Study,51
+11825,Case Study,34
+10534,Technical,76
+10570,Case Study,59
+10295,Technical,36
+10055,Case Study,73
+12355,HR,94
+14458,HR,43
+10070,HR,47
+14083,HR,64
+11986,Technical,48
+11268,HR,74
+12943,HR,61
+12918,Case Study,64
+12891,Case Study,32
+14177,HR,50
+12170,HR,30
+12421,Case Study,96
+14859,Technical,38
+13820,HR,78
+12016,HR,71
+14378,Case Study,85
+12545,Technical,71
+12515,HR,66
+14344,Case Study,91
+10666,Case Study,35
+11277,Case Study,84
+10687,Technical,58
+12465,Case Study,35
+12591,Technical,100
+11458,Case Study,74
+10535,Case Study,31
+14545,Case Study,47
+12486,HR,95
+10677,Case Study,61
+12929,Technical,65
+13173,Technical,65
+13590,Technical,49
+13275,Case Study,62
+10782,Case Study,69
+11439,HR,73
+11315,Technical,87
+12964,HR,33
+12103,Technical,90
+11238,Technical,77
+14263,Technical,75
+14691,Case Study,93
+12830,HR,90
+11357,Case Study,88
+13479,Case Study,84
+12101,Case Study,71
+10194,HR,41
+10950,Technical,98
+11249,Case Study,58
+13020,Case Study,42
+13414,Technical,34
+13079,Technical,90
+13016,HR,80
+14642,Technical,43
+12346,HR,91
+11286,HR,69
+11753,Technical,62
+12398,Case Study,73
+14543,HR,100
+11050,Technical,91
+12316,Case Study,38
+14920,Case Study,68
+11588,Case Study,74
+11338,HR,51
+11583,Case Study,76
+13697,Case Study,50
+13337,HR,31
+13325,HR,69
+14401,Case Study,61
+12068,HR,66
+10255,Technical,67
+10912,Technical,44
+11474,Technical,66
+10606,HR,37
+14678,Case Study,96
+10237,Case Study,32
+13864,Technical,43
+12816,Technical,67
+12764,HR,52
+10503,Technical,99
+14110,Case Study,53
+13142,HR,47
+11655,Case Study,73
+10203,HR,94
+14219,HR,36
+14586,Technical,39
+14763,HR,73
+11237,Technical,63
+13342,Case Study,76
+13255,HR,79
+14301,Case Study,84
+11186,Case Study,42
+10808,HR,46
+11123,Technical,68
+11059,Case Study,42
+10229,Case Study,54
+13089,HR,38
+14003,Case Study,78
+10436,Technical,41
+10052,Technical,52
+11462,HR,92
+10413,HR,41
+12403,HR,44
+13038,Case Study,89
+12033,Case Study,77
+11052,HR,77
+14774,Case Study,58
+13558,Case Study,35
+14241,Case Study,78
+11922,HR,78
+14943,Technical,65
+12713,Case Study,71
+14250,HR,34
+11412,Technical,77
+13833,Case Study,64
+11536,Technical,37
+14733,Case Study,99
+14538,HR,88
+14943,Case Study,48
+10564,Case Study,77
+13372,HR,54
+11483,HR,49
+10560,HR,78
+13100,Case Study,56
+10414,Technical,84
+12493,Technical,51
+12211,Case Study,36
+14958,HR,52
+12202,Case Study,65
+10370,HR,71
+14969,HR,56
+13654,Technical,47
+11938,Case Study,38
+10888,Case Study,47
+10664,Case Study,80
+12044,Technical,84
+10463,Case Study,74
+13836,Technical,53
+14194,Technical,40
+12575,HR,37
+13194,Case Study,49
+10429,Case Study,66
+11735,HR,45
+11210,Technical,64
+10403,HR,68
+14424,Case Study,95
+10071,HR,62
+14202,Technical,47
+13949,HR,83
+13560,Technical,54
+11495,HR,98
+13607,HR,72
+12938,Technical,70
+10585,Technical,98
+10735,Technical,64
+14121,HR,58
+12078,Case Study,75
+13144,Technical,76
+14824,HR,88
+14858,Case Study,78
+12247,Technical,74
+12524,HR,64
+12994,Technical,33
+10912,HR,72
+12489,Case Study,46
+14151,Technical,37
+10920,HR,99
+12962,Technical,63
+10182,Technical,90
+10723,Case Study,59
+11271,HR,53
+12112,HR,88
+12591,Case Study,95
+11805,Technical,37
+14272,Case Study,83
+14687,Technical,76
+12504,Technical,96
+14909,Technical,69
+14749,Case Study,40
+12666,Case Study,87
+11969,HR,89
+12176,Technical,89
+13915,HR,34
+13402,Technical,57
+12824,HR,36
+14269,Technical,69
+13288,Case Study,38
+14997,HR,93
+10602,Case Study,84
+14701,Technical,64
+12390,Case Study,63
+11448,HR,92
+13149,HR,93
+13107,Case Study,97
+14151,HR,87
+11449,HR,38
+12339,Technical,41
+14858,Technical,62
+10991,HR,59
+14749,Technical,54
+11446,HR,36
+14296,Technical,59
+10998,Technical,60
+11384,Case Study,74
+10597,HR,44
+12240,Case Study,72
+14188,HR,76
+10166,Technical,78
+13347,Case Study,94
+10068,HR,40
+12943,HR,68
+12274,HR,97
+13057,Technical,51
+12328,HR,92
+14828,Case Study,78
+13151,HR,41
+10774,Case Study,94
+11398,Case Study,41
+14618,HR,96
+12206,HR,91
+14622,Case Study,69
+13127,Technical,53
+14467,Case Study,56
+12048,Case Study,64
+12968,Technical,79
+13240,Technical,32
+13086,Technical,43
+14923,Case Study,46
+10018,Technical,86
+10467,Case Study,46
+13863,HR,60
+10076,HR,90
+14704,Technical,72
+14360,Case Study,81
+10188,Case Study,34
+11563,Technical,54
+11527,Technical,84
+12738,HR,58
+11903,Technical,91
+10143,Case Study,52
+10365,HR,78
+13706,Technical,55
+10542,Technical,53
+11709,HR,94
+11472,HR,43
+14597,Technical,52
+14870,HR,68
+12933,Case Study,50
+11239,Case Study,69
+11631,Case Study,68
+11973,HR,51
+10602,Case Study,94
+12691,Technical,72
+12546,Technical,33
+11504,Technical,73
+12512,Technical,59
+11712,Case Study,62
+10681,Case Study,100
+10556,Technical,48
+11460,Technical,93
+11581,HR,35
+14215,Technical,60
+14314,Technical,74
+13370,Case Study,74
+13847,HR,71
+13159,Technical,71
+13605,HR,50
+11755,Technical,50
+13549,Case Study,55
+13459,Case Study,33
+14455,Technical,80
+14854,HR,67
+11134,Case Study,95
+13456,Case Study,68
+12033,Case Study,91
+14723,HR,68
+10107,Case Study,37
+10442,Technical,40
+11364,Case Study,45
+10093,Technical,92
+10087,HR,67
+13929,Technical,33
+13562,Case Study,89
+12962,Case Study,77
+14466,Technical,95
+10300,HR,55
+14328,Technical,95
+12602,Case Study,59
+12558,HR,42
+12857,Case Study,87
+11601,HR,53
+14352,HR,79
+10791,Case Study,48
+11013,Technical,74
+13507,Technical,81
+12880,HR,50
+14194,Technical,58
+11980,HR,85
+11999,Case Study,72
+11173,Technical,100
+11082,Technical,91
+13229,Technical,78
+12709,Case Study,76
+10417,Case Study,89
+12484,HR,79
+13136,HR,35
+12228,Case Study,73
+11600,Technical,75
+10604,Technical,75
+10269,HR,63
+10791,Case Study,38
+13593,HR,82
+14874,HR,32
+10407,HR,43
+11475,HR,31
+11101,Technical,67
+14994,Technical,79
+14341,Case Study,49
+14749,Technical,77
+14825,Technical,36
+10181,Technical,95
+11049,Case Study,63
+13994,Case Study,34
+11446,HR,39
+12270,Case Study,34
+11314,HR,30
+10034,HR,62
+11047,Technical,93
+11001,Technical,59
+13267,HR,82
+11516,Technical,41
+10532,HR,89
+12034,Case Study,79
+13712,Case Study,42
+11570,HR,34
+12574,HR,46
+12272,Technical,66
+12120,HR,35
+12511,HR,45
+10454,Technical,52
+12661,Technical,52
+10459,Case Study,70
+11894,HR,80
+11160,Technical,52
+12075,HR,45
+11973,HR,61
+14413,HR,81
+13575,Case Study,49
+10380,Technical,32
+14560,Technical,51
+11839,Technical,33
+10698,HR,59
+11381,HR,75
+14550,Technical,31
+11258,Case Study,91
+13737,HR,83
+12210,HR,35
+13976,Case Study,39
+13920,Case Study,34
+13156,Case Study,70
+10711,Technical,97
+13643,HR,69
+11310,Case Study,48
+14843,HR,74
+13902,Technical,95
+12029,Technical,90
+14093,Case Study,46
+11516,Technical,64
+12762,Case Study,51
+11153,Case Study,69
+13709,Case Study,71
+11389,Case Study,46
+10461,Case Study,68
+13185,Technical,76
+14069,Technical,59
+11020,Technical,87
+14149,Technical,45
+12747,HR,84
+11804,HR,67
+10145,HR,88
+14894,Technical,89
+13954,HR,42
+11645,HR,96
+10191,Technical,43
+12652,Case Study,94
+12664,Case Study,55
+11429,HR,99
+11553,Case Study,55
+10669,Technical,67
+13998,Case Study,79
+12712,HR,82
+11261,Technical,90
+14317,Technical,79
+14710,Technical,86
+13956,Case Study,82
+10410,HR,67
+14426,Technical,65
+11663,Technical,41
+12764,HR,78
+12037,Technical,82
+10916,HR,67
+14424,HR,60
+11868,Technical,63
+13674,Case Study,90
+10110,HR,44
+12614,Case Study,56
+12209,Case Study,71
+14607,Technical,81
+12092,Case Study,52
+12108,HR,61
+10507,Technical,59
+12108,HR,98
+12268,HR,74
+13022,Technical,50
+12878,Technical,92
+10953,HR,94
+14907,Technical,48
+13673,Technical,86
+12738,Case Study,69
+11274,Technical,31
+12045,HR,84
+13837,Case Study,62
+11899,HR,95
+14206,Case Study,87
+10650,Technical,58
+10117,Technical,51
+13560,Technical,64
+12406,Case Study,80
+10153,HR,38
+13822,Technical,89
+11998,Case Study,66
+12190,HR,56
+10117,Technical,76
+14908,HR,38
+10155,Case Study,73
+11672,HR,39
+14193,Case Study,42
+10988,Technical,33
+14805,Technical,55
+11740,Technical,33
+10700,HR,47
+13046,HR,53
+14839,Case Study,71
+10753,Technical,38
+14741,Case Study,33
+10872,HR,94
+10771,Technical,60
+10390,Case Study,67
+12696,Case Study,44
+14932,Case Study,48
+11471,Case Study,30
+12760,HR,83
+13871,HR,56
+13514,Case Study,94
+11712,Technical,51
+12483,Case Study,67
+10620,Case Study,34
+13457,HR,39
+14510,HR,86
+13723,Technical,58
+12384,Case Study,42
+11417,Case Study,67
+11370,Technical,66
+13658,HR,86
+10093,HR,66
+11656,Case Study,82
+13504,Technical,72
+10283,HR,48
+11340,HR,93
+10589,Case Study,56
+10047,Technical,30
+10244,Technical,57
+14216,HR,40
+14757,Case Study,92
+11411,Case Study,90
+11687,Case Study,87
+14245,HR,99
+13728,HR,74
+13136,Technical,79
+14335,Technical,30
+13841,HR,61
+11278,Case Study,30
+12519,Case Study,70
+14062,Case Study,70
+11183,HR,60
+10598,Technical,30
+13751,HR,74
+14433,Technical,98
+12223,HR,83
+11411,Case Study,66
+12940,HR,49
+10269,Technical,38
+14946,Technical,81
+11431,Technical,58
+13803,Technical,80
+12457,Case Study,62
+14190,Case Study,80
+13681,Technical,61
+12630,Technical,55
+13155,Case Study,83
+12324,HR,37
+12465,Technical,66
+10459,Technical,55
+13975,Technical,49
+12636,Case Study,69
+13327,Technical,59
+12043,Technical,84
+12103,HR,66
+10098,Case Study,73
+13192,Technical,57
+11172,Technical,30
+10332,Technical,93
+10640,HR,39
+11712,HR,45
+11745,HR,63
+12205,HR,52
+12108,Technical,40
+12975,HR,44
+11051,HR,48
+10568,Technical,89
+12046,Case Study,83
+14456,HR,64
+13287,HR,60
+11137,HR,87
+14496,HR,85
+14410,Technical,33
+13827,Case Study,70
+11085,Technical,71
+10494,Case Study,97
+13863,Technical,42
+12523,Technical,87
+14978,HR,37
+11908,Case Study,44
+13175,Case Study,32
+10868,Technical,53
+10087,Technical,30
+13449,HR,34
+11979,Technical,31
+14479,Case Study,39
+11948,HR,73
+13638,HR,52
+12047,HR,54
+13017,HR,45
+14888,Technical,31
+10731,Case Study,92
+10002,Case Study,42
+11264,HR,41
+13156,Technical,68
+12724,Technical,72
+13545,Case Study,41
+12039,Technical,59
+11405,Case Study,67
+14159,Technical,57
+13997,Technical,78
+10653,HR,36
+12390,HR,85
+10053,HR,59
+11641,Case Study,79
+12832,Technical,34
+14665,HR,74
+10751,Technical,54
+10721,Case Study,94
+10107,Technical,49
+12634,Case Study,87
+11173,HR,70
+14903,Case Study,71
+10980,Technical,90
+14645,Case Study,95
+10976,Case Study,47
+12324,Technical,36
+11428,HR,84
+14951,Technical,59
+13712,HR,76
+13037,HR,39
+12625,Case Study,57
+12764,HR,50
+10486,HR,39
+11861,HR,80
+14331,HR,90
+12075,HR,69
+12494,Technical,57
+13621,Case Study,50
+13776,Technical,82
+10309,HR,70
+13711,Technical,85
+13673,Case Study,77
+11189,Technical,63
+13621,Case Study,51
+10558,Case Study,85
+12331,Technical,32
+11007,Technical,48
+10404,Technical,90
+13513,Technical,74
+10136,Technical,60
+10890,HR,43
+12438,HR,68
+10653,HR,60
+12261,Case Study,54
+10731,Case Study,32
+10765,Case Study,89
+12536,Technical,81
+14437,Case Study,56
+12599,HR,88
+10130,Case Study,32
+12349,Case Study,45
+11306,Case Study,99
+13232,Technical,31
+14119,HR,57
+11159,HR,71
+14146,Case Study,97
+14783,HR,77
+11080,Case Study,92
+10210,Technical,67
+10175,Technical,47
+10325,Case Study,59
+13730,Technical,66
+10248,HR,71
+14731,Case Study,89
+14147,HR,36
+14392,HR,88
+12769,HR,52
+14868,Technical,77
+10183,Case Study,83
+10587,Technical,75
+13359,Technical,48
+13029,HR,68
+12208,HR,87
+14408,HR,95
+14217,Technical,33
+11115,Case Study,64
+14849,Technical,58
+12429,Technical,92
+11771,HR,43
+12200,Case Study,75
+14280,Technical,100
+10516,HR,38
+14358,HR,87
+10401,HR,83
+10811,Technical,62
+11292,HR,76
+13123,Technical,53
+12753,Case Study,70
+14969,Case Study,88
+10578,Technical,67
+14500,HR,45
+13316,Case Study,43
+13676,Case Study,52
+12492,Technical,98
+11821,Case Study,53
+14018,Case Study,94
+10048,HR,80
+12862,Technical,95
+14540,HR,58
+11385,Technical,48
+12273,HR,48
+10908,Technical,68
+11427,HR,80
+13767,Case Study,88
+10120,Case Study,98
+11427,Case Study,67
+11252,Case Study,84
+10683,Technical,55
+11067,HR,85
+11382,HR,80
+14158,HR,58
+13909,Technical,98
+11054,HR,44
+12903,Case Study,58
+11831,Case Study,58
+11652,Technical,82
+14115,Technical,58
+14600,Technical,34
+12399,Case Study,65
+10904,Technical,47
+10336,Case Study,72
+12067,Technical,51
+13399,HR,77
+10646,HR,79
+10027,Technical,75
+14932,HR,64
+14491,Case Study,67
+13663,HR,56
+12140,HR,77
+12594,HR,96
+13333,HR,68
+12839,Case Study,96
+12691,Case Study,44
+12717,Technical,82
+10925,HR,82
+14395,Technical,77
+14628,HR,88
+11106,HR,94
+13052,Case Study,92
+13619,Case Study,62
+10935,HR,95
+10008,Case Study,58
+11685,Technical,59
+13687,HR,97
+13054,Case Study,41
+12093,Case Study,60
+11526,HR,70
+10001,Case Study,71
+10364,HR,33
+13716,Technical,96
+11837,HR,57
+12950,Technical,72
+13643,Case Study,81
+14393,Technical,97
+10908,HR,32
+11917,Technical,50
+10465,Technical,66
+11536,Technical,52
+12113,HR,39
+10014,HR,83
+10175,HR,66
+14905,Technical,58
+14108,Case Study,33
+13642,Technical,79
+13966,Technical,55
+14525,HR,94
+14615,HR,97
+13913,Case Study,77
+11794,HR,55
+11627,Technical,88
+12158,Technical,54
+11140,Technical,67
+11096,Case Study,56
+11392,HR,30
+13858,Technical,44
+12185,Case Study,58
+12911,Case Study,64
+10155,HR,47
+14228,Case Study,54
+12077,Technical,49
+13389,Technical,35
+12067,HR,99
+13996,Case Study,82
+13921,HR,93
+10432,Case Study,76
+10169,HR,43
+12447,HR,45
+11140,Case Study,88
+12254,HR,74
+12886,HR,89
+10589,Case Study,42
+10569,Case Study,40
+10752,HR,88
+11647,Case Study,78
+14882,Case Study,69
+12094,HR,74
+13392,Technical,36
+11164,Case Study,66
+14061,Technical,80
+13804,Case Study,37
+14626,HR,59
+10229,HR,93
+10653,Technical,50
+14918,Case Study,42
+14563,Technical,82
+14342,HR,49
+14694,HR,36
+11151,Technical,77
+13446,Case Study,50
+14685,Case Study,55
+12555,HR,88
+11059,Case Study,44
+10339,HR,96
+11702,HR,31
+10052,HR,79
+13624,Technical,67
+14571,Technical,89
+10192,HR,47
+10946,HR,85
+11316,HR,52
+10683,Case Study,64
+12202,HR,96
+13460,Case Study,89
+13811,HR,57
+13247,Case Study,42
+11897,HR,71
+14506,Case Study,35
+14457,Technical,65
+13580,Case Study,74
+12061,Case Study,78
+11950,Technical,74
+14699,Technical,31
+13855,HR,92
+14008,HR,98
+12874,Case Study,100
+11970,Case Study,85
+12191,Case Study,30
+10439,Case Study,31
+14833,Case Study,34
+12440,Technical,46
+13684,Case Study,73
+12013,Technical,84
+14559,Technical,94
+12872,HR,54
+14594,Technical,92
+14670,Case Study,33
+11147,Case Study,56
+10340,HR,38
+12583,Technical,51
+11884,Technical,55
+14540,Case Study,50
+13296,HR,92
+11510,HR,80
+14987,HR,45
+11576,Case Study,65
+14965,Technical,96
+13291,Case Study,90
+13356,HR,94
+10841,Case Study,73
+14596,HR,91
+12110,HR,42
+13831,Technical,92
+12481,Technical,37
+13221,HR,74
+11740,Technical,67
+14990,Case Study,62
+14731,Technical,83
+12687,Case Study,77
+14263,Technical,39
+14927,Case Study,78
+10969,Technical,94
+11574,Case Study,35
+12708,Technical,84
+14073,HR,91
+14815,Technical,91
+13253,HR,91
+13357,Case Study,35
+10093,Technical,52
+13578,Case Study,91
+13741,HR,95
+12462,Case Study,69
+11260,HR,78
+13668,Case Study,94
+14849,Technical,76
+14871,Technical,96
+11085,Case Study,53
+14950,HR,68
+11372,Case Study,35
+14671,Technical,52
+14430,Case Study,72
+14287,Technical,77
+11453,Case Study,41
+10909,Technical,96
+10729,Technical,75
+11853,Case Study,87
+10936,Technical,43
+13145,HR,65
+14495,Technical,83
+11363,Case Study,87
+11034,Case Study,71
+12835,HR,99
+14187,Technical,56
+14648,HR,76
+13693,Case Study,98
+12070,Technical,83
+14525,Case Study,90
+12568,Technical,78
+12148,Case Study,70
+10348,Case Study,65
+12059,Technical,84
+10153,Case Study,63
+14985,Technical,87
+12360,HR,100
+13088,Case Study,63
+10651,HR,78
+11979,Case Study,100
+14423,Case Study,63
+12149,Case Study,37
+11550,HR,80
+14283,HR,48
+12728,HR,60
+12524,Technical,87
+10822,Case Study,48
+11234,Case Study,89
+14248,Case Study,61
+10355,Case Study,98
+14405,HR,93
+14883,Case Study,80
+10482,Technical,43
+14263,Technical,54
+13217,Case Study,60
+13268,Case Study,52
+11114,Technical,75
+13309,HR,49
+14108,Technical,75
+13679,Case Study,74
+14469,Case Study,31
+11342,HR,48
+14042,HR,35
+10778,Technical,73
+14955,Case Study,68
+12272,Technical,95
+13198,Technical,67
+14772,Technical,52
+10676,Technical,89
+12103,Technical,55
+10458,HR,95
+14013,HR,98
+13351,HR,33
+10228,Technical,36
+14277,HR,33
+11829,HR,35
+10485,Technical,65
+10451,HR,57
+10387,Technical,44
+11140,HR,80
+10651,HR,35
+13476,HR,75
+10207,Case Study,67
+14230,Technical,92
+13456,Technical,51
+14298,Case Study,60
+10377,Case Study,50
+10127,Technical,70
+14180,HR,85
+12834,HR,72
+13166,Technical,42
+13424,HR,30
+10807,Technical,61
+10688,Case Study,56
+11152,HR,80
+12273,Technical,32
+11755,Case Study,43
+11005,HR,35
+14752,Case Study,69
+10106,Case Study,89
+12840,HR,69
+10291,Case Study,37
+12422,HR,54
+11370,Technical,73
+13767,Case Study,54
+10452,Case Study,54
+14590,Technical,72
+11307,HR,53
+13101,HR,38
+12949,HR,73
+10078,HR,46
+12766,Technical,66
+11338,Case Study,35
+11312,HR,87
+14586,HR,81
+11418,Case Study,57
+12084,Case Study,31
+12094,Case Study,33
+12421,Technical,71
+10763,Technical,66
+10494,Technical,87
+12844,HR,70
+13507,Case Study,31
+10615,Technical,65
+13790,Case Study,85
+11415,HR,72
+14114,Case Study,63
+12966,Technical,81
+13000,HR,52
+12527,Case Study,52
+11489,Technical,86
+10053,Technical,90
+11837,Technical,31
+10641,HR,63
+12037,HR,87
+10046,HR,56
+13849,Technical,80
+12508,Case Study,61
+14566,Case Study,46
+11364,HR,49
+12695,HR,74
+10090,Technical,56
+11170,HR,56
+13122,HR,74
+10368,HR,48
+14148,HR,54
+12598,Case Study,99
+12755,Technical,60
+14598,Technical,56
+10358,Technical,80
+12237,Technical,72
+12864,Case Study,85
+10006,Technical,100
+12320,Case Study,95
+10794,Technical,69
+10692,HR,96
+13131,Case Study,46
+13554,Case Study,84
+12537,Case Study,97
+10925,Case Study,49
+10349,Case Study,48
+12020,Case Study,34
+14684,Technical,50
+13809,HR,51
+13330,Case Study,52
+14540,Technical,57
+10979,HR,60
+11599,Technical,85
+10165,HR,99
+14352,Case Study,33
+14519,Technical,85
+12824,HR,47
+12063,Case Study,89
+14800,Technical,95
+10834,Technical,46
+14803,HR,97
+13898,Case Study,63
+14462,Technical,42
+12137,HR,38
+14802,Case Study,35
+11638,Technical,100
+14704,Technical,85
+14426,Case Study,77
+11402,HR,53
+11431,Case Study,44
+10419,HR,35
+12305,Case Study,66
+12322,Case Study,37
+10857,Technical,68
+14082,Technical,82
+10565,HR,99
+14948,Case Study,50
+11471,HR,61
+12276,Case Study,90
+14022,Case Study,83
+14250,Technical,93
+13226,Case Study,78
+14066,Technical,100
+11734,Case Study,80
+11459,Technical,55
+10871,HR,63
+12372,Technical,35
+14419,Technical,100
+12233,Case Study,97
+14565,Case Study,31
+14899,Case Study,84
+10658,Technical,80
+11706,HR,30
+13341,HR,57
+10341,Case Study,73
+13335,Case Study,38
+13310,HR,72
+14228,Case Study,80
+13895,HR,51
+14562,Case Study,42
+14097,HR,81
+11150,Technical,85
+14459,HR,51
+11610,HR,88
+11529,Technical,59
+13415,HR,46
+10873,Technical,75
+13191,Case Study,36
+14467,Technical,55
+12691,HR,51
+12619,Case Study,84
+12942,Case Study,92
+14087,Case Study,39
+11384,Case Study,88
+12389,Case Study,79
+13374,Technical,59
+13823,Case Study,30
+10793,Technical,56
+11060,Technical,40
+10359,Case Study,44
+10044,Technical,69
+12025,HR,35
+13365,HR,96
+10402,Technical,87
+11437,Technical,43
+11548,Case Study,76
+13848,Technical,55
+12997,Case Study,97
+13715,HR,94
+11221,Technical,96
+14558,Case Study,80
+10215,HR,70
+10438,Case Study,52
+10779,Case Study,43
+13523,Case Study,96
+14266,Technical,82
+14576,Technical,49
+12855,Technical,67
+11154,Technical,50
+11381,Technical,55
+10597,HR,57
+13867,Case Study,45
+10387,HR,90
+13100,Case Study,67
+13784,HR,72
+12195,Case Study,47
+14280,Technical,97
+13247,HR,61
+14954,Technical,71
+10404,Case Study,64
+11215,Technical,82
+12343,Technical,51
+10218,Case Study,75
+14897,HR,62
+10148,HR,90
+14277,HR,30
+11432,Case Study,71
+12588,Case Study,66
+14581,Case Study,55
+12852,HR,86
+12459,Case Study,50
+14210,HR,74
+12942,Technical,77
+11761,Case Study,61
+11108,Case Study,79
+13514,HR,80
+14019,Technical,76
+13274,Technical,73
+11269,HR,88
+13466,Case Study,50
+14319,Case Study,68
+10737,Technical,91
+10931,Technical,68
+10602,HR,58
+12541,Case Study,99
+11273,HR,94
+12031,Technical,55
+14907,Technical,92
+12575,HR,62
+10499,Technical,30
+13021,HR,57
+11004,HR,76
+10944,Technical,74
+10658,Technical,87
+13097,HR,46
+11319,Technical,31
+14001,HR,62
+12134,Technical,92
+14734,HR,61
+12861,Technical,63
+11664,HR,96
+14618,Technical,93
+12634,Case Study,31
+10530,Case Study,49
+11374,HR,57
+10398,Case Study,76
+12404,Technical,41
+10100,HR,90
+12726,Technical,43
+13367,HR,49
+11609,HR,65
+13650,Case Study,30
+14376,HR,54
+10163,HR,93
+12381,HR,87
+13249,Technical,41
+13420,HR,90
+12340,HR,57
+14663,Case Study,84
+12691,Case Study,44
+11721,Technical,45
+13889,Technical,80
+14605,Technical,85
+13930,Case Study,54
+11333,Case Study,43
+10866,Technical,87
+12472,Technical,55
+11052,Technical,71
+11971,Case Study,35
+14050,HR,62
+11122,HR,77
+10226,Case Study,85
+12006,Case Study,86
+14731,Case Study,47
+14539,HR,93
+11973,Case Study,90
+14659,Case Study,90
+10895,HR,75
+14240,HR,43
+11768,Case Study,79
+14340,Case Study,77
+14153,Case Study,36
+11492,HR,32
+11922,Technical,33
+14049,HR,97
+13991,HR,61
+10413,Technical,36
+12224,HR,59
+13699,Case Study,51
+12249,Technical,32
+10634,HR,32
+13603,Case Study,67
+11289,HR,34
+11840,HR,47
+10212,Case Study,80
+11628,HR,52
+14235,Technical,92
+13092,HR,56
+13014,Case Study,36
+13802,Technical,99
+10710,HR,52
+14409,Technical,97
+10589,HR,82
+14108,HR,65
+12101,Case Study,50
+14818,Case Study,52
+12357,Technical,44
+11553,HR,86
+10801,Technical,41
+13459,HR,39
+13847,HR,65
+12157,HR,39
+12246,Technical,94
+10450,HR,40
+14812,Case Study,97
+11819,HR,66
+10894,Case Study,53
+14858,Case Study,53
+12455,Case Study,77
+13314,Technical,83
+13146,Technical,59
+14010,Case Study,41
+13558,HR,59
+11386,Case Study,100
+12739,Case Study,94
+11347,Technical,87
+10318,Case Study,32
+13979,Technical,99
+12305,Technical,34
+12244,HR,97
+13693,Case Study,74
+13237,HR,90
+11470,Technical,32
+10374,Case Study,66
+12922,Case Study,100
+11499,Technical,37
+12153,Case Study,35
+14215,Technical,34
+13504,HR,31
+14166,Case Study,69
+10768,Technical,76
+12926,HR,91
+11745,Case Study,37
+10868,Technical,97
+13108,HR,52
+10235,HR,55
+14510,Technical,99
+12429,Technical,73
+11650,Case Study,91
+14642,Technical,61
+10808,HR,84
+13811,HR,45
+11373,Technical,35
+14735,Case Study,58
+14642,Technical,79
+12937,Case Study,60
+11809,HR,39
+12821,Case Study,68
+12486,Technical,71
+10801,HR,58
+11691,HR,64
+12297,Technical,89
+13889,Technical,95
+12967,Case Study,46
+12831,Technical,30
+11660,HR,38
+12377,HR,62
+14969,Case Study,73
+13869,Technical,64
+13045,Technical,93
+14521,Case Study,91
+10986,Technical,66
+13594,Case Study,47
+12809,Technical,80
+12424,HR,54
+13093,HR,35
+12921,HR,68
+14283,HR,68
+12681,HR,68
+11254,HR,96
+14059,HR,39
+14157,Technical,87
+11500,Technical,79
+11381,Technical,50
+14236,Technical,60
+12694,Case Study,72
+10549,Technical,73
+10023,Case Study,89
+11433,Case Study,71
+13074,Case Study,37
+11859,Technical,87
+10754,HR,84
+14345,Technical,91
+14385,Technical,31
+10724,Technical,41
+14602,Technical,44
+12506,HR,90
+12096,Technical,38
+12337,Case Study,34
+11052,Technical,44
+12814,Case Study,98
+14934,Case Study,40
+11240,Technical,31
+11930,HR,34
+12893,Technical,100
+11545,Technical,76
+10628,HR,90
+13262,Technical,71
+11692,Case Study,39
+14162,Case Study,37
+12280,Technical,49
+12187,Technical,69
+11343,Case Study,42
+14825,Technical,84
+10514,Case Study,80
+11385,HR,33
+11883,HR,78
+13990,Technical,99
+12548,HR,39
+12800,HR,56
+10926,Case Study,41
+12958,Case Study,70
+12161,Technical,80
+12895,Technical,46
+14217,HR,89
+13516,Case Study,35
+10072,Case Study,76
+12905,Case Study,81
+14473,Case Study,47
+13851,Case Study,30
+11187,Case Study,30
+13148,Technical,83
+11898,HR,78
+10982,Technical,61
+10685,Case Study,66
+11069,HR,85
+10856,Case Study,79
+14370,Case Study,58
+12840,HR,36
+14817,HR,69
+14889,Case Study,72
+13213,Technical,84
+13100,Case Study,93
+10076,Technical,65
+11205,Technical,56
+10466,Case Study,85
+14057,Case Study,62
+12794,Technical,76
+10491,Technical,93
+14875,Technical,55
+13934,Case Study,41
+13371,Case Study,80
+10958,Case Study,70
+14675,Case Study,48
+13408,Technical,74
+13002,HR,48
+12296,Case Study,32
+12941,HR,76
+11191,HR,33
+11194,HR,52
+11780,Case Study,30
+10809,HR,63
+12969,Case Study,86
+12634,HR,42
+11948,HR,86
+12519,HR,75
+13695,Technical,69
+11549,Technical,69
+14525,HR,65
+12974,Technical,76
+11851,HR,64
+12352,HR,42
+14543,Technical,42
+13919,Case Study,74
+14368,Technical,81
+10914,Technical,54
+13085,Technical,43
+10786,Technical,97
+14455,HR,39
+14165,Technical,34
+13107,Case Study,47
+10596,Technical,77
+10306,HR,75
+10989,HR,42
+10917,HR,34
+10511,Technical,39
+13910,HR,98
+14739,Technical,73
+11277,HR,88
+11812,Case Study,98
+14438,HR,41
+13412,Technical,33
+10237,HR,74
+10065,HR,94
+14003,Technical,33
+12899,HR,44
+10277,Technical,76
+14977,Case Study,59
+10971,HR,69
+12969,Case Study,36
+10082,Technical,37
+14742,HR,44
+11531,Case Study,36
+13762,HR,94
+13084,Case Study,96
+12558,Case Study,98
+14096,Case Study,73
+14537,HR,46
+13588,Technical,31
+10413,HR,32
+14556,HR,47
+12649,HR,74
+10381,Technical,45
+10677,Case Study,98
+10794,Technical,72
+13266,Case Study,97
+12633,Technical,42
+10609,HR,33
+13587,Case Study,51
+10168,HR,84
+12339,HR,87
+14695,Technical,98
+13891,HR,99
+14475,Technical,94
+11729,Case Study,61
+12386,Technical,53
+10324,HR,92
+13195,Technical,51
+14874,Case Study,66
+13779,Technical,56
+13387,Case Study,36
+13331,Technical,63
+13409,Case Study,94
+11117,HR,68
+12156,Technical,50
+14605,HR,41
+12547,Technical,73
+11128,Technical,43
+14801,Technical,38
+13206,Technical,56
+10259,Case Study,55
+11617,Technical,86
+11080,HR,83
+13597,Case Study,48
+11690,HR,50
+11902,Case Study,86
+12634,HR,36
+10199,Case Study,62
+12665,HR,68
+13365,HR,30
+13863,HR,45
+14081,Case Study,44
+10538,Case Study,95
+13330,Technical,44
+12335,HR,99
+10929,Case Study,87
+12467,HR,78
+10763,Technical,60
+11217,Case Study,82
+12900,HR,94
+13204,HR,83
+14226,Case Study,43
+12205,Case Study,79
+10931,Technical,87
+11327,Technical,81
+13123,HR,39
+11211,Case Study,100
+11002,Technical,64
+10121,HR,86
+12295,HR,35
+14094,Case Study,58
+12770,Case Study,89
+11868,Technical,69
+13379,HR,78
+13950,HR,74
+12195,HR,83
+11442,Case Study,38
+14984,Technical,88
+14043,HR,31
+12890,Technical,60
+11597,Case Study,35
+11329,Technical,36
+13643,Technical,54
+13248,HR,61
+11772,HR,43
+11329,Technical,81
+12350,Technical,98
+14918,Technical,47
+10057,HR,99
+14043,Technical,36
+13160,HR,49
+12817,HR,31
+13614,Technical,95
+13780,Technical,94
+11749,Technical,63
+13155,Technical,85
+13344,Technical,95
+12157,Technical,49
+10922,Technical,59
+11884,HR,84
+14712,HR,59
+10292,Technical,97
+12893,Technical,95
+11193,Case Study,99
+12526,Case Study,72
+11385,Technical,30
+10906,Technical,68
+11239,HR,84
+13793,Case Study,61
+10649,Technical,31
+12543,Technical,35
+14400,Technical,35
+10355,HR,80
+14043,Case Study,37
+13369,HR,75
+12880,Case Study,88
+11317,Case Study,82
+10370,HR,35
+10366,Case Study,67
+12353,Case Study,88
+14261,Technical,76
+10246,Technical,46
+12470,Technical,62
+12830,Case Study,87
+11768,HR,69
+13737,Technical,43
+14890,Technical,93
+11506,HR,32
+12876,Case Study,81
+14103,Technical,37
+14240,HR,50
+14240,Technical,80
+12824,HR,42
+14491,HR,98
+10271,Case Study,97
+12197,HR,53
+12960,Case Study,70
+11899,HR,46
+13179,Technical,51
+12985,Case Study,61
+10675,Case Study,95
+14821,Technical,47
+14959,HR,61
+13723,HR,56
+11329,Technical,78
+12366,Case Study,31
+12584,HR,48
+12887,Technical,60
+10021,Technical,73
+13771,Case Study,36
+10867,Case Study,39
+14367,HR,97
+13424,Technical,32
+14414,Technical,69
+12408,Technical,30
+14947,HR,92
+10425,HR,61
+11101,HR,82
+12414,Technical,33
+14313,HR,40
+12322,HR,98
+14263,Case Study,70
+11207,HR,58
+10837,Technical,76
+12495,Technical,69
+14027,HR,61
+14165,HR,46
+12015,Case Study,35
+10779,HR,32
+14312,HR,63
+12834,Case Study,53
+13845,Case Study,88
+14382,HR,84
+11402,Technical,94
+12262,Case Study,32
+10603,HR,90
+13797,HR,96
+14266,Case Study,56
+13909,Case Study,32
+10098,Technical,40
+12672,Technical,75
+12880,Technical,80
+11704,Case Study,95
+12184,Case Study,99
+13475,Case Study,92
+13088,Technical,96
+12033,Case Study,91
+13910,Case Study,48
+12362,Technical,48
+14769,Case Study,35
+12270,Technical,88
+14776,HR,80
+14974,Case Study,87
+13097,HR,53
+11333,Technical,92
+12416,Technical,86
+11324,Technical,57
+10319,HR,31
+14248,Technical,30
+10679,HR,90
+12225,Case Study,53
+13870,HR,58
+14334,HR,62
+11171,Technical,36
+12656,Technical,53
+14243,Technical,75
+10512,Case Study,91
+10257,Case Study,69
+10796,HR,98
+11556,Technical,77
+13063,Technical,86
+12221,Technical,91
+10516,Technical,96
+14147,Case Study,33
+11328,HR,42
+10895,HR,69
+11250,HR,41
+10131,Technical,66
+14287,HR,76
+14998,Case Study,75
+11130,Technical,61
+13827,Case Study,79
+10447,Technical,45
+12637,Technical,80
+14443,Case Study,33
+13296,Technical,33
+10700,Technical,99
+11784,Technical,30
+10644,Technical,53
+14943,HR,65
+14777,Case Study,60
+12735,HR,94
+13497,HR,60
+12687,Case Study,85
+13679,HR,88
+12207,HR,42
+13677,HR,57
+12870,Technical,89
+14715,Case Study,72
+12988,Case Study,60
+13298,Case Study,39
+12321,Case Study,72
+13430,HR,94
+11275,HR,82
+11297,HR,71
+14844,Case Study,32
+13018,Technical,91
+10063,Technical,45
+14061,HR,51
+11131,HR,94
+12885,Case Study,35
+11713,HR,69
+12889,Technical,46
+13483,HR,62
+14591,Case Study,64
+10854,HR,51
+12121,HR,54
+12436,Case Study,62
+11469,HR,96
+10959,Technical,84
+12880,HR,37
+12829,HR,90
+13463,HR,67
+14415,Technical,73
+10025,HR,46
+14394,HR,62
+12948,Technical,94
+11261,HR,94
+14497,Case Study,82
+14150,Technical,59
+13069,Technical,53
+11044,Technical,86
+11945,Technical,46
+10226,Case Study,90
+11900,Technical,93
+10723,Technical,69
+14516,Case Study,59
+12950,Technical,85
+11533,HR,70
+10177,Technical,88
+11925,Case Study,74
+10618,Case Study,38
+13489,HR,65
+14858,Case Study,30
+14625,Case Study,69
+10462,Case Study,64
+13352,Case Study,63
+11180,Case Study,97
+11291,Case Study,97
+11596,Case Study,73
+12409,Case Study,78
+11518,Case Study,57
+12482,HR,37
+11188,Case Study,57
+14288,Case Study,37
+10610,Technical,35
+13859,HR,41
+14287,Technical,83
+13077,Technical,79
+12358,HR,81
+13833,Technical,65
+10678,Case Study,89
+10861,Technical,97
+10324,Technical,30
+10708,HR,54
+14753,Technical,100
+14915,HR,39
+12257,Case Study,67
+13960,Case Study,41
+10109,Case Study,69
+11577,HR,36
+10277,Technical,76
+11072,Case Study,46
+13024,Technical,90
+10181,Case Study,98
+10739,Case Study,54
+13951,HR,41
+10109,Case Study,93
+14878,HR,64
+14716,Case Study,90
+11360,Case Study,77
+10061,Case Study,94
+13178,HR,90
+12286,HR,55
+11583,Technical,64
+10784,HR,83
+14957,HR,69
+11278,HR,56
+10828,HR,85
+11542,Technical,60
+11085,Case Study,77
+10452,Technical,69
+11340,Technical,63
+13636,Technical,90
+11326,HR,73
+11426,Technical,43
+12031,Technical,75
+14137,Technical,83
+14485,Technical,77
+12984,Case Study,39
+14332,Technical,38
+14407,HR,89
+12019,HR,93
+12962,Technical,62
+11351,HR,53
+14566,Technical,62
+10334,Case Study,96
+12208,HR,90
+11049,Technical,40
+11586,HR,90
+13827,Technical,88
+13191,Case Study,45
+10089,Technical,40
+13507,Technical,92
+11068,Case Study,57
+14231,HR,98
+11664,HR,80
+14447,Technical,98
+10632,Case Study,68
+10145,HR,35
+12474,Case Study,78
+13088,HR,97
+13505,Technical,76
+13103,Case Study,88
+14871,Technical,54
+10001,HR,65
+11885,Technical,88
+14111,Technical,35
+12509,HR,46
+12184,HR,58
+12836,HR,71
+14758,HR,46
+13724,Technical,80
+11957,Case Study,54
+11221,Case Study,73
+13169,Case Study,92
+12977,Technical,43
+13940,Case Study,74
+13837,Case Study,83
+11475,HR,72
+11220,Case Study,71
+11199,Technical,59
+13888,Technical,97
+12683,Technical,61
+11849,Technical,59
+14718,HR,78
+11464,Case Study,50
+11360,HR,51
+13365,HR,81
+10004,Technical,83
+14949,Case Study,58
+10420,Case Study,42
+10393,Case Study,54
+14178,HR,61
+11539,HR,85
+14410,Case Study,54
+12561,Case Study,82
+13771,Technical,39
+11318,HR,80
+13243,HR,30
+10068,HR,94
+13582,Case Study,61
+12690,Technical,86
+12023,HR,85
+14130,Case Study,50
+11352,HR,97
+12207,Case Study,42
+12442,Technical,97
+14921,Case Study,54
+13713,HR,41
+12187,Technical,86
+12918,Technical,48
+13953,HR,56
+13573,Case Study,49
+11490,HR,93
+11408,Technical,72
+11946,Case Study,36
+13599,Case Study,67
+13162,HR,36
+10734,HR,34
+12822,Case Study,64
+12551,Case Study,64
+10956,Technical,71
+14126,Technical,45
+12301,HR,96
+14779,HR,89
+14279,Technical,91
+14566,HR,99
+10601,Technical,63
+12257,HR,93
+11699,Case Study,84
+11516,Case Study,92
+11320,Technical,79
+11805,Technical,49
+14323,Case Study,74
+14932,Technical,60
+13752,Technical,91
+10158,Technical,31
+11657,Technical,99
+12185,Case Study,78
+14436,Technical,39
+14480,Case Study,58
+10781,Technical,35
+11492,Case Study,48
+11899,Technical,31
+12638,Case Study,80
+12723,Technical,50
+11840,HR,31
+10055,Case Study,93
+11603,Technical,61
+12377,HR,53
+10076,Case Study,84
+13403,HR,56
+10239,HR,48
+14777,Technical,46
+14003,Case Study,99
+10402,Technical,93
+13001,HR,64
+10525,Case Study,74
+14005,HR,39
+14914,HR,48
+12403,Technical,98
+14859,HR,72
+14301,Case Study,38
+11053,HR,96
+12413,HR,82
+12609,Case Study,42
+14897,Technical,74
+12743,Technical,41
+11276,Case Study,70
+12907,HR,86
+14200,HR,68
+12171,HR,39
+12917,Technical,78
